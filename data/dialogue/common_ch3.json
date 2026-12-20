@@ -1,0 +1,445 @@
+{
+	"id": "common_ch3",
+	"title": "Chapter 3 — Campus Activities",
+	"route": "common",
+	"next_chapter": "common_ch3_b",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"characters": {
+				"clear": true
+			},
+			"overline": "COMMON ROUTE",
+			"title": "Chapter 3 — Campus Activities",
+			"subtitle": "Canopies, Shutter Clicks & Street Food",
+			"duration": 2.6
+		},
+		{
+			"type": "line",
+			"bg": "student_activity_centre",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "hakim",
+					"expression": "happy",
+					"anim": "slide_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "hakim",
+			"text": "Morning, gentlemen! Thanks for actually showing up—half our freshman volunteers overslept after last night's futsal tournament!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Daniel told me we were 'dropping by for free iced Milo'. Why am I holding a roll of masking tape?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Because the iced Milo is at the committee table, bro! Come on, it's the Campus Media & Club Showcase—you can't stay locked in the computing lab all semester!"
+		},
+		{
+			"type": "line",
+			"bg": "faculty_communication",
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "mira",
+					"expression": "serious",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "excited",
+					"anim": "slide_in"
+				}
+			},
+			"sfx": "camera_shutter",
+			"cg": "cg_common_02_campus_festival",
+			"speaker": "farah",
+			"text": "AHA! Fresh manpower! {player_name}, Mira, look—the universe just delivered us a tall person who can hang the top row of photo prints without standing on a wobbly swivel chair!"
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"center": {
+					"id": "mira",
+					"expression": "worried"
+				}
+			},
+			"speaker": "mira",
+			"text": "Farah, please stop recruiting people like we're running a pirate ship. Hi {player_name}—sorry, our exhibition opens in two hours and we're short two hands."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "prologue_played_along_farah"
+			},
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "farah",
+			"text": "Don't forget—I still owe you that teh ais from Orientation Day! Help us set up the showcase and I'll upgrade it to a full Melaka street food tour!"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch3_booth_task",
+			"prompt": "Where do you lend a hand for the Campus Showcase?",
+			"choices": [
+				{
+					"id": "assist_farah",
+					"text": "Help Farah test lighting angles and hang the main photography display.",
+					"affection": {
+						"farah": 12
+					},
+					"set_flags": {
+						"ch3_assisted_farah": true
+					},
+					"jump_label": "ch3_task_farah"
+				},
+				{
+					"id": "assist_mira",
+					"text": "Help Mira organize the exhibition print labels and booth schedule.",
+					"affection": {
+						"farah": 5
+					},
+					"set_flags": {
+						"ch3_helped_mira": true
+					},
+					"jump_label": "ch3_task_mira"
+				},
+				{
+					"id": "assist_hakim",
+					"text": "Head back outside with Daniel and Hakim to set up the canopy chairs.",
+					"set_flags": {
+						"ch3_helped_hakim": true
+					},
+					"jump_label": "ch3_task_hakim"
+				}
+			]
+		},
+		{
+			"label": "ch3_task_farah",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "happy"
+				}
+			},
+			"sfx": "camera_shutter",
+			"speaker": "farah",
+			"text": "Hold that reflector board two inches left—yes! Look at how warm the colors look on the campus lake prints! You're officially promoted to Assistant Director of Lighting!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Does that title come with a salary, or just more cardboard reflectors?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "farah",
+			"text": "Paid exclusively in cendol and terrible photography puns!"
+		},
+		{
+			"type": "jump",
+			"target": "ch3_showcase_wrap"
+		},
+		{
+			"label": "ch3_task_mira",
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "mira",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "mira",
+			"text": "Thank goodness—someone who actually reads a checklist in numerical order. Farah has incredible creative instincts, truly, but if I blink she'll hang all forty photos sideways for 'artistic tension.'"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Sounds like you two balance each other out pretty well."
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "She's been my closest friend since Semester 1. Behind all that noise, she works twice as hard as anyone realizes—she just never wants people to see her stressed."
+		},
+		{
+			"type": "jump",
+			"target": "ch3_showcase_wrap"
+		},
+		{
+			"label": "ch3_task_hakim",
+			"type": "line",
+			"bg": "sports_complex",
+			"ambient": "campus",
+			"characters": {
+				"center": {
+					"id": "hakim",
+					"expression": "happy"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "hakim",
+			"text": "That's the spirit! Nothing bonds university students faster than carrying thirty plastic chairs across the sports complex in 33-degree heat!"
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Hakim, please tell me there's cold air-conditioning somewhere on the next checklist item."
+		},
+		{
+			"label": "ch3_showcase_wrap",
+			"type": "line",
+			"bg": "food_court",
+			"bgm": "campus_day",
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "big_smile",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By early evening, the campus showcase wraps up to a packed crowd. Exhausted and starving, the committee spills out into a nearby Malaysian food court glowing with warm string lights."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Char kuey teow, satay ayam, and ABC kacang! Look, the golden-hour light down Melaka town street is insane right now—{player_name}, come walk ten minutes with me so I can grab three sunset shots before it gets dark!"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch3_food_hunt",
+			"prompt": "Farah waves her vintage mirrorless camera eagerly.",
+			"choices": [
+				{
+					"id": "join_photowalk",
+					"text": "Head down Melaka town street with Farah to catch the sunset shots.",
+					"affection": {
+						"farah": 12
+					},
+					"set_flags": {
+						"ch3_melaka_photowalk": true
+					},
+					"jump_label": "ch3_melaka_sunset"
+				},
+				{
+					"id": "stay_foodcourt",
+					"text": "Stay at the food court with Daniel, Mira, and Hakim to finish the satay platter.",
+					"set_flags": {
+						"ch3_quick_dinner": true
+					},
+					"jump_label": "ch3_foodcourt_stay"
+				}
+			]
+		},
+		{
+			"label": "ch3_melaka_sunset",
+			"type": "line",
+			"bg": "melaka_town_street",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"center": {
+					"exit": "fade_out"
+				},
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "smiling"
+				}
+			},
+			"sfx": "camera_shutter",
+			"speaker": "narrator",
+			"text": "Colorful Peranakan shophouses glow amber in the late Melaka sun. For the first time all afternoon, Farah stops joking—just quietly framing the empty five-foot walkway through her viewfinder."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "farah",
+			"text": "Funny, right? Everyone thinks I just take silly campus selfies for social media. Truth is... I want to photograph real places and real people all across Malaysia someday—before things change and everyone forgets how an ordinary afternoon felt."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "worried"
+				}
+			},
+			"speaker": "farah",
+			"text": "I hate quiet rooms, {player_name}. When everything goes silent, it feels like time is moving too fast. Taking photos is my way of telling a moment to stay just a little longer."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch3_farah_ambition",
+			"prompt": "Farah looks out at the sunset sky, unusually sincere.",
+			"choices": [
+				{
+					"id": "encourage_farah",
+					"text": "\"The photos you took today actually made people stop and smile. Don't sell that dream short, Farah.\"",
+					"affection": {
+						"farah": 12
+					},
+					"set_flags": {
+						"ch3_encouraged_farah": true
+					},
+					"jump_label": "ch3_farah_touched"
+				},
+				{
+					"id": "light_tease",
+					"text": "\"Just remember to save a seat in the front row when your gallery opens—and don't ambush the guests.\"",
+					"affection": {
+						"farah": 5
+					},
+					"set_flags": {
+						"ch3_teased_farah": true
+					},
+					"jump_label": "ch3_farah_grin"
+				}
+			]
+		},
+		{
+			"label": "ch3_farah_touched",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "farah",
+			"text": "...Whoa. Careful saying stuff like that with a straight face, {player_name}—you're going to make me blush! Thanks... seriously."
+		},
+		{
+			"type": "jump",
+			"target": "ch3_end"
+		},
+		{
+			"label": "ch3_farah_grin",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "playful"
+				}
+			},
+			"speaker": "farah",
+			"text": "VIP ticket reserved! Though I make zero promises about not taking candid photos of you!"
+		},
+		{
+			"type": "jump",
+			"target": "ch3_end"
+		},
+		{
+			"label": "ch3_foodcourt_stay",
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "daniel",
+					"expression": "happy"
+				},
+				"right": {
+					"id": "mira",
+					"expression": "smiling",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Wise choice—leaving hot satay unattended around Hakim is a tactical error!"
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "Thanks again for helping today, both of you. Farah really lights up when people take her photography work seriously."
+		},
+		{
+			"label": "ch3_end",
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				},
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "As the string lights sway in the evening breeze, I realize how much more lies beneath Farah's bright, unstoppable energy."
+		}
+	]
+}

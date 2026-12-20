@@ -1,0 +1,351 @@
+{
+	"id": "common_ch2_b",
+	"title": "Chapter 2 (Part II) — Midnight Debugging & Supper",
+	"route": "common",
+	"next_chapter": "common_ch3",
+	"entries": [
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"bgm": "campus_day",
+			"bgm_fade": 1.3,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "serious",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "The following week, Dr. Nadia Rahman drops Part 2 of the Systems & Algorithms assignment: scaling our prototype from a thousand test entries up to half a million records before Sunday midnight."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "If we rewrite the lookup layer using a custom balanced tree, worst-case lookup stays strictly logarithmic no matter how adversarial Dr. Nadia Rahman's hidden test cases are."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "serious"
+				}
+			},
+			"speaker": "aiman",
+			"text": "And writing a bug-free custom balanced tree from scratch in forty-eight hours is how teams miss the submission deadline. A hash index with a clean fallback handles ninety-nine percent of inputs in O(1) and takes half the code."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "annoyed"
+				}
+			},
+			"speaker": "nadia",
+			"text": "'Ninety-nine percent' isn't good enough if the grading script specifically tests worst-case collisions! Why are you always looking for shortcuts, {player_name}?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "daniel",
+					"expression": "worried"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Uh—guys? Both of you sound smart enough to terrify me, can we pick whichever one doesn't crash on Sunday at 11:55 p.m.?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch2b_architecture_debate",
+			"prompt": "Nadia refuses to back down on perfection, while Daniel is eyeing the ticking clock.",
+			"choices": [
+				{
+					"id": "hybrid_compromise",
+					"text": "\"Compromise: hash table for fast lookups, plus your balanced-tree bucket fallback for collisions. Fast AND collision-proof.\"",
+					"affection": {
+						"nadia": 8
+					},
+					"set_flags": {
+						"ch2b_hybrid_design": true
+					},
+					"jump_label": "ch2b_arch_hybrid"
+				},
+				{
+					"id": "back_nadia",
+					"text": "\"Alright—let's build your balanced tree, Nadia, on one condition: we pair-program the rotations together so nobody burns out.\"",
+					"affection": {
+						"nadia": 8
+					},
+					"set_flags": {
+						"ch2b_backed_nadia": true
+					},
+					"jump_label": "ch2b_arch_tree"
+				},
+				{
+					"id": "keep_simple",
+					"text": "\"Shipping clean working code beats an unfinished masterpiece. Let's keep the design simple for Daniel's tests.\"",
+					"set_flags": {
+						"ch2b_kept_simple": true
+					},
+					"jump_label": "ch2b_arch_simple"
+				}
+			]
+		},
+		{
+			"label": "ch2b_arch_hybrid",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "nadia",
+			"text": "...A hybrid bucket fallback? Wait—that actually gives us O(1) average speed AND guarantees logarithmic worst-case bounds. Okay, fine. Annoyingly good idea, {player_name}."
+		},
+		{
+			"type": "jump",
+			"target": "ch2b_sunday_crunch"
+		},
+		{
+			"label": "ch2b_arch_tree",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Pair-programming? Fine—just don't complain when I catch every missing null check."
+		},
+		{
+			"type": "jump",
+			"target": "ch2b_sunday_crunch"
+		},
+		{
+			"label": "ch2b_arch_simple",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "serious"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Hmph. Practical as always. If the grading script hits collisions, you're buying dinner."
+		},
+		{
+			"label": "ch2b_sunday_crunch",
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"bgm": "main_menu",
+			"bgm_fade": 1.5,
+			"ambient": "rain",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "serious",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "surprised",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "worried",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Sunday night, 11:42 p.m. Heavy rain drums outside Block B—and true to Daniel's Day 1 prophecy, the university submission portal slows to a crawl just as our final stress test throws a memory warning."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "EIGHTEEN MINUTES TO DEADLINE! Why is the portal loading bar stuck at 64 percent?! And why did test case 19 just segfault?!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "serious"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Don't panic—give me the stack trace. {player_name}, check the memory allocator in the merge loop; I'll tether my mobile hotspot so we aren't relying on Block B Wi-Fi!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For twelve breathless minutes, neither of us argues. Keyboard keys clatter in sync—Nadia tracing pointer lifetimes line by line while I patch the cleanup buffer and Daniel re-runs the full benchmark suite."
+		},
+		{
+			"type": "line",
+			"sfx": "dialogue_advance",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "happy"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "happy"
+				}
+			},
+			"speaker": "daniel",
+			"text": "ALL TWENTY TESTS GREEN! UPLOAD COMPLETE AT 11:57 P.M.!! WE MADE IT!!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Daniel collapses dramatically backward onto his bed while Nadia lets out a quiet, genuine laugh—one without a trace of sarcasm."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Not bad at all, Team 4. Honestly... working under pressure with you two wasn't half as stressful as working alone."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"min_affection": {
+					"nadia": 20
+				}
+			},
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "confident"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Hey, {player_name}—since the portal's closed and my adrenaline is still up, care to try an optional bonus puzzle from last year's national ICPC regional? Loser pays for teh tarik at the mamak."
+		},
+		{
+			"type": "choice",
+			"condition": {
+				"min_affection": {
+					"nadia": 20
+				}
+			},
+			"choice_id": "opt_nadia_coding_challenge",
+			"prompt": "[Optional Event] Nadia slides a tricky dynamic programming puzzle across the desk.",
+			"choices": [
+				{
+					"id": "accept_puzzle",
+					"text": "Accept Nadia's midnight coding challenge.",
+					"affection": {
+						"nadia": 8
+					},
+					"set_flags": {
+						"opt_completed_nadia_challenge": true
+					},
+					"jump_label": "ch2b_opt_nadia_puzzle"
+				},
+				{
+					"id": "skip_puzzle",
+					"text": "Laugh and say your brain is officially clocked out until sunrise.",
+					"jump_label": "ch2b_mamak_celebration"
+				}
+			]
+		},
+		{
+			"label": "ch2b_opt_nadia_puzzle",
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "For twenty quiet minutes we trade white-paper sketches and edge cases back and forth, finishing within thirty seconds of each other—a dead tie that somehow makes Nadia grin wider than winning outright."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "A tie? Seriously? Okay, transfer student—you officially earned my respect. Split the mamak bill fifty-fifty then."
+		},
+		{
+			"label": "ch2b_mamak_celebration",
+			"type": "line",
+			"bg": "mamak_restaurant",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "happy"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Past midnight, the rain clears into cool air as the three of us celebrate over piping-hot roti canai and teh ais at the corner mamak. Even Nadia—usually guarded and sharp—lingers over her drink, smiling at Daniel's terrible coding jokes."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				},
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Whatever started as a tense group assignment has quietly turned into real trust."
+		}
+	]
+}

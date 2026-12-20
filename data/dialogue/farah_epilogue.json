@@ -1,0 +1,104 @@
+{
+	"id": "farah_epilogue",
+	"title": "Epilogue — After the Shutter",
+	"route": "farah",
+	"next_chapter": "",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "epilogue",
+			"bgm_fade": 2.2,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — EPILOGUE",
+			"title": "After the Shutter",
+			"subtitle": "Four Months Later — Universiti Seri Angkasa",
+			"duration": 3.4
+		},
+		{
+			"type": "line",
+			"bg": "student_activity_centre",
+			"bgm": "epilogue",
+			"bgm_fade": 2.0,
+			"ambient": "campus",
+			"ambient_fade": 1.8,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "mira", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "hakim", "expression": "smiling", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Four months later, warm afternoon sunlight pours through the tall windows of the Student Activity Centre—illuminating twenty-four freshly framed photographs hung carefully along the white exhibition walls under one simple wooden title plaque: 'Melaka After Five — Photographs by Farah.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Students, lecturers, Daniel, and even the elderly kuih makcik from Melaka town wander slowly from frame to frame—pausing to smile at the warm everyday portraits of rain umbrellas, campus cats, glowing mamak tables, and golden coastal skies."
+		},
+		{
+			"type": "line",
+			"speaker": "hakim",
+			"text": "Look at that crowd, {player_name}—even the Dean stayed twenty minutes reading every caption card you and Mira wrote. And yeah... I definitely spotted my collar-fixing photo near the entrance. Wouldn't trade it for anything."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "fade_out" },
+				"center": { "id": "mira", "expression": "smiling" }
+			},
+			"speaker": "mira",
+			"text": "The regional exhibition curators asked to feature six of her prints permanently in the Melaka community arts centre next month. And {player_name}... thank you for building the online archive site for her parents too. Seeing everyone still smiling at her photos—it feels like she's still lighting up the room."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "farah_flag_web_dev_deal" },
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "I promised her I'd build her portfolio site. Seemed only fair to keep my end of the deal."
+		},
+		{
+			"type": "line",
+			"unlock_memory": "mem_farah_08_after_shutter",
+			"speaker": "narrator",
+			"text": "At the quiet far end of the gallery wall hangs the twenty-fifth and final frame—set slightly apart beneath a gentle warm spotlight. Beneath the golden-hour lakeside portrait of the two of us reads a single quiet line in Mira's neat lettering: 'Memories That Stay.'"
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Once the exhibition doors close for the evening, I walk slowly down to the quiet wooden boardwalk beside the university lake. Amber sunlight shimmers across the water beneath the overhanging rain trees."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Resting comfortably against my chest on its worn brown leather strap is Farah's retro silver-and-black mirrorless camera. I unclip the scratched lens cap—slipping it safely into my pocket—adjust the aperture ring to f/2.8 just as she taught me, and lift the viewfinder to my eye."
+		},
+		{
+			"type": "line",
+			"sfx": "camera_shutter",
+			"speaker": "narrator",
+			"text": "Click."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Silence doesn't frighten me anymore, and neither does letting time move forward. Because every time golden sunlight hits a campus hallway, or friends laugh too loudly over iced drinks, I still see the world the way Farah taught me to see it—one small, luminous memory that stays long after the shutter closes."
+		},
+		{
+			"type": "ending",
+			"ending_id": "the_last_photograph",
+			"title": "The Last Photograph",
+			"subtitle": "Farah Route Complete — Memories That Stay"
+		}
+	]
+}

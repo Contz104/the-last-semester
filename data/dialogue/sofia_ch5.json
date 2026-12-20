@@ -1,0 +1,193 @@
+{
+	"id": "sofia_ch5",
+	"title": "Chapter 5 — A Family Portrait",
+	"route": "sofia",
+	"next_chapter": "sofia_ch6",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "SOFIA ROUTE — THE PERSON NOBODY TRULY KNEW",
+			"title": "Chapter 5 — A Family Portrait",
+			"subtitle": "Polite Envelopes, Estranged Shadows & Unspoken Rules",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_evening",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "sofia", "expression": "serious", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Wednesday evening near the main archway of Universiti Seri Angkasa, a polished black luxury sedan pulls smoothly to the curb. Before I can step over, the rear window lowers—and an impeccably dressed man in a tailored blazer hands Sofia a heavy cream envelope without even stepping out of the car."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "He doesn't raise his voice once. Every syllable is clipped, courteous, and completely final: 'The London visa documents and the family dinner schedule are inside, Sofia. Your mother expects your thesis revisions done by Friday. Don't disappoint us.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Sofia bows her head with immaculate grace, replies 'Yes, Ayah,' and stands perfectly still until the sedan glides smoothly back onto the avenue. Only when its taillights disappear does her posture drop half an inch—her fingers white around the cream envelope."
+		},
+		{
+			"type": "line",
+			"bg": "local_cafe",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Ten minutes later we sit in the quiet back corner of the café. The heavy cream envelope sits unopened beside her brown leather journal."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "He talked about London visas and dinner schedules like he was confirming a courier delivery, Sofia. Did you even apply for London?"
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "My father applied on my behalf through a colleague's law-and-corporate-management programme. In my family, {player_name}, nobody shouts when they want obedience—they simply arrange your entire future so neatly that saying 'no' makes you look ungrateful."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "I wasn't always the 'perfect calm daughter,' you know. I had an older sister—Nadira. She was loud, fiercely creative, and refused to marry the business partner's son my parents introduced to her. Four years ago, after one terrible argument, she packed a suitcase and walked out of the house for good."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "worried" }
+			},
+			"speaker": "sofia",
+			"text": "Ever since that night, nobody in our house was allowed to speak Nadira's name. And without anyone ever saying it aloud, I became the replacement portrait—the daughter who never argues, never embarrasses the family name, and always smiles on cue."
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_ch5_family_response",
+			"prompt": "Sofia traces the embossed gold seal on the unopened envelope, her dark eyes steady yet weary.",
+			"choices": [
+				{
+					"id": "validate_her_identity",
+					"text": "\"You aren't a replacement for anyone, Sofia. You deserve a future that actually belongs to you—not a script written to repair your parents' pride.\"",
+					"affection": { "sofia": 3 },
+					"set_flags": { "sofia_ch5_validated_self": true },
+					"jump_label": "ch5_resp_valid"
+				},
+				{
+					"id": "tell_defy_immediately",
+					"text": "\"Tear up that envelope tonight and tell your father you're refusing London. If you stay polite, he'll never stop controlling you.\"",
+					"affection": { "sofia": -2 },
+					"set_flags": { "sofia_ch5_pushed_rebel": true },
+					"jump_label": "ch5_resp_rebel"
+				}
+			]
+		},
+		{
+			"label": "ch5_resp_valid",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "sofia",
+			"text": "...Thank you for saying that gently, {player_name}. Sometimes when you live inside someone else's script long enough, you genuinely forget what your own handwriting looks like."
+		},
+		{
+			"type": "jump",
+			"target": "ch5_opt_prompt"
+		},
+		{
+			"label": "ch5_resp_rebel",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "serious" }
+			},
+			"speaker": "sofia",
+			"text": "If tearing up an envelope solved four years of family guilt and financial ties, I would have done it at nineteen, {player_name}. My mother hasn't slept properly since Nadira left—walking out loudly isn't as simple as it sounds from the outside."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "...You're right. I shouldn't oversimplify what you're carrying. I'm sorry, Sofia."
+		},
+		{
+			"label": "ch5_opt_prompt",
+			"type": "line",
+			"bg": "dormitory_exterior_evening",
+			"bgm": "sofia",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "thoughtful" }
+			},
+			"speaker": "narrator",
+			"text": "Cool night air wraps around the campus walkways as we head back past the glowing dormitory lamps. Sofia holds her brown leather journal close against her slate-teal cardigan."
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_opt_evening_walk",
+			"prompt": "The lakeside path branches quietly off toward the rain trees.",
+			"choices": [
+				{
+					"id": "walk_and_remember_sister",
+					"text": "[Optional Scene] Take one slow loop by the quiet lake and ask Sofia what she still remembers fondly about her older sister Nadira.",
+					"affection": { "sofia": 3 },
+					"set_flags": { "sofia_flag_sister_memory": true },
+					"jump_label": "ch5_opt_sister"
+				},
+				{
+					"id": "walk_straight_back",
+					"text": "Walk her straight to her residence hall so she can rest after a draining evening.",
+					"affection": { "sofia": 1 },
+					"jump_label": "ch5_end"
+				}
+			]
+		},
+		{
+			"label": "ch5_opt_sister",
+			"type": "line",
+			"bg": "university_lake_night",
+			"unlock_journal": "jmem_sofia_06_first_journal",
+			"transition": "fade",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "sofia",
+			"text": "Do you know where my habit of journaling began? The night before Nadira left home, she slipped into my room and put a brand-new brown leather notebook on my pillow—the exact twin of the one I carry today."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "She whispered, 'Promise me you'll write down who you really are, Sofi—even if you can't say it at the dinner table.' My parents told me afterward she never wrote to us once in four years. Sometimes I still wonder if she forgot me completely..."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Someone who gives her little sister a journal so she won't lose herself doesn't just forget her, Sofia."
+		},
+		{
+			"label": "ch5_end",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Beneath the soft amber lamps, Sofia nods quietly—neither of us knowing yet that the truth about those four silent years is already waiting locked inside her parents' study."
+		}
+	]
+}

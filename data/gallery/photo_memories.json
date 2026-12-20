@@ -1,0 +1,82 @@
+{
+	"mem_farah_01_first_frame": {
+		"id": "mem_farah_01_first_frame",
+		"route": "farah",
+		"optional": false,
+		"chapter": "farah_ch1",
+		"title": "Frame #01 — Two-Second Warning",
+		"description": "Farah's first campus portrait test for her 'Melaka After Five' project—catching Aiman completely off guard beside the sunlit courtyard stairs.",
+		"locked_hint": "Continue Farah's route to capture this photography memory.",
+		"cg_id": "cg_farah_01_first_session"
+	},
+	"mem_farah_02_campus_lens": {
+		"id": "mem_farah_02_campus_lens",
+		"route": "farah",
+		"optional": false,
+		"chapter": "farah_ch2",
+		"title": "Frame #02 — Through Her Viewfinder",
+		"description": "Afternoon shadows across the Old Academic Building and campus walkways—the first shot Aiman framed manually using Farah's mirrorless camera.",
+		"locked_hint": "Continue Farah's route to capture this photography memory.",
+		"cg_id": "cg_farah_02_photo_walk"
+	},
+	"mem_farah_03_street_food": {
+		"id": "mem_farah_03_street_food",
+		"route": "farah",
+		"optional": true,
+		"chapter": "farah_ch3",
+		"title": "Frame #03 — Cendol & Candid Chaos",
+		"description": "A lively Melaka street food hunt with Farah and Mira—skewers, iced coconut shakes, and laughter beneath pastel heritage shophouses.",
+		"locked_hint": "Join an optional food-hunting outing in Farah's route to capture this memory.",
+		"cg_id": "cg_farah_03_food_hunt"
+	},
+	"mem_farah_04_unedited": {
+		"id": "mem_farah_04_unedited",
+		"route": "farah",
+		"optional": false,
+		"chapter": "farah_ch4",
+		"title": "Frame #04 — The Unedited Version",
+		"description": "Quiet evening light by the lakeside steps—the moment Farah set her camera down and shared the quiet fears behind her brightest jokes.",
+		"locked_hint": "Continue Farah's route to capture this photography memory.",
+		"cg_id": "cg_farah_04_emotional"
+	},
+	"mem_farah_05_unplanned_coast": {
+		"id": "mem_farah_05_unplanned_coast",
+		"route": "farah",
+		"optional": true,
+		"chapter": "farah_ch5",
+		"title": "Frame #05 — Pictures We Never Planned",
+		"description": "A spontaneous coastal trip along the Melaka beach—timer set on a wooden rail, two silhouettes laughing against an unplanned golden sunset.",
+		"locked_hint": "Join an optional photography trip in Farah's route to capture this memory.",
+		"cg_id": "cg_farah_05_together"
+	},
+	"mem_farah_06_mira_lanterns": {
+		"id": "mem_farah_06_mira_lanterns",
+		"route": "farah",
+		"optional": true,
+		"chapter": "farah_ch6",
+		"title": "Frame #06 — Festival Proofs with Mira",
+		"description": "An evening campus lantern showcase alongside Mira and Hakim, where Farah's everyday Malaysian documentary prints made passing students pause and smile.",
+		"locked_hint": "Explore an optional campus event scene in Farah's route to capture this memory.",
+		"cg_id": ""
+	},
+	"mem_farah_07_one_more_memory": {
+		"id": "mem_farah_07_one_more_memory",
+		"route": "farah",
+		"optional": false,
+		"chapter": "farah_ch7",
+		"title": "Frame #07 — One More Memory",
+		"description": "Revisited sunlight by the university lake—a single candid self-timer frame of Aiman and Farah smiling side by side as dusk painted the water gold.",
+		"locked_hint": "Continue Farah's route to capture this photography memory.",
+		"cg_id": "cg_farah_06_last_photo"
+	},
+	"mem_farah_08_after_shutter": {
+		"id": "mem_farah_08_after_shutter",
+		"route": "farah",
+		"optional": false,
+		"chapter": "farah_epilogue",
+		"title": "Frame #08 — Memories That Stay",
+		"description": "The centrepiece wall of 'Melaka After Five' at Universiti Seri Angkasa—proof that the small ordinary moments she noticed never truly fade.",
+		"locked_hint": "Complete Farah's route to capture this photography memory.",
+		"cg_id": ""
+	}
+}

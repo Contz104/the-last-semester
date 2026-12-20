@@ -1,0 +1,116 @@
+{
+	"title": "Bab 4 — Perbualan Kecil",
+	"entries": {
+		"0": {
+			"overline": "LALUAN UMUM",
+			"title": "Bab 4 — Perbualan Kecil",
+			"subtitle": "Sudut Tenang, Biskut Pandan & Catatan di Tepi Halaman"
+		},
+		"1": {
+			"text": "Pagi Rabu ni ada sela masa dua jam antara kuliah—peluang yang jarang betul dapat. Macam biasa, langkah aku menghala ke meja tepi tingkap Perpustakaan Pusat. Di situ, Aisyah sudah pun tekun menggariskan nota pada flashcard perubatannya."
+		},
+		"2": {
+			"text": "Selamat pagi, {player_name}! Kali ni saya dah simpankan kerusi yang ada plug elok untuk awak—anggap je macam balas jasa Hari Orientasi hari tu!"
+		},
+		"3": {
+			"text": "Eh, sebelum saya terlupa—saya ada bawa bekas kecil biskut butter pandan yang saya bakar petang semalam. Awak nak rasa sikit sambil buat coding?"
+		},
+		"4": {
+			"text": "Antara kelas anatomi, makmal klinikal, dengan membakar biskut lagi, awak ni sempat tidur ke tak sebenarnya?"
+		},
+		"5": {
+			"prompt": "Aisyah ketawa kecil sambil meletakkan bekas biskut itu di celah buku nota kau.",
+			"choices": {
+				"ask_passion": "\"Ceritalah sikit pasal hobi membakar dengan berkebun awak tu—awak selalu nampak paling gembira bila tengah jaga sesuatu.\"",
+				"compliment_cookie": "\"Ni dah taraf kedai bakeri betul dah ni. Jomlah kita study dulu sebelum Daniel dapat tahu awak bawa snek.\""
+			}
+		},
+		"6": {
+			"text": "Haha, mungkin sebab pokok dengan doh ni jujur kut? Kalau kita jaga dengan sabar dan ikhlas setiap hari, lama-lama ia jadi sesuatu yang buat orang lain tersenyum."
+		},
+		"7": {
+			"text": "Saya suka jadikan hari-hari biasa ni berbaloi untuk diingati, tahu tak? Walaupun cuma detik ringkas macam pagi Rabu kat perpustakaan ni."
+		},
+		"9": {
+			"text": "Set! Tapi pesan kat Daniel, lain kali saya bawa lebih supaya dia tak rasa terpinggir pula!"
+		},
+		"10": {
+			"text": "Sebaik masa lapang kami tamat, aku temankan Aisyah melintas ke halaman putih Fakulti Perubatan yang terang bermandikan cahaya matahari. Dia mahu menyiram deretan pasu kecil pokok herba yang tersusun rapi di tepi atrium."
+		},
+		"11": {
+			"text": "Namun, baru separuh meniti anak tangga pendek itu, langkah Aisyah tiba-tiba terhenti. Sebelah tangannya berpaut pada susur kaca, nafasnya seakan-akan tersekat seketika."
+		},
+		"12": {
+			"text": "Eh—Aisyah? Awak okey tak ni?"
+		},
+		"13": {
+			"text": "Ah—ya! Saya okey je! Haha, tadi bangun laju sangat lepas lama duduk dalam aircond, lagipun semalam berjaga agak lewat sikit sebab ulang kaji. Janganlah tengok saya risau sangat macam tu, {player_name}!"
+		},
+		"14": {
+			"prompt": "Senyumannya kembali serta-merta, terasa agak terlalu cepat.",
+			"choices": {
+				"carry_books": "Ambil fail perubatan yang berat itu dari tangannya dengan tenang. \"Tak payah segan—saya memang nak ke lif pun.\"",
+				"respect_smile": "\"Baiklah—cuma pastikan awak betul-betul makan tengah hari dan minum air cukup hari ni, doktor.\""
+			}
+		},
+		"15": {
+			"text": "...Terima kasih, {player_name}. Awak tak layan saya macam saya ni rapuh—awak cuma terus tolong tanpa banyak soal. Itu jauh lebih bermakna daripada yang awak sangka."
+		},
+		"17": {
+			"text": "Janji! Jumpa lagi kat kampus nanti, {player_name}!"
+		},
+		"18": {
+			"text": "Lewat petang itu, aku singgah di sebuah kafe indie yang tenang di luar kampus untuk membeli latte ais. Tanpa diduga, kelibat Sofia kelihatan duduk di meja tepi dinding bata, dengan sebuah novel terbuka di sebelah jurnal berkulitnya."
+		},
+		"19": {
+			"text": "Dah kali kedua kita terserempak di tempat sunyi, {player_name}. Sama ada Melaka ni memang kecil, ataupun kita memang kongsi cita rasa yang sama bab tempat menyorok."
+		},
+		"20": {
+			"text": "Nak duduk sekali? Kali terakhir kita berjumpa pun awak tak banyak berbual kosong—saya suka ditemani tanpa rasa kekok atau dibuat-buat."
+		},
+		"21": {
+			"text": "Awak baca apa tu? Nampak lagi berat daripada buku teks psikologi biasa."
+		},
+		"22": {
+			"text": "Himpunan esei tentang topeng sosial dan memori manusia. Penulisnya berhujah yang manusia jarang menipu semata-mata kerana kejam—kebanyakannya cuma membentuk versi diri yang buatkan orang sekeliling rasa selesa."
+		},
+		"23": {
+			"prompt": "Sofia menongkat dagu perlahan, menanti pandangan kau.",
+			"choices": {
+				"discuss_masks": "\"Masuk akal juga. Kat universiti pun semua orang pegang watak masing-masing—si ceria, si pelajar cemerlang, si pendiam—supaya tak ada siapa tanya soalan yang lebih berat.\"",
+				"cs_humor": "\"Bunyinya agak rumit. Dalam Sains Komputer, kalau sistem sorokkan status sebenar, kami panggil benda tu bug je.\""
+			}
+		},
+		"24": {
+			"text": "Tepat sekali. Dan makin lama kita pakai topeng yang menjadi, makin sukar untuk kita tanggalkannya—walaupun jauh di sudut hati kita sebenarnya mahu seseorang melihat diri kita yang sebenar."
+		},
+		"26": {
+			"text": "Diagnosis yang sangat Sains Komputer. Kalaulah manusia pun ada error log yang tersusun kemas."
+		},
+		"27": {
+			"text": "Sewaktu berjalan pulang beriringan menyusuri koridor kayu sayap Psikologi yang redup, sepucuk sampul surat berwarna krim tergelincir separuh keluar dari celah jurnal Sofia—tertera lambang keluarga yang halus di bucu kertas. Tanpa menghentikan langkah, dia segera menyelitkannya semula ke dalam."
+		},
+		"28": {
+			"text": "Tahun akhir ni pelik, {player_name}. Semua orang di sekeliling—pensyarah, keluarga, malah kawan-kawan—macam dah siap tulis skrip tentang siapa diri kita patut jadi lepas ni."
+		},
+		"29": {
+			"prompt": "Suaranya kekal tenang, namun ada bayangan jauh yang melintas di sebalik renungannya.",
+			"choices": {
+				"ask_gently": "\"Macam mana pula dengan awak, Sofia? Pernah tak rasa penat asyik kena jadi orang yang sentiasa tenang dan terkawal?\"",
+				"keep_warm": "\"Sekurang-kurangnya, awak tak payah ikut mana-mana skrip bila kita cuma berbual pasal buku.\""
+			}
+		},
+		"30": {
+			"text": "Untuk sedetik, Sofia kelihatan benar-benar tergamam—sebelum riak wajahnya melembut, bertukar menjadi senyuman yang jauh lebih tulus daripada lenggok sopannya yang biasa."
+		},
+		"31": {
+			"text": "Agak berterus-terang juga soalan awak bagi seseorang yang kononnya suka menyendiri. Mungkin suatu hari nanti saya kongsikan jawapan sebenarnya... bila saya sendiri dah temuinya."
+		},
+		"33": {
+			"text": "Saya pegang kata-kata awak tu, {player_name}. Terima kasih untuk kopi dan petang yang tenang ni."
+		},
+		"34": {
+			"text": "Perbualan kecil dan jeda yang sunyi—entah sejak bila, orang-orang di Universiti Seri Angkasa mula terasa jauh lebih mendalam daripada tanggapan awal yang aku fikir sekadar bersahaja."
+		}
+	}
+}

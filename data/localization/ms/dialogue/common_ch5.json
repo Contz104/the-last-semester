@@ -1,0 +1,102 @@
+{
+	"title": "Bab 5 — Pertengahan Semester",
+	"entries": {
+		"0": {
+			"overline": "LALUAN UMUM",
+			"title": "Bab 5 — Pertengahan Semester",
+			"subtitle": "Hujan Monsun, Tarikh Akhir & Tekanan Sunyi"
+		},
+		"1": {
+			"text": "Minggu ketujuh tiba bersama hujan monsun Melaka yang enggan reda. Air hujan mencurah-curah membasahi laluan berbumbung sementara exam midterm, penilaian makmal, dan tarikh akhir projek semuanya berhimpun dalam minggu yang sama."
+		},
+		"2": {
+			"text": "Ingat ya, exam midterm Struktur Data tepat jam 9 pagi hari Khamis, dan dokumentasi makmal akan ditutup di portal pada tengah malam esok. Atur masa masing-masing elok-elok—berjaga sampai pagi jarang sekali menghasilkan kod yang kemas."
+		},
+		"3": {
+			"text": "Dr. Nadia Rahman cakap 'atur masa elok-elok' macam aku tak ada tiga kuiz, dua assignment, dengan krisis hidup mengejut yang semuanya nak kena settle dalam masa empat puluh lapan jam."
+		},
+		"4": {
+			"text": "Berhenti main ranked tiga malam je, gerenti kau hidup lagi, Daniel."
+		},
+		"5": {
+			"text": "Menjelang pukul 10 malam, suasana Perpustakaan Pusat menjadi hening di bawah cahaya lampu meja yang kuning keemasan. Titisan hujan meluncur laju di cermin tingkap yang tinggi sementara para pelajar tekun membongkok di depan skrin laptop dan nota yang penuh tanda warna-warni."
+		},
+		"6": {
+			"text": "Baru satu aras sahaja, sudah jelas kelihatan betapa berbezanya cara setiap orang menanggung bahang minggu midterm. Di meja hujung, Aisyah sedang menuangkan teh halia panas untuk rakan sekelasnya walaupun wajahnya sendiri kelihatan pucat. Di tingkat atas sayap pengkomputeran, lampu meja kerja Nadia masih menyala. Dekat ruang rehat, Farah dan Mira bertungkus-lumus mengejar tarikh akhir projek kritikan video Mass Comm. Dan di tepi tingkap, Sofia duduk sendirian, menyelak helaian buku dengan tenang."
+		},
+		"7": {
+			"prompt": "Kau ambil rehat lima belas minit daripada mengulang kaji untuk regangkan kaki. Siapa yang kau nak jenguk dulu?",
+			"choices": {
+				"check_aisyah": "Pergi ke meja Aisyah dan bertegas suruh dia rehat betul-betul selama sepuluh minit.",
+				"check_nadia": "Singgah ke makmal Fakulti Pengkomputeran untuk tolong Nadia siapkan stress test kodnya.",
+				"check_farah": "Belikan Milo panas kat kedai serbaneka untuk Farah dan Mira yang tengah pulun edit video.",
+				"check_sofia": "Duduk diam di depan Sofia dekat tepi tingkap perpustakaan yang dibasahi hujan.",
+				"cram_daniel": "Balik Bilik 304 awal untuk selamatkan Daniel daripada mimpi ngeri pointer."
+			}
+		},
+		"8": {
+			"text": "Eh—{player_name}! Nah, saya bawa termos lebih berisi teh halia madu, sesuai untuk cuaca hujan ni. Awak okey ke hadap midterm Sains Komputer?"
+		},
+		"9": {
+			"text": "Saya okey je. Awak tu yang asyik jaga orang lain padahal tangan sendiri dah sejuk beku. Letak flashcard tu tepi sepuluh minit dan minum teh awak sendiri, Aisyah."
+		},
+		"10": {
+			"text": "...Kantoilah ni, ya? Baiklah, sepuluh minit. Terima kasih sebab perasan, {player_name}—kadang-kadang saya terlupa yang saya pun boleh perlahankan rentak sekali-sekala."
+		},
+		"12": {
+			"text": "{player_name}? Apa awak buat kat makmal pukul sepuluh setengah malam ni? Kejap—jangan cakap awak jumpa lagi satu edge case."
+		},
+		"13": {
+			"text": "Tak adalah, saya nampak lampu makmal masih menyala dari seberang dataran. Awak dah empat jam tenung memory leak tu—tepi sikit, biar sepasang mata lagi tolong semak kod ujian tu."
+		},
+		"14": {
+			"text": "...Saya boleh je handle sendiri, tahu tak. Tapi—yalah, okey. Ada orang yang tak gelabah bila tengok error log merah menyala ni sebenarnya membantu juga. Terima kasih."
+		},
+		"16": {
+			"text": "Biar betul—Milo panas DENGAN karipap?! {player_name}, awak ni diam-diam penyelamat kiriman dewa Mass Comm ke apa? Timeline edit saya dah crash dua kali, sikit lagi je nak menangis!"
+		},
+		"17": {
+			"text": "Awak memang penyelamat. Dia degil tak nak rehat selagi colour grading tak nampak ngam."
+		},
+		"18": {
+			"text": "Okey, semangat naik balik 100%! Tapi serius—terima kasih sebab muncul masa lawak saya sendiri dah tak menjadi malam ni, {player_name}."
+		},
+		"20": {
+			"text": "Bunyi hujan ni buat seluruh perpustakaan rasa macam berada di dasar air. Bukan ke awak patut hafal sorting algorithm sekarang?"
+		},
+		"21": {
+			"text": "Kalau saya baca satu muka surat lagi pasal binary tree malam ni, silap hari bulan nama sendiri pun saya lupa. Macam mana dengan tesis tahun akhir awak?"
+		},
+		"22": {
+			"text": "Lancar. Menulis tentang sebab manusia memendam hal yang tak terucap terasa anehnya mendamaikan pada pukul sebelas malam. Duduklah selama mana awak nak, {player_name}—ditemani dalam suasana tenang macam ni benda paling jarang dapat waktu minggu exam."
+		},
+		"24": {
+			"text": "BRO! Kau bawa Maggi Kari lepas tu sanggup ajar aku linked list?! Nah, ambillah headset gaming aku ni—kau rasmi jadi roommate paling padu dalam sejarah Blok B!"
+		},
+		"25": {
+			"text": "Sepanjang dua jam berikutnya, kipas siling terus berdengung di atas bungkusan mi segera dan contengan rajah pointer sehinggalah Daniel akhirnya berhenti mengeluh melihat compiler warning."
+		},
+		"26": {
+			"text": "Menjelang petang Jumaat, kertas midterm terakhir selamat dihantar. Seluruh kampus terasa lapang dan lega walaupun hujan renyai masih membasahi halaman."
+		},
+		"27": {
+			"text": "KITA SELAMAT, BRO!! Separuh sel otak aku dah terkubur, {player_name}, tapi kita lepas! Hakim cakap Malam Kampus Pertengahan Semester mula esok waktu senja—semua orang turun!"
+		},
+		"28": {
+			"prompt": "Macam mana kau nak lepaskan penat lepas habis kertas exam terakhir ni?",
+			"choices": {
+				"celebrate_group": "Terus ke kafe dengan Daniel untuk raikan dengan teh tarik dan pisang goreng.",
+				"quiet_rain_walk": "Jalan tenang lima minit dulu menyusuri laluan berbumbung sambil layan bunyi hujan."
+			}
+		},
+		"29": {
+			"text": "Pisang goreng panas waktu hujan—haa, INI baru healing tahap tertinggi gaya Malaysia!"
+		},
+		"31": {
+			"text": "Berdiri di bawah bumbung sambil tempias hujan yang sejuk menyapa taman, beban sepanjang minggu lalu perlahan-lahan terangkat—meninggalkan rasa damai yang langsung tidak pernah aku duga sewaktu mula-mula tiba di Melaka."
+		},
+		"32": {
+			"text": "Minggu midterm akhirnya berlalu pergi. Malam esok, seluruh kampus bakal berkumpul di tepi tasik."
+		}
+	}
+}

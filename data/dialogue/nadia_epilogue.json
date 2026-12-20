@@ -1,0 +1,131 @@
+{
+	"id": "nadia_epilogue",
+	"title": "Epilogue — Beyond the Last Line",
+	"route": "nadia",
+	"next_chapter": "",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "epilogue",
+			"bgm_fade": 2.2,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "NADIA ROUTE — EPILOGUE",
+			"title": "Beyond the Last Line",
+			"subtitle": "Four Months Later — Universiti Seri Angkasa",
+			"duration": 3.4
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"bgm": "epilogue",
+			"bgm_fade": 2.0,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Four months later, warm late-afternoon sunlight slants across Workstation 14 in Lab 3. On the monitor in front of me, the cursor blinks steadily at line 452 of 'scheduler_core.py.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For the first two months, I couldn't bring myself to open the repository at all. Every time I looked at Nadia's silver USB drive on my desk, it felt like betraying her to type a single character without her leaning over my shoulder to argue about my variable names."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Then one rainy evening, I opened the second folder on N-01—her neat isometric UI sketches and a short readme file she had drafted the week before qualifiers: 'Open-source public transit & campus accessibility engine for Malaysian students. Built honestly, meant to be finished and shared.'"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "I run the full integration benchmark suite one final time. Ten thousand simulated Melaka transit queries stream across the terminal. Seconds later, one crisp green summary line prints at the bottom: '48/48 tests passed — 0 failures — 1.4ms average latency.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "At line 412, right above the forty clean shutdown lines I wrote in her exact style, I leave her original comment completely untouched—just changing 'TODO' to 'DONE.' Then I push release v1.0 of 'project-angkasa' to the public open-source archive under both our names, putting hers first."
+		},
+		{
+			"type": "line",
+			"bg": "auditorium",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"center": { "id": "dr_nadia_rahman", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "daniel", "expression": "smiling", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Two days later, during the Faculty of Computing's end-of-year student showcase at the University Auditorium, 'project-angkasa' goes live on campus tablets—mapping accessible walkways and real-time shuttle timings for every student at Universiti Seri Angkasa."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "The university administration has adopted the transit scheduler permanently, {player_name}—and Nadia's parents asked me to tell you that seeing her name on the opening screen meant more to them than words can express. Her younger brother is doing well back in school, and the court proceedings concluded justly last week."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Zero bugs in front of a full auditorium, bro—and two first-years already forked the repository to add bus stops in Melaka town. Nadia would've acted all cool about it, then secretly stared at the star count all night."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "She'd also have left seventeen nitpicky review comments on my README formatting. ...Yeah. I think she would've liked it."
+		},
+		{
+			"type": "line",
+			"bg": "campus_convenience_store",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "After the showcase wraps up, I stop by the campus convenience store beneath the warm glow of dusk and pull two chilled cans of unsweetened black-roast latte from the glass fridge."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Standing by the lakeside railing where golden sunset light shimmers across the water, I set one cold can quietly beside me on the timber rail, pop open the other, and take a slow sip."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "nadia_flag_gaming_rematch" },
+			"speaker": "narrator",
+			"text": "I still owe her a fourth arcade round, an iced matcha latte, and an honest apology for ever thinking she was just an intimidating perfectionist."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "In my jacket pocket, the cool silver keychain drive—'N-01'—clinks softly against my keys. Life never gave us the neat, deterministic ending we wished we could write. There are always things beyond any plan we make, things we cannot control."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Yet her code is running on every screen across campus, her family is safe, and every time I open a terminal and refuse to take a dishonest shortcut, a part of her stubborn brilliance keeps moving forward—beyond the last line."
+		},
+		{
+			"type": "ending",
+			"ending_id": "the_unfinished_code",
+			"title": "The Unfinished Code",
+			"subtitle": "Nadia Route Complete — The Things We Cannot Control"
+		}
+	]
+}

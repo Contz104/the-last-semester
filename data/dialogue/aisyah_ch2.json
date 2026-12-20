@@ -1,0 +1,432 @@
+{
+	"id": "aisyah_ch2",
+	"title": "Chapter 2 — Sweet Afternoon",
+	"route": "aisyah",
+	"next_chapter": "aisyah_ch3",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "aisyah",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "AISYAH ROUTE — THE MEANING OF TIME",
+			"title": "Chapter 2 — Sweet Afternoon",
+			"subtitle": "Flour, Pandan Leaves & Potted Herbs",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "local_cafe",
+			"bgm": "aisyah",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "aisyah", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Saturday morning smells like toasted butter, roasted coffee beans, and fresh pandan leaves. A small shophouse café near the quieter edge of Melaka town lets Aisyah use its warm timber prep counter before the afternoon rush begins."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Welcome to baking bootcamp, {player_name}! Aprons are on the hook by the espresso machine—and yes, you are required to wear one. Even Computer Science majors aren't immune to flying icing sugar."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "I feel slightly underdressed without a safety manual. Do I get a certificate if I survive without setting off the smoke alarm?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "laughing" }
+			},
+			"speaker": "aisyah",
+			"text": "Better—you get half a tin of warm pandan gula melaka butter cookies! Come here, let me show you the setup."
+		},
+		{
+			"type": "line",
+			"cg": "cg_aisyah_02_baking",
+			"speaker": "narrator",
+			"text": "On the wooden counter sit glass bowls of softened butter, finely chopped dark palm sugar, a small bottle of emerald-green pandan extract Aisyah blended from real leaves, and a neatly laminated handwritten recipe card with neat margin notes."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Rule number one: baking is chemistry with better smells. You cream the butter and sugar until it turns pale and fluffy, then fold the flour gently. If you beat it too aggressively, the cookies come out tough."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Got it. Treat the dough like fragile production code—no sudden brute-force edits. Let me measure the flour."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I carefully spoon sifted flour onto the digital kitchen scale, nudging it grain by grain until the display reads an exact 240.0 grams. Beside me, Aisyah watches with wide, amused eyes."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Did you just remove three individual grains of flour with a teaspoon so it wouldn't say 241?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Off-by-one errors have ruined stronger men than me, Aisyah. Don't underestimate precision."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Hahaha! Wait—hold still! You flicked the spoon too hard and there's a white streak right across your eyebrow!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Before I can rub it with my own flour-dusted fingers and make it twice as bad, Aisyah steps closer with a clean folded napkin and gently dabs the flour off my brow. For two seconds, the café seems to go completely still—all I notice is the soft scent of vanilla and pandan and the quiet warmth of her smile."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "embarrassed" },
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "aisyah",
+			"text": "Th-there! All clean. Sorry, I just moved without thinking—you looked like a very serious elderly wizard."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Fair trade—you've got a tiny smudge of flour on your cheek too, right next to your dimple. Let's call it a draw."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Alright, alright—back to the dough before the butter melts in Melaka heat! We have two trays ready to shape. How should we finish them?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_ch2_baking_style",
+			"prompt": "Two baking trays of fragrant green pandan dough sit before you.",
+			"choices": [
+				{
+					"id": "traditional_piped",
+					"text": "Follow Aisyah's grandmother's classic swirl pattern with a tiny cube of gula melaka pressed into the centre.",
+					"affection": { "aisyah": 3 },
+					"set_flags": { "aisyah_cookie_classic": true },
+					"jump_label": "ch2_bake_classic"
+				},
+				{
+					"id": "playful_shapes",
+					"text": "Try shaping half the tray into little stars and leaves—even if mine turn out lopsided.",
+					"affection": { "aisyah": 2 },
+					"set_flags": { "aisyah_cookie_stars": true },
+					"jump_label": "ch2_bake_stars"
+				}
+			]
+		},
+		{
+			"label": "ch2_bake_classic",
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "You actually remembered the centre crumb trick! My nenek used to say the melted gula melaka at the heart of the cookie is the secret—you only taste it once you break past the crisp edge."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Guided by her steady hands, my third and fourth swirls actually start resembling real cookies instead of abstract topology. She beams like I've just passed a surgical exam."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_oven_wait"
+		},
+		{
+			"label": "ch2_bake_stars",
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "laughing" }
+			},
+			"speaker": "aisyah",
+			"text": "Okay, your leaf looks gorgeous—and that star right there looks slightly like a sleepy starfish, which honestly makes it my favourite one on the entire tray."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "It's artisanal. People in Kuala Lumpur pay eighteen ringgit for lopsided artisanal biscuits."
+		},
+		{
+			"label": "ch2_oven_wait",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Once the trays slide into the warm deck oven, we sit at a sunlit corner table by the café window with two glasses of iced honey lemon while the sweet, buttery aroma slowly fills the whole shophouse."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "While wiping her hands, Aisyah pulls a small, palm-sized cream-bound notebook from her tote bag and jots two quick lines inside with a brown-ink gel pen."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Is that your recipe book, or are you grading my kitchen performance out of ten?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "aisyah",
+			"text": "Haha, neither! Well—sort of neither. It's a habit I picked up a few years ago. I call it my 'Small Good Things' notebook."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "Whenever a day has something small I don't want to forget—a nice cloud shape, a stray campus cat falling asleep on a warm car hood, or someone removing three grains of flour off a kitchen scale—I write one line down."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Wait—did I actually make it into the official archive for weighing flour?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Under today's date, right next to 'smelled pandan baking in the morning sun.' On hard weeks, flipping back through ordinary little sentences reminds me how many good days I've already lived."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The oven timer chimes softly—a crisp, cheerful bell. When Aisyah lifts the trays out, the edges of the pandan cookies are toasted to a delicate golden lace, filling the air with warm caramelised palm sugar."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We pack a ribboned tin for Daniel and the dorm floor, another for Aisyah's roommates, and eat two warm ones straight off the cooling rack. Crisp, buttery, and gently fragrant—genuinely the best thing I've eaten all semester."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_medicine",
+			"bgm": "campus_day",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "By early afternoon, the campus bus drops us back near Universiti Seri Angkasa. Before parting ways, Aisyah pauses along the bright white corridor overlooking the Faculty of Medicine's sunlit inner courtyard, where rows of terracotta pots line a low brick ledge."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Oh, give me five minutes before we head back! The afternoon sun was really fierce yesterday—I promised myself I'd check on my little herb corner and trim the mint before it gets woody."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_opt_gardening",
+			"prompt": "Aisyah reaches for a small green watering can tucked beneath the courtyard bench.",
+			"choices": [
+				{
+					"id": "help_gardening",
+					"text": "[Optional Scene] Roll up your sleeves and help her repot the rosemary and water the courtyard herbs.",
+					"affection": { "aisyah": 3 },
+					"set_flags": { "aisyah_flag_gardening_scene": true, "aisyah_flag_herb_caretaker": true },
+					"jump_label": "ch2_garden_opt"
+				},
+				{
+					"id": "watch_and_chat",
+					"text": "Sit on the low stone ledge beside her with the cookie tin and keep her company while she waters them.",
+					"affection": { "aisyah": 1 },
+					"jump_label": "ch2_garden_short"
+				}
+			]
+		},
+		{
+			"label": "ch2_garden_opt",
+			"type": "line",
+			"cg": "cg_aisyah_03_gardening",
+			"bgm": "aisyah",
+			"bgm_fade": 1.4,
+			"speaker": "narrator",
+			"text": "We kneel side by side on the sunlit courtyard tiles. Between us sit four clay pots of thriving Malaysian mint, young pandan shoots, sweet basil, and a sturdy bush of fragrant rosemary whose leaves release a crisp pine scent the moment my fingers brush them."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Careful with the roots—loosen the soil gently like you're untangling headphones. There! Now scoop two handfuls of fresh potting mix around the edges."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "First cookies, now horticulture. You're quietly turning a shut-in programmer into a functional adult."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Haha, every human being should grow at least one living green thing! When you spend all week staring at screens or textbooks, it's easy to forget how slowly real things grow."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "You can't rush rosemary. You can't argue with a monsoon cloud either. All you can do is give it clean water, a bit of shade when the afternoon glare gets harsh, and trust that it'll keep blooming even on days you can't be there to watch it."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Something in that last sentence catches softly in my chest. She says it lightly, patting damp soil around the tender stem, sunlight glinting on the tiny droplets clinging to the leaves."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aiman",
+			"text": "Whenever clinical tutorials keep you stuck inside—or if you ever have to go back to town for a weekend—just text me. I'll come over and make sure your rosemary doesn't stage a rebellion."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "aisyah",
+			"text": "Really? You'd actually walk all the way across campus from Computing just to water my herbs?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Consider it official co-custody. Just don't let me forget which one needs less water."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Rosemary likes dry feet, mint drinks like Daniel after futsal. Easy! Thank you, {player_name}... honestly, knowing someone else cares about this little corner makes me really happy."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_garden_close"
+		},
+		{
+			"label": "ch2_garden_short",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Look—the rosemary put out three new shoots since last week! Plants are so forgiving when you pay even a tiny bit of attention to them."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "If you ever get stuck in a long lab and can't make it down here, tell me. I can manage a watering can without breaking anything."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "I'll definitely hold you to that one day!"
+		},
+		{
+			"label": "ch2_garden_close",
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "We rinse the soil off our hands at the courtyard tap and stroll slowly back along the edge of the university lake as the afternoon fades into golden dusk. My hoodie still smells faintly of pandan, roasted butter, and crushed rosemary."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Wait—before we split up, take this!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She presses the small laminated recipe card into my palm, tucked neatly under the ribbon of the cookie tin."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "My backup copy of the pandan butter cookie recipe! That way, even when I'm not standing next to you yelling about oven temperatures, you'll still remember how to make them."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" }
+			},
+			"speaker": "aiman",
+			"text": "Wait—why wouldn't you be standing next to me? We've got at least two more years of university left."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "For half a heartbeat, Aisyah's fingers tighten around her tote strap. Then her warm, familiar smile returns—so quick and effortless that I almost convince myself I imagined the shadow crossing her eyes."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Oh, medical clinical rotations in Year Four send us all over the state! Better train my assistant early while I still have the chance, right?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Fair point. I'll guard the sacred pandan formula with my life."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She waves once more from the footbridge before disappearing beneath the warm lantern glow toward the dormitories. Watching her go, I slip the little laminated recipe card carefully into my jacket pocket—not realizing yet how dearly I will one day hold onto it."
+		}
+	]
+}

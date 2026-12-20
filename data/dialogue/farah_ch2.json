@@ -1,0 +1,231 @@
+{
+	"id": "farah_ch2",
+	"title": "Chapter 2 — Through the Lens",
+	"route": "farah",
+	"next_chapter": "farah_ch3",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "farah",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — MEMORIES THAT STAY",
+			"title": "Chapter 2 — Through the Lens",
+			"subtitle": "Aperture, Scratched Lens Caps & Campus Cats",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "old_academic_building",
+			"bgm": "farah",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Tuesday afternoon sunlight slants diagonally through the timber louvres of the Old Academic Building, painting crisp stripes of gold across the worn terrazzo tiles. Farah unhooks the leather strap from her neck and drapes her retro silver-and-black camera gently over my shoulders."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Alright, Professor Code—manual mode only! Aperture dial is on the lens ring, shutter speed sits under your right thumb. Think of exposure like balancing three variables in an equation: light, motion, and focus."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Speaking my language already. Wait—your lens cap has a huge diagonal scratch across the corner. Want me to help you order a replacement online?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "playful" }
+			},
+			"speaker": "farah",
+			"text": "No way! I got that scratch climbing a mossy stone wall in Malacca trying to photograph a hornbill at six in the morning! Scratches mean your camera actually lived somewhere instead of sitting in a dry box."
+		},
+		{
+			"type": "line",
+			"cg": "cg_farah_02_photo_walk",
+			"unlock_memory": "mem_farah_02_campus_lens",
+			"speaker": "narrator",
+			"text": "Standing close beside my shoulder so we can both inspect the viewfinder framing, Farah reaches lightly over my hand to nudge the aperture ring two clicks left. Her sleeve smells faintly of warm sunshine and citrus hand cream."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "There—f/2.8! Look through the eyepiece now. See how the corridor dust motes glow while the background softens? Don't wait for something dramatic—wait for the light to feel honest, then press halfway to focus..."
+		},
+		{
+			"type": "line",
+			"sfx": "camera_shutter",
+			"speaker": "narrator",
+			"text": "Click. The crisp mechanical shutter vibrates gently against my fingertips. On the LCD preview, the quiet empty hallway looks strangely alive—golden light pooling across an ordinary campus corridor I had walked past fifty times without truly seeing."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" },
+				"right": { "id": "farah", "expression": "excited" }
+			},
+			"speaker": "farah",
+			"text": "WHOA!! Look at those leading lines!! Okay, rookie, now I'm mildly threatened—you're a natural!"
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_afternoon",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "playful" }
+			},
+			"speaker": "narrator",
+			"text": "We wander across the main courtyard toward the covered walkway by the sports complex and cafeteria, trading the camera back and forth every few minutes."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_opt_photo_challenge",
+			"prompt": "Farah taps her watch with a wicked competitive grin: \"Ten-minute campus photo challenge!\"",
+			"choices": [
+				{
+					"id": "accept_cat_challenge",
+					"text": "[Optional Scene] Take her up on a ten-minute campus photo hunt around the sports complex and cafeteria—loser buys iced teh ais.",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_flag_photo_challenge": true },
+					"jump_label": "ch2_opt_challenge"
+				},
+				{
+					"id": "slow_lakeside_practice",
+					"text": "Skip the sprint and walk slowly toward the university lake to practice sunset exposure instead.",
+					"affection": { "farah": 1 },
+					"jump_label": "ch2_lakeside_frame"
+				}
+			]
+		},
+		{
+			"label": "ch2_opt_challenge",
+			"type": "line",
+			"bg": "sports_complex",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "excited" }
+			},
+			"speaker": "narrator",
+			"text": "Rule one: capture the funniest unscripted campus moment in ten minutes. Outside the Sports Complex, I spot a chubby orange campus cat fast asleep right on top of a 'NO PARKING' cone—crouch carefully to frame the shot—and immediately lose my balance on a stray pebble."
+		},
+		{
+			"type": "line",
+			"sfx": "camera_shutter",
+			"characters": {
+				"right": { "id": "farah", "expression": "laughing" }
+			},
+			"speaker": "farah",
+			"text": "HAHAHAHA!! OH NO—DID YOU JUST TAKE A PERFECT LOW-ANGLE SELFIE OF YOUR OWN SHOELACE WHILE THE CAT JUDGED YOU?!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "embarrassed" }
+			},
+			"speaker": "aiman",
+			"text": "That cat clearly coordinated with the pebble. Delete that immediately—wait, why are you zooming in on the cat's unimpressed face?!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "farah",
+			"text": "Because this single frame is going straight into my personal 'Moments That Cured My Bad Mood' folder! Alright—technically I won, so I'll be generous and split two glasses of teh ais with you at the cafeteria!"
+		},
+		{
+			"label": "ch2_lakeside_frame",
+			"type": "line",
+			"bg": "university_lake_afternoon",
+			"bgm": "farah",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "By late afternoon we reach the university lake. Warm light glints off gentle ripples while Farah leans against the timber rail, laughing as she wipes a strand of wavy brown hair back behind her gold hairclip—not realizing I still have her camera raised."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_ch2_framing_subject",
+			"prompt": "Your finger rests lightly over the shutter release.",
+			"choices": [
+				{
+					"id": "snap_candid_farah",
+					"text": "Give her a quiet \"one... two...\" and capture her genuine candid laugh against the sunlit water.",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_ch2_snapped_her": true },
+					"jump_label": "ch2_snap_farah"
+				},
+				{
+					"id": "snap_lake_reflection",
+					"text": "Frame the quiet shimmer of the rain trees reflected across the lake surface.",
+					"affection": { "farah": 2 },
+					"set_flags": { "farah_ch2_snapped_lake": true },
+					"jump_label": "ch2_snap_lake"
+				}
+			]
+		},
+		{
+			"label": "ch2_snap_farah",
+			"type": "line",
+			"sfx": "camera_shutter",
+			"characters": {
+				"right": { "id": "farah", "expression": "surprised" }
+			},
+			"speaker": "farah",
+			"text": "W-wait! Did you just turn my own two-second countdown against me?! Let me see the screen—hey... wait a second..."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "Her playful protest trails off softly as she looks at the glowing preview—a warm, completely unguarded smile framed by sunlit leaves. A faint pink flush rises along her cheeks."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "I'm always the one hiding behind the lens... I forgot what it feels like when someone actually bothers to take a nice picture of me. Keep that one on the card, okay, {player_name}?"
+		},
+		{
+			"type": "jump",
+			"target": "ch2_end"
+		},
+		{
+			"label": "ch2_snap_lake",
+			"type": "line",
+			"sfx": "camera_shutter",
+			"characters": {
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "farah",
+			"text": "Ooh, crisp focus on the water ripples! You really do have a calm eye, {player_name}. Half my classmates try to cram ten things into one frame—you know how to let a quiet scene breathe."
+		},
+		{
+			"label": "ch2_end",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "When I hand the retro camera back over her shoulder, our fingers brush warmly along the worn leather strap. Walking back toward the main campus gates as dusk gathers, I realize I've started noticing light and little moments everywhere—just because Farah taught me where to look."
+		}
+	]
+}

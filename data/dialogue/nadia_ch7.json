@@ -1,0 +1,283 @@
+{
+	"id": "nadia_ch7",
+	"title": "Chapter 7 — The Last Decision",
+	"route": "nadia",
+	"next_chapter": "nadia_ch8",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": {
+				"clear": true
+			},
+			"overline": "NADIA ROUTE — THE THINGS WE CANNOT CONTROL",
+			"title": "Chapter 7 — The Last Decision",
+			"subtitle": "Line 412, A Silver Drive & The Night Before Finals",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"bgm": "nadia",
+			"bgm_fade": 1.5,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "smiling",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Friday evening—less than sixteen hours before the National Systems Challenge finals. Inside Lab 3, Workstation 14 hums quietly while our live integration monitor ticks cleanly past 99.6% completion."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Almost there. Just forty lines of graceful-shutdown cleanup left at line 412 of scheduler_core—and then we lock the release build, grab proper hot supper, and actually sleep before tomorrow morning's showcase."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Look at line 412—did you actually leave a comment that says '// Finish edge-case cleanup tomorrow after coffee with {player_name}'?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "embarrassed"
+				}
+			},
+			"speaker": "nadia",
+			"text": "I'll delete it before the judges inspect the source tree! Probably. Unless you forget to buy the coffee, in which case I'm leaving it in as permanent public evidence."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For twenty warm minutes, the week's storm feels miles away. She backs up the entire repository onto her sleek silver keychain USB drive—'N-01'—and leans back in her rolling chair with a small, satisfied stretch."
+		},
+		{
+			"type": "line",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.4,
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Then her phone vibrates sharply across the laminate desk—three times in a row. Caller ID: 'Adam (Little Brother).' Nadia's smile vanishes instantly as she grabs the receiver and presses it to her ear."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "worried"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Adam? Slow down—what's wrong? ...Wait, outside the house right now? Did Dad call the investigating officer already? Okay—lock the front grille, stay away from the windows, keep Mum inside the back room! I'm calling a car right now—don't open the gate for anyone except police!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "serious"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Nadia—what happened?! Did those men go to your family's house?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "serious"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Two cars parked across from my parents' terrace lane right after Maghrib—shouting at my dad from outside the gate to drop tomorrow's court statement. My dad already called the district police station and a patrol car is on its way, but Adam is panicking and my mum's blood pressure is spiking."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Without hesitation, Nadia pulls her silver USB drive from the tower, grabs her jacket, and books a taxi straight from the campus entrance toward her family's residential neighbourhood twenty minutes away."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Wait—let me come with you! You shouldn't go into that situation alone!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "angry"
+				}
+			},
+			"speaker": "nadia",
+			"text": "NO, {player_name}! Stop! The police are already heading there, and I'm not letting you walk anywhere near men who have nothing to lose! Besides—if my family needs me at the station tonight, somebody has to be at the University Auditorium at eight tomorrow morning with project-angkasa."
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_night",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "sad",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "worried",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Beneath the warm amber floodlights of the Universiti Seri Angkasa entrance archway, distant thunder rumbles low over the dark hills. Headlights turn down the avenue two hundred metres away—her ride arriving."
+		},
+		{
+			"type": "line",
+			"cg": "cg_nadia_05_final",
+			"speaker": "narrator",
+			"text": "Before stepping toward the curb, Nadia turns back to face me. She takes my hand and presses the cool metal of her silver keychain USB drive—'N-01'—squarely into my palm, closing my fingers gently around it."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Hold onto N-01 for me, {player_name}. Everything's on there—every build, every test, my competition slides, even my ugly midnight sketch notes. If I'm stuck giving statements at the police station until dawn, promise me you'll bring it to the auditorium and show them what we built."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I don't care about a trophy right now, Nadia! Just promise me you'll wait outside the lane until the patrol car is actually there—don't walk up to those men by yourself!"
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "I promise I'll be careful. You know me—I always check the edge cases first."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For a fleeting second, her brave, sharp smile softens into something completely bare and luminous—eyes glistening beneath the warm amber lamps."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Hey, {player_name}... I spent four years believing that if I just worked hard enough, scored high enough, and stayed sharp enough, I could control every bad thing waiting outside the door. I was wrong. Some things are bigger than any code we write."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "nadia_flag_ambitions_shared"
+			},
+			"speaker": "nadia",
+			"text": "Meeting you—building something honest together, laughing in an arcade, not having to pretend I'm invincible—that was the best unscheduled thing that ever happened to me."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "When this is over tomorrow morning, buy me two unsweetened canned coffees and let me finish line 412, okay?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_ch7_final_words",
+			"prompt": "The taxi slows beside the entrance curb, headlights cutting through the humid night air.",
+			"choices": [
+				{
+					"id": "vow_finish_together",
+					"text": "Grip her hand warmly around the silver drive. \"I'll guard N-01 with my life—and I'm not touching line 412 until you're sitting back beside me at Workstation 14.\"",
+					"affection": {
+						"nadia": 4
+					},
+					"set_flags": {
+						"nadia_vow_finish_code": true
+					},
+					"jump_label": "ch7_vow_code"
+				},
+				{
+					"id": "vow_wait_for_safe",
+					"text": "Pull her into a brief, fierce embrace. \"Text me the second you're inside safely with the police there. I'll be waiting right here by the lab for you, Nadia.\"",
+					"affection": {
+						"nadia": 4
+					},
+					"set_flags": {
+						"nadia_vow_wait_for_you": true
+					},
+					"jump_label": "ch7_vow_wait"
+				}
+			]
+		},
+		{
+			"label": "ch7_vow_code",
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Haha... deal. Don't you dare let anyone refactor my scheduler while my back is turned, {player_name}."
+		},
+		{
+			"type": "jump",
+			"target": "ch7_departure"
+		},
+		{
+			"label": "ch7_vow_wait",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her arms tighten briefly around my shoulders—just one warm, steady heartbeat against the rising night wind—before she steps back with renewed resolve."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "First text the moment we're safe—I swear it. Thank you for always showing up for me, {player_name}."
+		},
+		{
+			"label": "ch7_departure",
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "sad"
+				},
+				"right": {
+					"exit": "slide_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "The car door clicks shut. Through the rear window, Nadia lifts one hand in a small, steady wave as red taillights dissolve into the dark Melaka road—right as the first cold drops of monsoon rain begin falling across the archway."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Standing alone beneath the glass canopy with her silver USB drive clutched tightly in my fist, I watch the empty avenue long after the lights vanish, whispering the only prayer I know: let the police get there first."
+		}
+	]
+}

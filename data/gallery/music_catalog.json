@@ -1,0 +1,116 @@
+{
+	"tracks": [
+		{
+			"id": "main_menu",
+			"title": "Main Menu Theme",
+			"category": "Main Menu",
+			"associated_with": "Title Screen — Universiti Seri Angkasa",
+			"description": "Warm sunset piano and gentle harmonies introducing Aiman's final semester in Melaka.",
+			"default_unlocked": true
+		},
+		{
+			"id": "campus_day",
+			"title": "Campus Day Theme",
+			"category": "Campus Life",
+			"associated_with": "Prologue & Common Route",
+			"description": "Bright, breezy daytime motif accompanying lectures, hallways, and everyday campus life.",
+			"default_unlocked": false
+		},
+		{
+			"id": "campus_evening",
+			"title": "Campus Evening Theme",
+			"category": "Campus Life",
+			"associated_with": "Late-Afternoon Walks",
+			"description": "Golden-hour reflections along the Universiti Seri Angkasa boardwalk.",
+			"default_unlocked": false
+		},
+		{
+			"id": "campus_night",
+			"title": "Campus Night Theme",
+			"category": "Campus Life",
+			"associated_with": "Dormitory & Late Nights",
+			"description": "Quiet nocturnal ambiance beneath campus streetlamps.",
+			"default_unlocked": false
+		},
+		{
+			"id": "comedy",
+			"title": "Comedy Theme",
+			"category": "Comedy",
+			"associated_with": "Cafeteria & Room 304 Banter",
+			"description": "Playful, upbeat rhythm for lighthearted student mishaps.",
+			"default_unlocked": false
+		},
+		{
+			"id": "friendship",
+			"title": "Friendship Theme",
+			"category": "Friendship",
+			"associated_with": "Daniel, Hakim & Mira",
+			"description": "Warm accompaniment for camaraderie and everyday university support.",
+			"default_unlocked": false
+		},
+		{
+			"id": "romance",
+			"title": "Romance Theme",
+			"category": "Romance",
+			"associated_with": "Tender Heart-to-Heart Moments",
+			"description": "Soft melodic theme marking genuine romantic closeness.",
+			"default_unlocked": false
+		},
+		{
+			"id": "aisyah",
+			"title": "Aisyah Theme — Warmth in Small Hours",
+			"category": "Aisyah Theme",
+			"associated_with": "Aisyah (Medicine)",
+			"description": "Gentle, comforting melodies reflecting Aisyah's warmth, baking afternoons, and quiet kindness.",
+			"default_unlocked": false
+		},
+		{
+			"id": "nadia",
+			"title": "Nadia Theme — Clean Architecture",
+			"category": "Nadia Theme",
+			"associated_with": "Nadia (Computer Science)",
+			"description": "Crisp, focused electronic-piano cadence echoing late-night lab sessions and sharp rivalry.",
+			"default_unlocked": false
+		},
+		{
+			"id": "farah",
+			"title": "Farah Theme — Sunlit Shutter",
+			"category": "Farah Theme",
+			"associated_with": "Farah (Mass Communication)",
+			"description": "Bright acoustic plucked theme full of playful energy, candid laughter, and Melaka sunshine.",
+			"default_unlocked": false
+		},
+		{
+			"id": "sofia",
+			"title": "Sofia Theme — Between the Margins",
+			"category": "Sofia Theme",
+			"associated_with": "Sofia (Psychology)",
+			"description": "Intimate nocturnal felt-piano chords evoking quiet hallways, books, and unspoken thoughts.",
+			"default_unlocked": false
+		},
+		{
+			"id": "emotional_piano",
+			"title": "Emotional Piano Theme",
+			"category": "Emotional Piano",
+			"associated_with": "Confessions & Turning Points",
+			"description": "Delicate solo piano carrying moments of vulnerability, honesty, and quiet reflection.",
+			"default_unlocked": false
+		},
+		{
+			"id": "tragedy",
+			"title": "Tragedy Theme — The Weight of Goodbye",
+			"category": "Tragedy",
+			"associated_with": "Route Climaxes",
+			"description": "Solemn, restrained elegy accompanying life's hardest farewells.",
+			"default_unlocked": false
+		},
+		{
+			"id": "epilogue",
+			"title": "Epilogue Theme — Memories That Remain",
+			"category": "Epilogue",
+			"associated_with": "Afterward & Reflection",
+			"description": "Bittersweet yet hopeful closing motif looking forward while honoring those we remember.",
+			"default_unlocked": false
+		}
+	]
+}

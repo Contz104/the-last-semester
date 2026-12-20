@@ -1,0 +1,181 @@
+{
+	"id": "nadia_ch8",
+	"title": "Chapter 8 — The Unfinished Code",
+	"route": "nadia",
+	"next_chapter": "nadia_epilogue",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "none",
+			"characters": {
+				"clear": true
+			},
+			"overline": "NADIA ROUTE — FINALE",
+			"title": "Chapter 8 — The Unfinished Code",
+			"subtitle": "Unanswered Messages & An Empty Workstation",
+			"duration": 3.2
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "rain",
+			"ambient_fade": 1.8,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "sad",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "10:14 p.m. Rain hammers steadily against the glass louvres of Room 304. My phone lies face-up beside Nadia's silver USB drive on my desk."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "At 9:35 p.m., one brief message came through from her: 'Almost at the residential lane. Rain is heavy, police patrol says five minutes out.' Since then—nothing. My replies sit beneath two grey ticks that refuse to turn blue."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "11:40 p.m. I dial her number once. Twice. Straight to voicemail. Telling myself her battery died or she's locked inside the station giving a statement, I pace the dark floor while thunder rolls over Melaka."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "At 1:18 a.m., my phone finally rings—not Nadia's name, but Dr. Nadia Rahman's office number."
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_rain",
+			"bgm": "tragedy",
+			"bgm_fade": 1.6,
+			"ambient": "rain",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "sad",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "dr_nadia_rahman",
+					"expression": "serious",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "serious",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By dawn, the rain has thinned to a cold mist across the university entrance. I don't even remember walking down the stairs from Block B. All I remember is Dr. Nadia Rahman's quiet, steady voice breaking slightly as she spoke the words no student ever expects to hear."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "The police notified the university dean's office an hour ago, {player_name}. Several men linked to an ongoing criminal investigation confronted Nadia's family outside their residential gate before the patrol units closed off the street."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "When the sirens approached, they panicked and fled down the narrow lane in their vehicle. Nadia stepped forward to pull her younger brother out of the driveway... the paramedics reached them within minutes, {player_name}, and her father and brother are safe. Nadia... she didn't make it through the night."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The sentence hangs in the damp morning air—impossibly simple, impossibly final. My brain tries to parse it like an invalid exception, searching for a rollback branch, a retry handler, an earlier commit where I stood in front of the taxi door and refused to let her go."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "sad"
+				}
+			},
+			"speaker": "daniel",
+			"text": "...{player_name}. Sit down on the bench, bro. I'm right here."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "The police have already arrested the individuals involved—her father's testimony and the campus gate footage ensured they won't walk away from what they did. As for the National Systems Challenge... the university has formally withdrawn our slot for today. Nobody expects anything from you right now."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"bgm": "tragedy",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "sad",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Later that afternoon, when the rest of the faculty is hushed and empty, my feet carry me automatically up the stairs to Lab 3—straight to Workstation 14 in the back corner."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Nothing has been touched since last night. Her crisp blue-ink tree diagrams still cover the whiteboard behind the monitors. A faint ring from yesterday's chilled canned latte still marks the corner of the desk beside her mouse pad."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "With unsteady fingers, I slide the silver keychain USB drive—'N-01'—into the front port and open 'project-angkasa.' The terminal window glows softly in the dimmed room, opening directly to 'scheduler_core.py.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Line 412 blinks patiently in white monospace text against a dark screen:"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "'// TODO: Finish edge-case cleanup tomorrow after coffee with {player_name}.'"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "nadia_vow_finish_code"
+			},
+			"speaker": "narrator",
+			"text": "'I'm not touching line 412 until you're sitting back beside me at Workstation 14.' The words I promised her beneath the entrance lamps echo painfully in the silent lab."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "nadia_vow_wait_for_you"
+			},
+			"speaker": "narrator",
+			"text": "'I'll be waiting right here by the lab for you, Nadia.' I kept my end—I came right back to the lab. Yet the chair beside mine will never be filled again."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I rest my forehead quietly against the cool edge of the desk as the tears I held back all morning finally break free. She did everything right—studied harder than anyone, built honest work, stood in front of the family she loved when it mattered most—and still, the world refused to play fair."
+		},
+		{
+			"type": "line",
+			"bgm": "none",
+			"bgm_fade": 2.4,
+			"speaker": "narrator",
+			"text": "You can debug every line you write, optimize every path, and guard every backup on a silver drive—and still have no control over what waits outside the lab."
+		}
+	]
+}

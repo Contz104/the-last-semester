@@ -1,0 +1,47 @@
+{
+	"title": "Demo Fasa 4 — Pilihan Kampus & Kemesraan",
+	"entries": {
+		"0": {
+			"text": "Kelas hari ni dah habis, {player_name}! Empat kumpulan berbeza tanya kalau kau lapang petang ni—kau nak pergi mana?"
+		},
+		"1": {
+			"prompt": "Macam mana kau nak luangkan petang kat Universiti Seri Angkasa?",
+			"choices": {
+				"study_aisyah": "Teman Aisyah di Perpustakaan Pusat untuk sesi ulang kaji yang tenang.",
+				"code_nadia": "Cabar Nadia dalam sesi debug pantas di Makmal Komputer.",
+				"photo_farah": "Tolong Farah ambil gambar kampus dekat Pusat Aktiviti Pelajar.",
+				"books_sofia": "Jumpa Sofia di Bangunan Akademik Lama untuk bertukar nota buku."
+			}
+		},
+		"2": {
+			"text": "Terima kasih sebab tolong simpan tempat untuk saya, {player_name}. Saya ada bawa biskut mentega yang saya buat sendiri untuk kita kongsi sambil ulang kaji!"
+		},
+		"4": {
+			"text": "Boleh tahan—algoritma sorting awak dua belas milisaat lebih pantas daripada saya. Jangan harap saya kalah lain kali."
+		},
+		"6": {
+			"text": "Gambar golden hour ni menjadi habis! Jom, teh ais kat mamak saya belanja!"
+		},
+		"8": {
+			"text": "Jarang jumpa orang yang betul-betul baca nota di tepi halaman. Terima kasih sebab sudi luangkan petang kat sini, {player_name}."
+		},
+		"9": {
+			"text": "Dah balik pun! Jadi, macam mana petang kau tadi?"
+		},
+		"10": {
+			"text": "Sekejap—tu biskut perpustakaan Aisyah yang terkenal tu ke? Bro, kau terus naik taraf dari orang asing jadi VIP kampus!"
+		},
+		"11": {
+			"text": "Kau terselamat dari sesi coding dengan Nadia dan dia betul-betul senyum? Memang tabik hormat."
+		},
+		"12": {
+			"text": "Biar aku teka—Farah ambil empat puluh gambar candid kau tengah berkelip mata?"
+		},
+		"13": {
+			"text": "Bangunan Akademik Lama? Sofia jarang sangat bercakap dengan sesiapa kat atas tu—mesti kau berjaya buat dia tertarik."
+		},
+		"14": {
+			"text": "Tamat Demonstrasi Pilihan & Kemesraan Fasa 4."
+		}
+	}
+}

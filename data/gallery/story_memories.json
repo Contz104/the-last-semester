@@ -1,0 +1,68 @@
+{
+	"smem_prologue_arrival": {
+		"id": "smem_prologue_arrival",
+		"category": "story",
+		"route": "prologue",
+		"chapter": "prologue_01",
+		"optional": false,
+		"title": "A New Beginning — Universiti Seri Angkasa",
+		"description": "Stepping through the sun-drenched gates of Universiti Seri Angkasa in Melaka with one suitcase and a quiet wish for an ordinary semester.",
+		"locked_hint": "Begin the Prologue to unlock this story memory.",
+		"artwork_path": "res://assets/backgrounds/time_variations/university_entrance_morning.jpg"
+	},
+	"smem_prologue_dorm304": {
+		"id": "smem_prologue_dorm304",
+		"category": "story",
+		"route": "prologue",
+		"chapter": "prologue_02",
+		"optional": false,
+		"title": "Room 304 & The First Tour",
+		"description": "Meeting Daniel—loud, loyal, and armed with campus shortcuts—before encountering four students who would change everything.",
+		"locked_hint": "Continue through the Prologue to unlock this story memory.",
+		"artwork_path": "res://assets/backgrounds/time_variations/dorm_room_304_night.jpg"
+	},
+	"smem_common_first_routine": {
+		"id": "smem_common_first_routine",
+		"category": "story",
+		"route": "common",
+		"chapter": "common_ch1",
+		"optional": false,
+		"title": "A New Routine",
+		"description": "Morning lectures, cafeteria teh tarik, and the surprisingly fast rhythm of Malaysian university life.",
+		"locked_hint": "Reach Chapter 1 of the Common Route to unlock this story memory.",
+		"artwork_path": "res://assets/backgrounds/time_variations/main_academic_building_afternoon.jpg"
+	},
+	"smem_common_group_assignment": {
+		"id": "smem_common_group_assignment",
+		"category": "story",
+		"route": "common",
+		"chapter": "common_ch2",
+		"optional": false,
+		"title": "Surviving the Group Project",
+		"description": "Deadlines, stubborn architectural debates in the Faculty of Computing, and learning to rely on teammates.",
+		"locked_hint": "Reach Chapter 2 of the Common Route to unlock this story memory.",
+		"artwork_path": "res://assets/backgrounds/faculties/faculty_computing.jpg"
+	},
+	"smem_common_campus_festival": {
+		"id": "smem_common_campus_festival",
+		"category": "story",
+		"route": "common",
+		"chapter": "common_ch3",
+		"optional": false,
+		"title": "Campus Activities & Laughter",
+		"description": "Lantern setups, camera clicks, and Hakim's endless energy turning an ordinary week into a shared festival.",
+		"locked_hint": "Reach Chapter 3 of the Common Route to unlock this story memory.",
+		"artwork_path": "res://assets/backgrounds/campus/student_activity_centre.jpg"
+	},
+	"smem_common_university_evening": {
+		"id": "smem_common_university_evening",
+		"category": "story",
+		"route": "common",
+		"chapter": "common_ch6",
+		"optional": false,
+		"title": "A University Evening",
+		"description": "Warm dusk gathering by the lake as the Common Route closes and one meaningful connection steps forward.",
+		"locked_hint": "Reach Chapter 6 of the Common Route to unlock this story memory.",
+		"artwork_path": "res://assets/backgrounds/time_variations/university_lake_evening.jpg"
+	}
+}

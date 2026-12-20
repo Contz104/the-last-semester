@@ -1,0 +1,106 @@
+{
+	"title": "Bab 1 (Bahagian II) — Petang Hujan & Bilik 304",
+	"entries": {
+		"0": {
+			"text": "Petang Khamis tiba dengan cuaca redup yang berat dan berbahang—di Melaka, itu biasanya cuma bermaksud satu perkara: hujan lebat bila-bila masa je boleh turun."
+		},
+		"1": {
+			"text": "Okey, soalan serius, {player_name}. Siapa dalam jawatankuasa akademik yang tengok jadual kita dan fikir 'Hei, jom letak Sistem Pangkalan Data betul-betul lepas lunch masa semua orang tengah lawan mengantuk'?"
+		},
+		"2": {
+			"text": "Kau memang betul-betul lukis jadual SQL sambil tidur dalam lima belas minit terakhir tadi."
+		},
+		"3": {
+			"text": "Oi! Itu teknik visualisasi tutup mata! Jauh beza dengan tidur okey!"
+		},
+		"4": {
+			"text": "Masih bernyawa lepas minggu pertama kelas penuh, budak Tahun 2? Oh ya, {player_name}, dua orang rakan sekelas CS dari Tutorial B tadi tanya kalau awak nak masuk Discord ulang kaji hujung minggu."
+		},
+		"5": {
+			"text": "Sekejap—memang ada Discord ulang kaji betul-betul ke? Daniel cakap server batch kita sembilan puluh peratus meme dan sepuluh peratus panik malam sebelum hantar assignment."
+		},
+		"6": {
+			"text": "Hahaha, lapan puluh peratus meme, dua puluh peratus nota betul—kalau awak mute saluran umum dan tengok folder yang dipin, memang lubuk emas. Lagi satu, bawa payung kalau nak ke kafeteria; langit dah gelap nak hujan tu."
+		},
+		"7": {
+			"text": "Tekaan Hakim tak meleset. Tak sampai lima minit lepas kami melangkah masuk ke bawah bumbung kafeteria untuk minum petang, hujan terus turun mencurah-curah."
+		},
+		"8": {
+			"text": "Hujan lebat memukul bumbung zink kafeteria, menukarkan laman luar menjadi hamparan air berkilau. Tempias halus yang sejuk bertiup melintasi bangku di bahagian tepi."
+		},
+		"9": {
+			"text": "Klasik cuaca Melaka—panas terik pukul 2:55, banjir kilat pukul 3:02. Dua-dua kita tak bawa payung, kan?"
+		},
+		"10": {
+			"text": "Payung aku duduk elok atas meja kat Bilik 304. Tengah menjalankan tugas dengan cemerlang pastikan buku teks aku kekal kering."
+		},
+		"11": {
+			"text": "Eh—{player_name}! Daniel! Korang berdua pun terkandas sebab hujan ke?"
+		},
+		"12": {
+			"text": "Aisyah melangkah dari gerai teh sambil memegang dua cawan kertas teh tarik yang masih berasap, sambil mengibas titisan air daripada payung lipatnya yang berwarna pastel."
+		},
+		"13": {
+			"text": "Terkandas habis! Tengok hujan tu—kalau kita lari balik Blok B sekarang, laptop kita terus bertukar jadi akuarium mahal."
+		},
+		"14": {
+			"text": "Jujurnya, hujan petang ni alasan kegemaran saya untuk perlahankan langkah sekejap dalam dua puluh minit. Semua benda kat kampus bergerak terlalu laju masa panas—bila hujan lebat macam ni, barulah semua orang duduk diam dan berborak."
+		},
+		"15": {
+			"prompt": "Sementara tunggu hujan lebat reda, apa kau nak buat?",
+			"choices": {
+				"chat_aisyah_schedule": "Tanya Aisyah macam mana budak Perubatan uruskan jadual klinikal dan kelas yang padat.",
+				"compare_cs_schedule": "Keluarkan jadual waktu dengan Daniel dan semak masa lapang yang sama untuk lunch dan makmal."
+			}
+		},
+		"16": {
+			"text": "Sticky note ikut warna, banyak teh halia panas, dan selalu ingatkan diri sendiri kenapa saya pilih bidang perubatan dari awal lagi. Bila tengok satu semester sekaligus memang rasa seram—jadi saya hadap satu minggu demi satu minggu je."
+		},
+		"17": {
+			"text": "Satu minggu demi satu minggu... Sebenarnya, nasihat tu jauh lebih berguna daripada separuh slaid orientasi."
+		},
+		"19": {
+			"text": "Tengok ni—petang Selasa dengan Khamis dua-dua kita habis pukul empat! Maknanya tak ada alasan nak ponteng mamak atau siapkan kerja makmal awal sebelum Jumaat."
+		},
+		"20": {
+			"text": "Korang berdua dah macam roommate lama je. Kumpulan makmal saya dah melambai kat sana—jaga diri jangan sampai basah bila hujan reda nanti!"
+		},
+		"21": {
+			"text": "Lewat malam itu, ribut reda menjadi gerimis halus di luar Bilik 304. Buat pertama kalinya, Daniel tak pakai headset gamingnya—dia sedang berkerut dahi melihat lampu meja yang berkelip-kelip dan timbunan lab sheet yang belum siap."
+		},
+		"22": {
+			"text": "Eh—tak ada ranked match malam ni? Patut ke aku jenguk luar tengok kalau-kalau hujan batu kat Melaka?"
+		},
+		"23": {
+			"text": "Haha... lawak sangat. Pertama suis lampu meja aku buat hal, kedua, aku baru tengok balik transkrip Tahun 1 aku. Mak ayah aku ingat Sains Komputer ni senang je untuk aku sebab aku selalu senyum masa video call, faham tak?"
+		},
+		"24": {
+			"text": "Hakikatnya, Matematik Diskret semester lepas pun aku nyaris-nyaris je lepas. Kadang-kadang aku buat lawak banyak sangat sebab kalau aku berhenti sekejap dan fikir pasal ketinggalan pelajaran, kepala aku jadi serabut sangat."
+		},
+		"25": {
+			"text": "Ini kali pertama aku nampak Daniel menanggalkan topeng riuh dan selambanya. Duduk di bawah kipas siling itu, dia nampak sama sahaja macam budak umur dua puluh satu tahun yang lain—masih cuba memahami alam dewasa satu semester demi satu semester."
+		},
+		"26": {
+			"prompt": "Daniel nampak betul-betul tertekan dengan lampu rosak dan kerja tertunggaknya.",
+			"choices": {
+				"help_lamp_and_plan": "Ambil pemutar skru untuk baiki plug lampunya, kemudian tawar diri semak latihan CS mingguan sama-sama.",
+				"reassure_daniel": "Beritahu dia dengan jujur yang separuh kelas budak transfer pun masih teraba-raba, dan dia sebenarnya okey je."
+			}
+		},
+		"27": {
+			"text": "Sepuluh minit kemudian, selepas wayar longgar di dalam kepala plug diketatkan semula, lampu meja Daniel kembali menyala dengan cahaya lembut yang stabil. Aku tarik kerusi ke sebelahnya dan lakar jadual ulang kaji dua jam yang ringkas di sebelah waktu gamingnya."
+		},
+		"28": {
+			"text": "Wah—kau betul-betul baiki lampu ni DAN siap buat jadual belajar yang tak haramkan aku main game terus? {player_name}, serius... terima kasih, bro. Dapat roommate yang betul-betul sokong macam ni buat semua benda rasa jauh lebih ringan."
+		},
+		"29": {
+			"text": "Cuma jangan beritahu orang lain yang aku ni suka menolong. Rosak reputasi antisosial aku nanti."
+		},
+		"31": {
+			"text": "Ya lah... memang tak ada siapa pun post saat panik diorang kat Instagram, kan? Terima kasih sebab sudi dengar, {player_name}. Okey—cukup dah bermuram. Jom kita tapau Minggu 2 sama-sama!"
+		},
+		"32": {
+			"text": "Mendengar bunyi gerimis Melaka yang tenang di luar tingkap, aku sedar entah bila—di antara kelas, hujan lebat, dan luahan jujur lewat malam—Daniel dah bukan lagi 'sekadar roommate', tapi betul-betul jadi seorang kawan."
+		}
+	}
+}

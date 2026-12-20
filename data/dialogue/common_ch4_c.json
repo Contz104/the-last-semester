@@ -1,0 +1,229 @@
+{
+	"id": "common_ch4_c",
+	"title": "Chapter 4 (Part III) — Golden Hour & Borrowed Books",
+	"route": "common",
+	"next_chapter": "common_ch5",
+	"entries": [
+		{
+			"type": "line",
+			"bg": "university_entrance_evening",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "The weekend arrives with clear Melaka skies and a warm coastal breeze. Before mid-semester exams swallow the calendar whole, there's still time for one more unhurried evening."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch4c_weekend_optional",
+			"prompt": "Where do you spend this quiet weekend evening?",
+			"choices": [
+				{
+					"id": "beach_farah",
+					"text": "[Optional Event] Join Farah and Mira on a quick sunset photography & food-hunting trip to the Melaka coast.",
+					"affection": {
+						"farah": 10
+					},
+					"set_flags": {
+						"opt_farah_beach_trip": true
+					},
+					"jump_label": "ch4c_farah_path"
+				},
+				{
+					"id": "book_sofia",
+					"text": "[Optional Event] Meet Sofia at the Old Academic Building to borrow the novel she recommended.",
+					"affection": {
+						"sofia": 12
+					},
+					"set_flags": {
+						"opt_sofia_book_recommend": true
+					},
+					"jump_label": "ch4c_sofia_path"
+				},
+				{
+					"id": "skip_ch4c_rest",
+					"text": "Skip both — stay back at the dorm and enjoy a quiet weekend evening alone.",
+					"set_flags": {
+						"opt_ch4c_skipped": true
+					},
+					"jump_label": "ch4c_skip_rest"
+				}
+			]
+		},
+		{
+			"label": "ch4c_farah_path",
+			"type": "line",
+			"bg": "melaka_beach",
+			"transition": "fade",
+			"sfx": "camera_shutter",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"center": {
+					"id": "mira",
+					"expression": "smiling",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "excited",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "farah",
+			"text": "LOOK AT THAT SUNSET OVER THE STRAIT!! Mira, {player_name}, tell me getting coconut shakes and driving out to the beach wasn't the greatest weekend idea in history!"
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "I'll admit it—the sea breeze beats staring at lecture slides. Just don't drop your camera into the tide chasing reflections."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "While Mira wanders back to buy grilled keropok lekor from a roadside stall, Farah lowers her camera and watches the gentle orange waves rolling past the casuarina trees."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "You know what I love about photographing places like this, {player_name}? Even when people move away or graduate, a photograph proves we were really here—laughing, eating cheap snacks, watching the exact same sunset."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Then keep taking them, Farah. Somebody has to make sure we don't forget."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "happy"
+				}
+			},
+			"sfx": "camera_shutter",
+			"speaker": "farah",
+			"text": "Promise! Stand right there—one sunset photo of the calmest Computer Science major in Melaka!"
+		},
+		{
+			"type": "jump",
+			"target": "ch4c_end"
+		},
+		{
+			"label": "ch4c_sofia_path",
+			"type": "line",
+			"bg": "old_academic_building",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "sofia",
+					"expression": "gentle_smile",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Here it is—my annotated copy. Fair warning: I underline sentences that feel uncomfortably honest."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She hands over a softly worn paperback. As twilight deepens, we fall into an unhurried walk from the weathered arches down toward the quiet wooden boardwalk by the university lake."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "sofia",
+					"expression": "thoughtful"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Can I ask you something slightly philosophical, {player_name}? Do you think memories belong to the person who lived them—or to the people left behind who remember them?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "...Both, probably. You live a moment for yourself first, but the people who share it end up carrying pieces of you even after you leave the room."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Carrying pieces of someone... That's a gentler answer than most psychology textbooks give. Thank you for walking with me tonight, {player_name}."
+		},
+		{
+			"label": "ch4c_end",
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By Sunday night, the calm before the storm ends—mid-semester exam week waits right around the corner."
+		},
+		{
+			"type": "jump",
+			"chapter": "common_ch5"
+		},
+		{
+			"label": "ch4c_skip_rest",
+			"type": "line",
+			"bg": "dorm_room_304_afternoon",
+			"ambient": "dormitory",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Instead of heading out, I stay in Room 304 with a mug of Milo and review my lecture notes while the evening breeze drifts through the louvred window."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "By Sunday night, the calm before the storm ends—mid-semester deadlines are waiting right around the corner."
+		}
+	]
+}

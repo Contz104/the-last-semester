@@ -1,0 +1,111 @@
+{
+	"title": "Bab 5 — Masa Silam Yang Rumit",
+	"entries": {
+		"0": {
+			"overline": "LALUAN NADIA — PERKARA YANG TAK MAMPU KITA KAWAL",
+			"title": "Bab 5 — Masa Silam Yang Rumit",
+			"subtitle": "Orang Asing di Pintu Pagar & Kebenaran Dalam Hujan"
+		},
+		"1": {
+			"text": "Pada petang Selasa, awan kelabu tebal mencurahkan hujan lebat ke atas Universiti Seri Angkasa tepat sewaktu Nadia dan aku berjalan menuju pintu pagar utama untuk naik Grab keluar makan malam. Hujan menghentam kuat kanopi kaca pondok pengawal."
+		},
+		"2": {
+			"text": "Di seberang palang keselamatan, sebuah sedan gelap terparkir dengan lampu hazard berkelip perlahan dalam hujan. Dua lelaki tidak dikenali berjaket basah berdiri berhampiran pondok pengawal, bercakap dengan nada tegas kepada pengawal keselamatan kampus sementara salah seorang daripadanya menunjuk ke arah sehelai kertas yang berlipat."
+		},
+		"3": {
+			"text": "Di sebelah aku, Nadia terus kaku. Wajahnya serta-merta pucat lesi sebaik sahaja matanya tertumpu pada lelaki yang lebih berusia dekat palang itu. Belum sempat aku bertanya sepatah pun, jemarinya mencengkam pergelangan tanganku erat lalu menarik aku pantas berlindung di balik tiang berbumbung."
+		},
+		"4": {
+			"text": "Jangan keluar sana—patah balik. Sekarang, {player_name}. Masuk balik arah Bangunan Akademik Lama."
+		},
+		"5": {
+			"text": "Nadia? Siapa lelaki-lelaki dekat pondok pengawal tu? Guard dah halau diorang ke?"
+		},
+		"6": {
+			"text": "Menoleh ke belakang, aku melihat pengawal keselamatan kampus menggeleng tegas sambil mengarahkan dua lelaki itu kembali ke kereta mereka. Sedan tersebut berundur perlahan ke jalan raya yang licin sebelum hilang dalam kesesakan petang Melaka."
+		},
+		"7": {
+			"text": "Di koridor Bangunan Akademik Lama yang kosong dan sunyi, hujan mengetuk-ngetuk tingkap kayu tinggi tanpa henti. Nadia menyandar pada dinding, tangannya sedikit menggigil sewaktu memeriksa mesej dari rumah pada telefonnya."
+		},
+		"8": {
+			"text": "Nadia, tarik nafas dulu. Kita dekat dalam, guard dah halau diorang, dan kereta tu pun dah pergi. Bagitahu aku apa yang baru jadi—kau kenal salah seorang daripada lelaki tu, kan?"
+		},
+		"9": {
+			"text": "Untuk lima saat, Nadia yang lama cuba membina tembok semula—rahangnya mengetap, jelas sedang mencari alasan tentang 'saudara jauh' atau 'wakil bank.' Kemudian dia mendongak memandang tepat ke dalam mataku, sedar aku takkan termakan alasan itu, lalu menyandarkan kepalanya perlahan ke dinding."
+		},
+		"10": {
+			"text": "Aku tak pernah nak heret kau masuk dalam benda ni langsung, {player_name}. Sebab tu aku cuma cakap 'bertelagah dengan rakan kongsi' minggu lepas. Kalau aku terus tipu kau sekarang, tak adil aku biarkan kau dalam bahaya tanpa tahu apa-apa."
+		},
+		"11": {
+			"text": "Empat tahun lepas, ayah aku jalankan syarikat pengangkutan dan logistik kecil bersama arwah pak cik aku. Bila bisnes perkapalan jatuh merudum, pak cik aku senyap-senyap pinjam duit daripada sindiket ah long dan benarkan orang-orang diorang guna dokumen syarikat untuk seludup kargo yang tak direkod."
+		},
+		"12": {
+			"text": "Sebaik sahaja ayah aku jumpa apa yang disorokkan dalam buku akaun tu, dia enggan tandatangan walau satu lagi manifes. Dia tutup syarikat, jual semua aset yang kami ada untuk bayar hutang yang sah, dan serahkan semua rekod dekat polis."
+		},
+		"13": {
+			"text": "Dia buat benda yang betul—dan orang-orang sindiket tu masih berdendam?"
+		},
+		"14": {
+			"text": "Selama tiga tahun kes tu berjalan perlahan sementara kami pindah dan cuba bina hidup baru secara senyap. Lepas tu bulan lepas, pihak pendakwa akhirnya tetapkan tarikh perbicaraan utama di mahkamah—dan ayah aku salah seorang saksi utama."
+		},
+		"15": {
+			"text": "Lelaki dekat pintu pagar tadi—dia salah seorang pengutip hutang yang dulu selalu muncul dekat luar pejabat lama ayah aku. Diorang bukan nak ceroboh masuk kampus siang-siang hari; diorang cuma nak bagi amaran dekat ayah aku. Nak tunjuk yang diorang tahu anak perempuan dia belajar dekat universiti mana, supaya ayah aku panik dan tarik balik keterangan."
+		},
+		"16": {
+			"text": "Koridor itu terasa dingin mencengkam, hanya deruan hujan monsun yang mengisi ruang sepi di antara kami. Fikiranku segera mengimbas kembali setiap sisi Nadia yang selama ini aku sangka sudah aku fahami—sikapnya yang terlalu taksub untuk mengawal segalanya, malam-malam tanpa tidur, dan riak gelisahnya setiap kali telefon berdering dari rumah."
+		},
+		"17": {
+			"prompt": "Nadia berdiri kaku di sebelah tingkap, menenangkan diri sementara hujan mencurah lebat di luar.",
+			"choices": {
+				"ask_about_father": "[Babak Pilihan] Duduk diam di sebelahnya di bangku koridor sehingga hujan reda dan tanya bagaimana keadaan keluarganya sebelum semua ini bermula.",
+				"focus_on_safety": "Fokus serta-merta pada langkah seterusnya yang patut kau dan keselamatan kampus lakukan untuk memastikan dia dan keluarganya selamat."
+			}
+		},
+		"18": {
+			"text": "Aku melabuhkan punggung di bangku kayu koridor itu dan menunggu sehingga dia turut duduk di sebelahku. Untuk seminit tiada sepatah kata pun terucap—hanya bunyi hujan lebat menimpa deretan pokok palma di halaman."
+		},
+		"19": {
+			"text": "Sebelum semua ni jadi, ayah aku orang pertama yang belikan aku PC terpakai masa aku umur dua belas tahun—habiskan satu hari Ahad tolong aku install Linux walaupun dia sendiri tak faham apa benda terminal tu."
+		},
+		"20": {
+			"text": "Dia selalu pesan dekat aku, 'Nadia, jangan sesekali bina hidup atas asas yang bengkok. Kalau asasnya jujur, kita boleh tidur lena waktu malam.' Dan dia pegang prinsip tu—walaupun akhirnya habis semua simpanan kami."
+		},
+		"21": {
+			"text": "Sebab tu aku paling sakit hati bila orang mengata keluarga kami sendiri yang cari pasal. Ayah aku lelaki paling jujur dan berprinsip yang pernah aku kenal. Aku cuma benci hakikat yang buat benda betul pun tak semestinya lindungi orang yang kita sayang."
+		},
+		"22": {
+			"text": "Dengar sini, {player_name}... sekarang kau dah tahu cerita buruk ni dari awal sampai habis. Mak ayah aku dah buat laporan polis pasal gangguan tu minggu lepas, dan keselamatan kampus pun dah dimaklumkan tentang blok asrama aku. Tapi—ni bukan masalah kampus biasa yang kau boleh debug sampai selesai."
+		},
+		"23": {
+			"prompt": "Nadia memerhatikan wajah kau dengan teliti, bersedia menghadapi sama ada ketakutan atau tindakan melulu.",
+			"choices": {
+				"steady_smart_support": "\"Jom kita laporkan nombor plat sedan tadi dekat keselamatan kampus dan pegawai polis ayah kau sekarang juga. Kau tak hadap benda ni seorang diri—dan aku takkan pergi ke mana-mana.\"",
+				"reckless_confrontation": "\"Lain kali kalau orang-orang tu muncul lagi dekat pintu pagar, aku sendiri yang akan keluar berdepan dan pastikan diorang tak ganggu kau lagi.\""
+			}
+		},
+		"24": {
+			"text": "Ketegangan di bahunya sedikit mengendur sewaktu dia menghela nafas—lega kerana aku tidak panik, tidak menjauhkan diri, dan tidak pula berlagak seperti hero filem aksi."
+		},
+		"25": {
+			"text": "...Kau sempat teringat pasal sudut CCTV pondok pengawal sebelum sempat panik pun. Jujurnya, {player_name}, macam mana kau boleh tenang macam ni sedangkan aku dah menggigil?"
+		},
+		"26": {
+			"text": "Kena ada seorang dalam pasukan ni yang pastikan exception handler terus berjalan. Jom—kita terus pergi pejabat keselamatan sama-sama dan telefon ayah kau."
+		},
+		"28": {
+			"text": "Kau dah gila ke?! Ni bukan mesin arked, {player_name}! Keluar berdepan dengan pengutip hutang sindiket macam hero filem tu cara paling cepat nak buat diri kau cedera—dan bagi diorang lagi banyak bahan nak ugut keluarga aku!"
+		},
+		"29": {
+			"text": "...Betul cakap kau. Aku cuma tak sanggup tengok kau takut macam tu. Aku takkan buat benda bodoh—jom kita laporkan betul-betul dekat keselamatan kampus dan polis."
+		},
+		"30": {
+			"text": "Janji dengan aku. Kalau apa-apa jadi dekat kau sebab kau cuba berlagak jadi bodyguard aku, aku takkan maafkan diri aku sampai bila-bila."
+		},
+		"31": {
+			"text": "Selepas membuat laporan di pejabat keselamatan Universiti Seri Angkasa—yang segera menghantar rakaman CCTV pintu pagar kepada polis Melaka—aku menghantar Nadia sampai betul-betul ke pintu masuk asramanya sebelum pulang ke Bilik 304 meredah hujan lebat."
+		},
+		"32": {
+			"text": "Berjam-jam lamanya aku merenung kaca tingkap yang basah dek hujan. Dalam Sains Komputer, setiap kerosakan ada punca deterministik yang boleh dikesan dan dibaiki. Malam ini, buat pertama kalinya, aku mengerti ketakutan senyap yang dipikul Nadia selama empat tahun: kau boleh susun hidup kau sebersih mungkin, namun tetap bertembung dengan perkara yang tak mampu kau kawal."
+		}
+	}
+}

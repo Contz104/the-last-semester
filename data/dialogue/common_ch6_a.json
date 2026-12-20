@@ -1,0 +1,166 @@
+{
+	"id": "common_ch6_a",
+	"title": "Chapter 6 (Part I) — Shared Meal & Sunset Reflections",
+	"route": "common",
+	"next_chapter": "common_ch6",
+	"entries": [
+		{
+			"type": "line",
+			"bg": "university_entrance_afternoon",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "hakim", "expression": "happy", "anim": "slide_in" },
+				"right": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Saturday afternoon glows bright and cloudless—the first dry weekend after a week of monsoon rain. Festive banners flutter along the entrance boulevard ahead of tonight's Mid-Semester Campus Evening."
+		},
+		{
+			"type": "line",
+			"speaker": "hakim",
+			"text": "Before the evening crowd floods the boardwalk, committee rule number one: everyone eats together first! My treat on the drinks—head to the food court before the grill stalls hit a twenty-minute queue!"
+		},
+		{
+			"type": "line",
+			"bg": "food_court",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" },
+				"center": { "id": "farah", "expression": "laughing", "anim": "fade_in" },
+				"right": { "id": "aisyah", "expression": "happy", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Two tables pushed together at the open-air medan selera quickly disappear beneath plates of satay, nasi lemak, char kuey teow, and tall sweating glasses of iced teh tarik and sirap bandung."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Wait—toast time! Raise your glasses to surviving mid-terms, surviving Daniel's banner incident, and officially adopting {player_name} into Universiti Seri Angkasa!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "nadia", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "nadia",
+			"text": "Careful, Farah—if you praise him too much, he'll get overconfident before next week's lab."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile", "anim": "fade_in" }
+			},
+			"speaker": "sofia",
+			"text": "It's nice, isn't it? Seeing everyone sit at one table without a single laptop or textbook open."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "mira", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "mira",
+			"text": "Cheers to that. Eat up before the acoustic sets start by the lake!"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch6a_shared_meal_toast",
+			"prompt": "Laughter fills the table as warm string lights click on overhead.",
+			"choices": [
+				{
+					"id": "toast_friends",
+					"text": "Raise your glass. \"Honestly—thanks for making a transfer student feel at home here.\"",
+					"set_flags": { "ch6a_warm_toast": true },
+					"jump_label": "ch6a_toast_reply"
+				},
+				{
+					"id": "toast_food",
+					"text": "Raise your glass with a smirk. \"To surviving Dr. Nadia Rahman's 8 a.m. lectures and never running out of satay.\"",
+					"set_flags": { "ch6a_funny_toast": true },
+					"jump_label": "ch6a_toast_funny"
+				}
+			]
+		},
+		{
+			"label": "ch6a_toast_reply",
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy", "anim": "fade_in" }
+			},
+			"speaker": "aisyah",
+			"text": "We're really glad you transferred here, {player_name}. Truly."
+		},
+		{
+			"type": "jump",
+			"target": "ch6a_daniel_heart_to_heart"
+		},
+		{
+			"label": "ch6a_toast_funny",
+			"type": "line",
+			"characters": {
+				"center": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "daniel",
+			"text": "AMEN TO THAT! Best toast of the semester!!"
+		},
+		{
+			"label": "ch6a_daniel_heart_to_heart",
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "daniel", "expression": "smiling", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "As the rest of the group walks ahead toward the glowing booths by the Student Activity Centre, Daniel slows his pace beside me along the wooden lakeside railing."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Crazy, huh? Feels like yesterday you were standing in Room 304 looking like you regretted climbing three flights of stairs."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "I still slightly regret the third floor when it's raining. Everything else... turned out better than I expected."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "neutral" }
+			},
+			"speaker": "daniel",
+			"text": "Good. Because I'm telling you as your best friend here, {player_name}—you're way better at caring about people than you give yourself credit for. You don't talk much, sure, but you actually notice things."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "happy" }
+			},
+			"speaker": "daniel",
+			"text": "So tonight, don't overthink it. Go talk to whoever's been on your mind—I've got Hakim and the snack stalls covered!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "slide_out" },
+				"left": { "exit": "fade_out" }
+			},
+			"speaker": "narrator",
+			"text": "Daniel claps me on the shoulder and jogs toward the lantern-lit plaza, leaving the warm sunset breeze drifting quietly across the lake."
+		}
+	]
+}

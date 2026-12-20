@@ -1,0 +1,256 @@
+{
+	"id": "farah_ch1",
+	"title": "Chapter 1 — Say Cheese!",
+	"route": "farah",
+	"next_chapter": "farah_ch2",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "farah",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — MEMORIES THAT STAY",
+			"title": "FARAH — The Sunshine",
+			"subtitle": "Chapter 1 — Say Cheese!",
+			"duration": 3.2
+		},
+		{
+			"type": "line",
+			"bg": "main_academic_building_morning",
+			"bgm": "farah",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Monday morning at Universiti Seri Angkasa starts like any other—bright tropical sun bouncing off white concrete walkways, students shuffling half-awake toward nine o'clock lectures, and Daniel passionately debating whether iced Milo counts as a vegetable."
+		},
+		{
+			"type": "line",
+			"sfx": "camera_shutter",
+			"characters": {
+				"center": { "id": "farah", "expression": "excited", "anim": "slide_in" }
+			},
+			"speaker": "farah",
+			"text": "GOTCHA!! Perfect morning backlight—and look at that authentic 'Computer Science student contemplating his life choices' expression!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" }
+			},
+			"speaker": "aiman",
+			"text": "Farah! What happened to the two-second warning we literally shook hands on?!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "farah", "expression": "playful" }
+			},
+			"speaker": "farah",
+			"text": "Technically I counted 'one-two' inside my head! And besides, you're the exact person I've been hunting down all morning!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "surprised" }
+			},
+			"speaker": "daniel",
+			"text": "Whoa—hold up, bro! Are you finally pivoting from coding to becoming a campus influencer model? Remember me when you get sponsored by an iced-coffee brand!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "farah", "expression": "laughing" }
+			},
+			"speaker": "farah",
+			"text": "Relax, Daniel—I'm recruiting him as my official photo-project accomplice, not putting him on a billboard! Though honestly, once I teach him how to smile without looking like he's renewing his passport, we'll see."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "slide_out" },
+				"center": { "exit": "fade_out" },
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "farah", "expression": "happy", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Daniel salutes dramatically and jogs toward the computing wing, leaving me standing beneath the shaded courtyard colonnade while Farah bounces lightly on her heels, her retro silver-and-black mirrorless camera swinging from its brown leather strap."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "ch6_evening_farah" },
+			"characters": {
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "farah",
+			"text": "You promised at the lantern arch you'd stick around for the next adventure, {player_name}! No backing out now—this one's actually huge for me."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_communication",
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "farah", "expression": "excited" }
+			},
+			"speaker": "narrator",
+			"text": "Inside the lively lounge of the Faculty of Communication, corkboards overflow with glossy street prints, film strips, and colour-coded sticky notes. Farah sweeps two beanbags together and spreads a dozen contact sheets across the low wooden table."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Ta-da! Meet my final-year-preview passion project: 'Melaka After Five.' It's a photo-documentary series for the Mass Comm showcase—capturing ordinary Malaysian life the moment classes and office shifts wrap up."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Not fancy drone shots of monuments—real stuff! The kuih makcik packing her stall in the sunset glare, students sharing one umbrella across the campus carpark, cats sleeping on warm motorbike seats at the mamak. Small moments nobody notices until five years later when they miss them."
+		},
+		{
+			"type": "line",
+			"cg": "cg_farah_01_first_session",
+			"unlock_memory": "mem_farah_01_first_frame",
+			"sfx": "camera_shutter",
+			"speaker": "narrator",
+			"text": "Before I can even finish nodding, she lifts the retro viewfinder to her eye—a warm beam of morning sunlight catching her gold hairclip—and snaps a crisp test shot of me leaning over her spread of contact prints."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "See?! Frame #01! Look at the preview screen—warm window light, genuine curiosity, zero stiff posing. That's why I need a second pair of eyes who actually notices quiet details instead of just shouting 'pose louder!'"
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "The enthusiasm radiating off her is completely contagious—yet beneath the bright chatter, I notice how carefully she arranged every single print on the table, pencilling dates and tiny notes on the back of each frame."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_ch1_volunteer_role",
+			"prompt": "Farah holds out an extra reflector pouch with a hopeful, mischievous grin.",
+			"choices": [
+				{
+					"id": "join_enthusiastically",
+					"text": "\"Count me in—scout, reflector holder, whatever 'Melaka After Five' needs. Your documentary idea is genuinely special, Farah.\"",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_ch1_full_partner": true },
+					"jump_label": "ch1_resp_partner"
+				},
+				{
+					"id": "tease_two_seconds",
+					"text": "\"I'm in—on strict legal condition that you give me a REAL two-second warning and let me pick at least one food stop.\"",
+					"affection": { "farah": 2 },
+					"set_flags": { "farah_ch1_playful_deal": true },
+					"jump_label": "ch1_resp_tease"
+				},
+				{
+					"id": "call_it_social_media",
+					"text": "\"Sure, I'll tag along when I'm free—sounds like fun casual Instagram content anyway.\"",
+					"affection": { "farah": -2 },
+					"set_flags": { "farah_ch1_dismissed_art": true },
+					"jump_label": "ch1_resp_casual"
+				}
+			]
+		},
+		{
+			"label": "ch1_resp_partner",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "farah",
+			"text": "YES!! Wait—you really mean that, {player_name}? Most people hear 'everyday street shots' and ask why I don't just shoot trendy café latte reels instead. Having someone who actually gets why small memories matter... seriously, thank you!"
+		},
+		{
+			"type": "jump",
+			"target": "ch1_afternoon_walk"
+		},
+		{
+			"label": "ch1_resp_tease",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "laughing" }
+			},
+			"speaker": "farah",
+			"text": "Deal!! Two-second audible countdown AND full food-stop veto rights—just wait till I introduce you to the best banana fritters near Klebang!"
+		},
+		{
+			"type": "jump",
+			"target": "ch1_afternoon_walk"
+		},
+		{
+			"label": "ch1_resp_casual",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "worried" }
+			},
+			"speaker": "narrator",
+			"text": "For a brief, unmistakable second, Farah's bright grin stalls—just long enough for me to realize 'casual Instagram content' hit a quiet nerve. Then she laughs lightly and taps her lens cap."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "farah",
+			"text": "Haha, well—social feeds are fun, sure, though 'Melaka After Five' is actually my real documentary portfolio! Give me one afternoon with a camera in your hands and I promise I'll change your mind about what counts as real photography."
+		},
+		{
+			"label": "ch1_afternoon_walk",
+			"type": "line",
+			"bg": "student_activity_centre",
+			"bgm": "campus_day",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"center": { "id": "hakim", "expression": "happy", "anim": "slide_in" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "Stepping outside toward the Student Activity Centre to scout afternoon shadows, we bump straight into Hakim carrying a towering stack of club flyers—who immediately mistakes Farah's camera and my reflector bag for an official university promo crew."
+		},
+		{
+			"type": "line",
+			"speaker": "hakim",
+			"text": "Whoa—perfect timing! Farah, {player_name}, are you shooting the campus lifestyle brochure? Hang on, let me fix my collar and stand heroically by the fountain!"
+		},
+		{
+			"type": "line",
+			"sfx": "camera_shutter",
+			"characters": {
+				"right": { "id": "farah", "expression": "laughing" }
+			},
+			"speaker": "farah",
+			"text": "Haha, we're not the PR office, Hakim—but I totally snapped you mid-collar-fix anyway! Don't worry, you look like a very enthusiastic future CEO!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "exit": "slide_out" },
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Hakim laughs at himself and hurries off toward the auditorium. Watching Farah slip a freshly printed label—'SEMESTER — KEEP'—onto the spare SD card case in her jacket pocket, I realize how effortlessly she turns an ordinary Monday into a story worth remembering."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Tomorrow after your three o'clock lab, bring comfortable shoes, {player_name}! Class is officially in session—I'm teaching you how to see campus through a 35mm lens!"
+		}
+	]
+}

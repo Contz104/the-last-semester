@@ -1,0 +1,72 @@
+{
+	"title": "Bab 5 — Potret Keluarga",
+	"entries": {
+		"0": {
+			"overline": "LALUAN SOFIA — INSAN YANG TIADA SIAPA BENAR-BENAR KENALI",
+			"title": "Bab 5 — Potret Keluarga",
+			"subtitle": "Sampul Sopan, Bayang Terasing & Peraturan Tidak Terucap"
+		},
+		"1": {
+			"text": "Petang Rabu berhampiran gerbang utama Universiti Seri Angkasa, sebuah kereta sedan mewah berwarna hitam berhenti lancar di bahu jalan. Belum sempat aku melangkah mendekati, cermin tingkap belakangnya diturunkan — seorang lelaki berpakaian kemas dalam blazer potongan khas menghulurkan sepucuk sampul krim tebal kepada Sofia tanpa keluar dari kereta sedikit pun."
+		},
+		"2": {
+			"text": "Dia langsung tidak meninggikan suara. Setiap patah katanya ringkas, sopan, namun muktamad: 'Dokumen visa London dan jadual makan malam keluarga ada di dalam ni, Sofia. Ibu mahu semakan tesis Sofia siap menjelang Jumaat. Jangan kecewakan kami.'"
+		},
+		"3": {
+			"text": "Sofia menundukkan kepala penuh tertib, menjawab 'Baik, Ayah,' lalu berdiri tegak tidak berganjak sehingga kereta sedan itu meluncur kembali ke jalan raya. Hanya apabila lampu belakangnya lenyap dari pandangan, bahunya melendut sedikit — buku jarinya memutih menggenggam sampul krim itu."
+		},
+		"4": {
+			"text": "Sepuluh minit kemudian, kami duduk di sudut belakang kafe yang sunyi. Sampul krim tebal itu tergeletak belum dibuka di sebelah jurnal kulit coklatnya."
+		},
+		"5": {
+			"text": "Dia cakap pasal visa London dan jadual makan malam macam tengah sahkan bungkusan kurier saja, Sofia. Awak ada mohon ke London pun ke?"
+		},
+		"6": {
+			"text": "Ayah saya yang memohon bagi pihak saya melalui program undang-undang dan pengurusan korporat milik rakan sekerjanya. Dalam keluarga saya, {player_name}, tiada siapa menjerit bila mahukan kepatuhan — mereka cuma susun seluruh masa depan awak dengan begitu kemas sehingga kalau awak kata 'tidak', awak terus nampak macam orang yang tak tahu bersyukur."
+		},
+		"7": {
+			"text": "Saya bukannya sentiasa jadi 'anak perempuan yang tenang dan sempurna', awak tahu. Saya ada seorang kakak — Nadira. Dia lantang, berjiwa kreatif, dan menolak mentah-mentah untuk berkahwin dengan anak rakan niaga yang diperkenalkan mak ayah saya. Empat tahun lalu, selepas satu pertengkaran besar, dia kemas beg pakaiannya dan melangkah keluar dari rumah tu buat selama-lamanya."
+		},
+		"8": {
+			"text": "Sejak malam tu, tiada siapa dalam rumah kami dibenarkan menyebut nama Nadira. Dan tanpa sesiapa pernah mengatakannya secara terbuka, saya jadi potret pengganti — anak perempuan yang tak pernah membantah, tak pernah memalukan nama keluarga, dan sentiasa tersenyum tepat pada waktunya."
+		},
+		"9": {
+			"prompt": "Sofia menyusuri mohor emas timbul pada sampul surat yang belum dibuka itu, renungan mata gelapnya tenang tetapi letih.",
+			"choices": {
+				"validate_her_identity": "\"Awak bukan pengganti untuk sesiapa, Sofia. Awak berhak dapat masa depan yang benar-benar milik awak — bukan skrip yang ditulis demi menjaga maruah mak ayah awak.\"",
+				"tell_defy_immediately": "\"Koyakkan saja sampul tu malam ni dan beritahu ayah awak yang awak tolak London. Kalau awak terus beralah dengan sopan, dia takkan pernah berhenti mengawal hidup awak.\""
+			}
+		},
+		"10": {
+			"text": "...Terima kasih sebab mengatakannya dengan lembut, {player_name}. Kadangkala bila kita terlalu lama hidup dalam skrip orang lain, kita betul-betul terlupa rupa tulisan tangan sendiri."
+		},
+		"12": {
+			"text": "Kalau mengoyakkan sepucuk sampul boleh meleraikan empat tahun rasa bersalah keluarga dan ikatan kewangan, dah lama saya buat sejak umur sembilan belas tahun, {player_name}. Ibu saya tak pernah tidur lena sejak Nadira pergi — melangkah keluar dengan lantang tak semudah yang nampak dari luar."
+		},
+		"13": {
+			"text": "...Awak betul. Saya tak patut meremehkan beban yang sedang awak tanggung. Saya minta maaf, Sofia."
+		},
+		"14": {
+			"text": "Udara malam yang dingin menyapa laluan pejalan kaki kampus ketika kami berjalan pulang melintasi lampu-lampu asrama yang menyala lembut. Sofia mendakap jurnal kulit coklatnya rapat ke dada kardigan biru kehijauannya."
+		},
+		"15": {
+			"prompt": "Laluan tepi tasik bercabang tenang menuju ke deretan pokok hujan-hujan.",
+			"choices": {
+				"walk_and_remember_sister": "[Adegan Pilihan] Berjalan satu pusingan perlahan di tepi tasik yang sunyi dan tanya kenangan indah yang masih Sofia simpan tentang kakaknya, Nadira.",
+				"walk_straight_back": "Hantar dia terus ke kolej kediamannya supaya dia dapat berehat selepas petang yang melelahkan."
+			}
+		},
+		"16": {
+			"text": "Awak tahu dari mana tabiat menulis jurnal saya bermula? Malam sebelum Nadira tinggalkan rumah, dia menyelinap masuk ke bilik saya dan letakkan sebuah buku nota kulit coklat yang masih baharu di atas bantal saya — kembar seiras dengan yang saya bawa hari ini."
+		},
+		"17": {
+			"text": "Dia berbisik, 'Janji dengan kakak yang Sofi akan tulis siapa diri Sofi yang sebenar — walaupun Sofi tak boleh luahkan di meja makan.' Lepas tu mak ayah saya kata dia langsung tak pernah kirim surat sepanjang empat tahun ni. Kadang-kadang saya masih tertanya-tanya sama ada dia dah lupakan saya sepenuhnya..."
+		},
+		"18": {
+			"text": "Seseorang yang menghadiahkan jurnal kepada adiknya supaya dia tak hilang diri sendiri takkan melupakannya begitu saja, Sofia."
+		},
+		"19": {
+			"text": "Di bawah cahaya lampu jingga yang lembut, Sofia mengangguk perlahan — tanpa kami berdua sedar bahawa kebenaran di sebalik empat tahun yang sunyi itu sebenarnya sudah lama menanti, terkunci di dalam bilik kerja ayahnya."
+		}
+	}
+}

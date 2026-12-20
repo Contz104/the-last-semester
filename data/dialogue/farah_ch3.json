@@ -1,0 +1,246 @@
+{
+	"id": "farah_ch3",
+	"title": "Chapter 3 — A Thousand Little Things",
+	"route": "farah",
+	"next_chapter": "farah_ch4",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "farah",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — MEMORIES THAT STAY",
+			"title": "Chapter 3 — A Thousand Little Things",
+			"subtitle": "Mira, Melaka Street Food & Jokes That Hide the Noise",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "faculty_communication",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "mira", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "excited", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Friday afternoon inside the Mass Communication editing studio smells like freshly printed photo paper and warm espresso from the hallway machine. Mira is meticulously numbering exhibition proof cards while Farah paces back and forth comparing colour profiles."
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "Farah, you've adjusted the warmth on the kuih stall print four times in twenty minutes. Put the mouse down before you accidentally turn the banana leaf neon orange."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "playful" }
+			},
+			"speaker": "farah",
+			"text": "Hey! Colour grading is sacred art, Mira! {player_name}, tell her the golden-hour highlights look way richer at +3 tint!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "I plead diplomatic immunity. Though Mira does look one click away from unplugging your monitor."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "mira", "expression": "happy" }
+			},
+			"speaker": "mira",
+			"text": "See? A sensible ally! Look, we've got eighteen strong shots already—let's step out of this darkroom before our eyesight turns permanently grayscale. Farah promised us both a Melaka food-hunting reward."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_opt_food_hunt",
+			"prompt": "Farah swings her camera strap excitedly over her mustard denim jacket.",
+			"choices": [
+				{
+					"id": "join_melaka_food_hunt",
+					"text": "[Optional Scene] Head straight into Melaka town with Farah and Mira for coconut shakes, kuih keria gula melaka, and street candid shots.",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_flag_food_hunt": true },
+					"jump_label": "ch3_opt_food"
+				},
+				{
+					"id": "grab_campus_snacks",
+					"text": "Keep it local at the campus food court and help Mira sort the exhibition captions over iced drinks.",
+					"affection": { "farah": 1 },
+					"jump_label": "ch3_phone_crack"
+				}
+			]
+		},
+		{
+			"label": "ch3_opt_food",
+			"type": "line",
+			"bg": "melaka_town_street",
+			"bgm": "farah",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"center": { "id": "mira", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "narrator",
+			"text": "Thirty minutes later, we're weaving down a lively Melaka heritage lane glowing under afternoon sunshine—balancing warm paper bags of glazed kuih keria gula melaka, chilled coconut shakes, and grilled chicken skewers."
+		},
+		{
+			"type": "line",
+			"cg": "cg_farah_03_food_hunt",
+			"unlock_memory": "mem_farah_03_street_food",
+			"sfx": "camera_shutter",
+			"speaker": "farah",
+			"text": "Rule of street food hunting: camera eats FIRST, humans eat second! Hold that kuih keria up into the sunlight, {player_name}—YES, look at that caramel glaze glistening!!"
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "Farah, if my coconut shake melts while you take seven more angles, I am revoking your passenger-seat playlist privileges for a month."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Wait—don't look now, Farah, you've got gula melaka sugar right on the tip of your nose."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "WHAT?! And neither of you warned me before the kuih uncle smiled at me?! Haha—okay, fine, that totally counts as authentic Melaka research!"
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"bg": "food_court",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"center": { "id": "mira", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "We claim a colourful plastic table at the open-air Melaka food court as string lights blink awake beneath the high metal rafters. Between jokes and skewers, Farah snaps quick portraits of the stall uncle tossing char kuey teow in roaring wok flames—laughing effortlessly with strangers as if she's known everyone in town for ten years."
+		},
+		{
+			"label": "ch3_phone_crack",
+			"type": "line",
+			"bg": "student_activity_centre",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "mira", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Back at the Student Activity Centre as twilight deepens, Farah steps ten paces away near the glass doors to answer a call from her father in Kuala Lumpur. I don't mean to eavesdrop—yet the sudden flattening of her cheerful voice carries cleanly across the quiet hallway."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "worried" }
+			},
+			"speaker": "farah",
+			"text": "...Yes, Ayah, I downloaded the corporate PR internship application form already. No, the documentary showcase doesn't interfere with my grades—I promise I'll apply to the agency firms before the deadline. Okay... love you too. Bye."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "narrator",
+			"text": "The instant she hits End Call, a bright, dazzling grin snaps back across her face—almost too fast, like a stage curtain dropping right on cue."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Alright, team!! Who wants to bet I can edit twelve RAW frames before Daniel finishes one ranked match?! Let me grab extra batteries from the studio locker—back in five!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "slide_out" },
+				"center": { "id": "mira", "expression": "worried" }
+			},
+			"speaker": "narrator",
+			"text": "Farah breezes out of the lounge without leaving a single second of silence behind her. Mira exhales softly, setting down her stack of exhibition labels and watching the swinging door."
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "Did you notice how fast she started cracking jokes the moment she hung up? She's done that since first year. Whenever silence gets too heavy—or whenever her parents bring up 'real corporate jobs' instead of documentary photography—Farah turns the volume up to eleven so nobody asks if she's okay."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_ch3_mira_insight",
+			"prompt": "Mira glances over at you quietly, clearly trusting you with her best friend's secret.",
+			"choices": [
+				{
+					"id": "ask_mira_how_to_help",
+					"text": "\"I noticed too. When she jokes to cover up stress, how do I actually be there for her without making her feel cornered, Mira?\"",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_flag_mira_ally": true },
+					"jump_label": "ch3_mira_advice"
+				},
+				{
+					"id": "keep_vibe_upbeat",
+					"text": "\"Maybe keeping things fun is how she recharges. I'll match her jokes and make sure our shoots stay stress-free.\"",
+					"affection": { "farah": 1 },
+					"set_flags": { "farah_flag_kept_light": true },
+					"jump_label": "ch3_mira_light"
+				}
+			]
+		},
+		{
+			"label": "ch3_mira_advice",
+			"type": "line",
+			"characters": {
+				"center": { "id": "mira", "expression": "smiling" }
+			},
+			"speaker": "mira",
+			"text": "Honestly? Don't laugh automatically when her jokes start sounding rushed. Just sit quietly beside her until she realizes she doesn't have to entertain you to keep you in the room. She's braver than she thinks—she just needs one person who listens to the quiet version of Farah too."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Thanks, Mira. I won't forget that."
+		},
+		{
+			"type": "jump",
+			"target": "ch3_close"
+		},
+		{
+			"label": "ch3_mira_light",
+			"type": "line",
+			"characters": {
+				"center": { "id": "mira", "expression": "neutral" }
+			},
+			"speaker": "mira",
+			"text": "Keeping things warm helps, sure—just don't let her hide behind sunshine forever, {player_name}. Even the brightest person gets tired of carrying everyone else's mood."
+		},
+		{
+			"label": "ch3_close",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Moments later Farah returns waving two spare batteries and humming a cheerful pop chorus—yet now, beneath the lively energy, I can clearly hear the faint tremor she works so hard to keep off camera."
+		}
+	]
+}

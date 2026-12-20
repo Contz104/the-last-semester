@@ -1,0 +1,422 @@
+{
+	"characters": {
+		"aiman": {
+			"role": "Protagonis",
+			"programme": "Sarjana Muda Sains Komputer (Tahun 2)",
+			"personality": "Pendiam, peka memerhati, agak sarkastik dengan cara santai, tapi sentiasa boleh diharap.",
+			"description": "Pelajar pindahan yang baru masuk ke Universiti Seri Angkasa dengan satu hajat ringkas—nak habiskan pengajian dengan tenang. Tapi tanpa sedar, dia terjebak dalam persahabatan erat dan kisah-kisah yang tak mudah dilupakan."
+		},
+		"aisyah": {
+			"role": "Heroin",
+			"title": "Impian Zaman Kanak-Kanak",
+			"programme": "Perubatan",
+			"personality": "Lemah lembut, penyayang, ceria, sabar dan sentiasa memikirkan orang lain.",
+			"description": "Salah seorang pelajar paling mesra di kampus. Aisyah gemar membakar kuih, menjaga pokok herba dan menceriakan hari orang sekeliling—walaupun penat dengan jadual pengajian perubatan.",
+			"route_bio": "Walaupun senyap-senyap menanggung masalah kesihatan yang serius, Aisyah memilih untuk menghargai setiap petang biasa dan meninggalkan satu janji yang takkan pernah pudar."
+		},
+		"nadia": {
+			"role": "Heroin",
+			"title": "Pesaing Mustahil",
+			"programme": "Sains Komputer",
+			"personality": "Tajam, berdaya saing tinggi, degil, bijak dan sebenarnya sangat setia kawan.",
+			"description": "Pelajar cemerlang Sains Komputer yang terkenal dengan kod yang kemas dan balasan tajam di makmal pengaturcaraan. Di sebalik standard tingginya, tersimpan sisi letih yang jarang dia tunjukkan pada orang lain.",
+			"route_bio": "Terperangkap dalam konflik keluarga yang di luar kawalannya, Nadia mempercayai Aiman dengan hasil kerjanya yang belum siap dan kejujuran hatinya."
+		},
+		"farah": {
+			"role": "Heroin",
+			"title": "Sinaran Mentari",
+			"programme": "Komunikasi Massa",
+			"personality": "Bertenaga, ceria, ramah, kelakar dan penuh semangat kreatif.",
+			"description": "Ke mana saja pergi mesti bawa kamera mirrorless retronya. Farah suka memburu makanan sedap sekitar Melaka, berjalan ambil gambar spontan dan merakam detik kecil harian sebelum berlalu.",
+			"route_bio": "Melalui lensanya dan projek 'Melaka After Five', Farah mengajar orang sekelilingnya bahawa detik-detik biasa itulah kenangan yang kekal selamanya."
+		},
+		"sofia": {
+			"role": "Heroin",
+			"title": "Gadis Di Sebalik Senyuman",
+			"programme": "Psikologi (Tahun Akhir)",
+			"personality": "Tenang, matang, peka, suka merenung dan agak berahsia tentang dirinya.",
+			"description": "Selalu kelihatan membaca di koridor sunyi Bangunan Akademik Lama bersama jurnal kulit coklatnya. Sofia mudah memahami perasaan orang lain, tetapi jarang sekali bercerita tentang dirinya sendiri.",
+			"route_bio": "Selepas menemui surat-surat kakaknya yang disorok bertahun-tahun, Sofia memilih kebebasannya sendiri—meninggalkan jurnal kulitnya terbuka pada satu halaman kosong terakhir."
+		},
+		"daniel": {
+			"role": "Watak Sokongan",
+			"programme": "Sains Komputer",
+			"personality": "Peramah, setia kawan, kelakar, kaki game dan lebih peka daripada yang disangka.",
+			"description": "Kawan sebilik Aiman di Bilik 304 dan rakan paling rapat di kampus. Sentiasa sedia dengan ajakan mamak tengah malam, lawak spontan dan sokongan padu bila keadaan jadi serius."
+		},
+		"hakim": {
+			"role": "Watak Sokongan",
+			"programme": "Pentadbiran Perniagaan",
+			"personality": "Mesra, mudah bergaul, cekap dan sentiasa menyokong junior.",
+			"description": "Pelajar senior yang kenal hampir semua orang di Universiti Seri Angkasa dan sentiasa jadi tulang belakang bagi kelab, festival dan aktiviti pelajar."
+		},
+		"mira": {
+			"role": "Watak Sokongan",
+			"programme": "Komunikasi Massa",
+			"personality": "Bertanggungjawab, praktikal, tenang dan sangat menjaga kawan rapatnya.",
+			"description": "Kawan baik dan rakan kreatif Farah. Dia yang selalu menyusun jadual projek media universiti dengan kemas supaya idea-idea spontan Farah tetap berjalan lancar."
+		},
+		"dr_nadia_rahman": {
+			"role": "Watak Sokongan",
+			"programme": "Pensyarah Fakulti",
+			"personality": "Tegas, berprinsip, tajam pemikiran dan senyap-senyap prihatin terhadap pelajarnya.",
+			"description": "Pensyarah yang dihormati di Universiti Seri Angkasa—menjaga mutu akademik dengan tegas sambil tetap mengambil berat tentang perkembangan dan kebajikan pelajarnya."
+		}
+	},
+	"routes": {
+		"aisyah": { "title": "Makna Masa" },
+		"nadia": { "title": "Perkara Yang Tak Mampu Kita Kawal" },
+		"farah": { "title": "Kenangan Yang Kekal" },
+		"sofia": { "title": "Insan Yang Tiada Siapa Benar-Benar Kenali" }
+	},
+	"endings": {
+		"the_last_promise": {
+			"title": "Janji Terakhir",
+			"theme": "Makna Masa",
+			"quote": "Ada janji yang bukan dimungkiri—cuma ia hidup lebih lama daripada masa yang sempat kita miliki."
+		},
+		"the_unfinished_code": {
+			"title": "Kod Yang Belum Selesai",
+			"theme": "Perkara Yang Tak Mampu Kita Kawal",
+			"quote": "Kau boleh baiki setiap baris kod yang kau tulis, tapi tetap tak mampu kawal apa yang menanti di luar makmal."
+		},
+		"the_last_photograph": {
+			"title": "Foto Terakhir",
+			"theme": "Kenangan Yang Kekal",
+			"quote": "Sekali bunyi klik kamera, dan entah macam mana satu petang itu terpaksa kekal menjadi kenangan buat selamanya."
+		},
+		"the_empty_page": {
+			"title": "Halaman Kosong",
+			"theme": "Insan Yang Tiada Siapa Benar-Benar Kenali",
+			"quote": "Halaman paling sukar untuk dibaca ialah helaian yang tak pernah sempat dia tulis."
+		},
+		"neutral_conclusion": {
+			"title": "Satu Semester Yang Biasa",
+			"theme": "Laluan Umum — Pengakhiran Neutral",
+			"quote": "Kau dapat kehidupan tenang yang kau minta—namun ada kisah-kisah yang masih menunggu semester lain."
+		}
+	},
+	"cg_categories": {
+		"all": { "label": "Semua" },
+		"prologue": { "label": "Prolog" },
+		"common": { "label": "Laluan Umum" },
+		"aisyah": { "label": "Aisyah" },
+		"nadia": { "label": "Nadia" },
+		"farah": { "label": "Farah" },
+		"sofia": { "label": "Sofia" }
+	},
+	"cgs": {
+		"cg_prologue_01_arrival": {
+			"title": "Permulaan Baharu",
+			"description": "Melangkah masuk melalui pintu gerbang Universiti Seri Angkasa di Melaka bersama sebuah beg roda dan harapan untuk semester yang tenang.",
+			"locked_hint": "Mulakan Prolog untuk membuka ilustrasi ini."
+		},
+		"cg_prologue_02_dorm304": {
+			"title": "Selamat Datang ke Bilik 304",
+			"description": "Pertemuan pertama dengan Daniel—riuh, ramah dengan headphone tersangkut di leher, menyambut Aiman masuk ke bilik paling kecoh di Blok B.",
+			"locked_hint": "Teruskan Prolog untuk membuka ilustrasi ini."
+		},
+		"cg_common_01_cafeteria": {
+			"title": "Riuh Waktu Makan Tengah Hari",
+			"description": "Nasi lemak, Milo ais, teh tarik dan gelak tawa tak henti bersama Daniel dan Hakim di kafeteria Universiti Seri Angkasa.",
+			"locked_hint": "Capai Bab 1 Laluan Umum untuk membuka ilustrasi ini."
+		},
+		"cg_common_02_campus_festival": {
+			"title": "Persiapan Pameran Kampus",
+			"description": "Bendera berwarna-warni, tanglung kertas, kilatan kamera dan semua orang berganding bahu menjayakan acara kampus.",
+			"locked_hint": "Capai Bab 3 Laluan Umum untuk membuka ilustrasi ini."
+		},
+		"cg_common_03_university_evening": {
+			"title": "Petang di Tasik Universiti",
+			"description": "Senja keemasan Melaka dan lampu hangat di sepanjang jambatan kayu tasik sebelum haluan masing-masing berpisah.",
+			"locked_hint": "Capai Bab 6 Laluan Umum untuk membuka ilustrasi ini."
+		},
+		"cg_aisyah_01_library": {
+			"title": "Helaian Tenang Bersama",
+			"description": "Petang ulang kaji yang santai bersama Aisyah di tepi tingkap bermandikan cahaya di perpustakaan Universiti Seri Angkasa.",
+			"locked_hint": "Teruskan laluan Aisyah untuk membuka ilustrasi ini."
+		},
+		"cg_aisyah_02_baking": {
+			"title": "Petang Yang Manis",
+			"description": "Tepung di pipi Aiman dan adunan pandan yang harum—Aisyah ketawa lembut semasa sesi membakar kuih bersama.",
+			"locked_hint": "Teruskan laluan Aisyah untuk membuka ilustrasi ini."
+		},
+		"cg_aisyah_03_gardening": {
+			"title": "Menjaga Akar Kecil",
+			"description": "Melutut di sebelah pasu tanah liat di taman laman yang cerah, menanam pokok rosmari segar bersama-sama.",
+			"locked_hint": "Terokai babak berkebun pilihan bersama Aisyah untuk membuka ilustrasi ini."
+		},
+		"cg_aisyah_04_evening": {
+			"title": "Senja Emas di Tepi Tasik",
+			"description": "Cahaya senja Melaka memantul di permukaan tasik sambil Aisyah mencatat detik-detik kecil harian mereka.",
+			"locked_hint": "Teruskan laluan Aisyah untuk membuka ilustrasi ini."
+		},
+		"cg_aisyah_05_truth": {
+			"title": "Hujan Di Balik Tingkap",
+			"description": "Dua cawan teh panas di sebuah kafe tenang di Melaka ketika hujan monsun turun di luar dan Aisyah akhirnya berkongsi rahsianya.",
+			"locked_hint": "Maju lebih jauh dalam laluan Aisyah untuk membuka ilustrasi ini."
+		},
+		"cg_aisyah_06_promise": {
+			"title": "Janji Terakhir",
+			"description": "Satu janji sunyi di bawah langit senja—untuk terus mengingati setiap detik kecil yang pernah dikongsi.",
+			"locked_hint": "Capai kemuncak laluan Aisyah untuk membuka ilustrasi ini."
+		},
+		"cg_nadia_01_lab": {
+			"title": "Pesaing Di Depan Skrin",
+			"description": "Nadia mencondongkan badan ke monitor makmal Sains Komputer, berdebat tentang seni bina dan kod bersih bersama Aiman.",
+			"locked_hint": "Teruskan laluan Nadia untuk membuka ilustrasi ini."
+		},
+		"cg_nadia_02_night_coding": {
+			"title": "Debug Lewat Malam",
+			"description": "Cahaya monitor tengah malam, kopi tin dan rasa hormat yang mula tumbuh apabila semua ujian kod akhirnya lulus.",
+			"locked_hint": "Teruskan laluan Nadia untuk membuka ilustrasi ini."
+		},
+		"cg_nadia_03_family_open": {
+			"title": "Melampaui Persaingan",
+			"description": "Petang yang tenang jauh daripada markah dan carta kedudukan, saat Nadia akhirnya menurunkan perisai kerasnya.",
+			"locked_hint": "Maju lebih jauh dalam laluan Nadia untuk membuka ilustrasi ini."
+		},
+		"cg_nadia_04_emotional": {
+			"title": "Perkara Yang Tak Mampu Kita Kawal",
+			"description": "Hujan lebat di kampus mencerminkan beban harapan dan kebenaran berat yang tak lagi mampu Nadia pikul seorang diri.",
+			"locked_hint": "Maju lebih jauh dalam laluan Nadia untuk membuka ilustrasi ini."
+		},
+		"cg_nadia_05_final": {
+			"title": "Kod Yang Belum Selesai",
+			"description": "Pendrive perak N-01 dan tekad tenang untuk menyempurnakan apa yang pernah dimulakan bersama.",
+			"locked_hint": "Capai penghujung laluan Nadia untuk membuka ilustrasi ini."
+		},
+		"cg_farah_01_first_session": {
+			"title": "Senyum Sikit!",
+			"description": "Helaian foto tersusun di meja ruang Komunikasi Massa sambil Farah mengajak Aiman menyertai projek dokumentari Melakanya.",
+			"locked_hint": "Teruskan laluan Farah untuk membuka ilustrasi ini."
+		},
+		"cg_farah_02_photo_walk": {
+			"title": "Melalui Lensa",
+			"description": "Belajar melaras apertur manual di tepi tingkap kayu berjalur di koridor Bangunan Akademik Lama.",
+			"locked_hint": "Teruskan laluan Farah untuk membuka ilustrasi ini."
+		},
+		"cg_farah_03_food_hunt": {
+			"title": "Misi Cari Makan Melaka",
+			"description": "Kuih keria panas, minuman sejuk dan gambar candid di sepanjang deretan rumah kedai warisan Melaka bersama Farah dan Mira.",
+			"locked_hint": "Terokai babak cari makan pilihan bersama Farah untuk membuka ilustrasi ini."
+		},
+		"cg_farah_04_emotional": {
+			"title": "Versi Tanpa Suntingan",
+			"description": "Duduk di tangga kayu tepi tasik menjelang senja ketika Farah meletakkan kameranya dan berbicara tanpa berselindung di balik lawak.",
+			"locked_hint": "Maju lebih jauh dalam laluan Farah untuk membuka ilustrasi ini."
+		},
+		"cg_farah_05_together": {
+			"title": "Gambar Yang Tak Pernah Dirancang",
+			"description": "Percutian singkat spontan ke pantai Melaka—gelak tawa semula jadi disapa angin laut senja keemasan.",
+			"locked_hint": "Sertai lawatan hujung minggu pilihan bersama Farah untuk membuka ilustrasi ini."
+		},
+		"cg_farah_06_last_photo": {
+			"title": "Foto Terakhir",
+			"description": "Gambar self-timer sepuluh saat berlatarkan matahari terbenam di tasik universiti—kenangan bercahaya yang kekal selamanya.",
+			"locked_hint": "Capai kemuncak laluan Farah untuk membuka ilustrasi ini."
+		},
+		"cg_sofia_01_old_building": {
+			"title": "Bangunan Yang Sunyi",
+			"description": "Bayang petang di koridor Bangunan Akademik Lama, memulangkan novel pinjaman kepada Sofia.",
+			"locked_hint": "Teruskan laluan Sofia untuk membuka ilustrasi ini."
+		},
+		"cg_sofia_02_library": {
+			"title": "Di Antara Helaian",
+			"description": "Kesunyian yang selesa di meja Perpustakaan Pusat, menyedari betapa tenangnya ditemani tanpa perlu banyak bicara.",
+			"locked_hint": "Teruskan laluan Sofia untuk membuka ilustrasi ini."
+		},
+		"cg_sofia_03_cafe": {
+			"title": "Nota Pensel Di Tepi Halaman",
+			"description": "Teh kamomil suam dan catatan pensel di tepi helaian novel lama di sebuah kafe kecil Melaka.",
+			"locked_hint": "Terokai babak membaca pilihan bersama Sofia untuk membuka ilustrasi ini."
+		},
+		"cg_sofia_04_journal": {
+			"title": "Perasaan Yang Tidak Tertulis",
+			"description": "Cahaya petang menyentuh helaian jurnal kulit coklat Sofia tatkala benteng tenangnya perlahan-lahan melembut.",
+			"locked_hint": "Maju lebih jauh dalam laluan Sofia untuk membuka ilustrasi ini."
+		},
+		"cg_sofia_05_emotional": {
+			"title": "Bilik Yang Kosong",
+			"description": "Hujan monsun di luar tingkap kayu ketika Sofia akhirnya meluahkan rasa sunyi yang lama dipendam.",
+			"locked_hint": "Maju lebih jauh dalam laluan Sofia untuk membuka ilustrasi ini."
+		},
+		"cg_sofia_06_empty_page": {
+			"title": "Halaman Kosong",
+			"description": "Sebuah jurnal kulit coklat terbuka pada sehelai kertas kosong di bawah cahaya matahari petang Melaka—menanti catatan terakhir.",
+			"locked_hint": "Capai penghujung laluan Sofia untuk membuka ilustrasi ini."
+		}
+	},
+	"music": {
+		"main_menu": {
+			"title": "Tema Menu Utama",
+			"category": "Menu Utama",
+			"associated_with": "Skrin Utama — Universiti Seri Angkasa",
+			"description": "Alunan piano senja yang hangat membuka tirai semester terakhir Aiman di Melaka."
+		},
+		"campus_day": {
+			"title": "Tema Siang Kampus",
+			"category": "Kehidupan Kampus",
+			"associated_with": "Prolog & Laluan Umum",
+			"description": "Melodi cerah dan santai yang mengiringi kelas, koridor dan rutin harian mahasiswa."
+		},
+		"aisyah": {
+			"title": "Tema Aisyah — Kehangatan Detik Kecil",
+			"category": "Tema Aisyah",
+			"associated_with": "Aisyah (Perubatan)",
+			"description": "Alunan lembut dan menenangkan yang mencerminkan kemesraan, sesi membakar kuih dan kebaikan hati Aisyah."
+		},
+		"nadia": {
+			"title": "Tema Nadia — Seni Bina Kemas",
+			"category": "Tema Nadia",
+			"associated_with": "Nadia (Sains Komputer)",
+			"description": "Rentak piano elektronik yang tajam dan fokus, mengiringi sesi makmal lewat malam dan persaingan sihat."
+		},
+		"farah": {
+			"title": "Tema Farah — Klik Cahaya Mentari",
+			"category": "Tema Farah",
+			"associated_with": "Farah (Komunikasi Massa)",
+			"description": "Melodi akustik ceria penuh tenaga, gelak tawa spontan dan sinaran petang Melaka."
+		},
+		"sofia": {
+			"title": "Tema Sofia — Di Tepi Halaman",
+			"category": "Tema Sofia",
+			"associated_with": "Sofia (Psikologi)",
+			"description": "Kord piano malam yang halus dan tenang, membangkitkan suasana koridor sunyi, buku dan kata yang terpendam."
+		},
+		"emotional_piano": {
+			"title": "Tema Piano Emosi",
+			"category": "Piano Emosi",
+			"associated_with": "Luahan Hati & Titik Perubahan",
+			"description": "Solo piano lembut mengiringi saat-saat kejujuran, kelemahan hati dan renungan mendalam."
+		},
+		"tragedy": {
+			"title": "Tema Tragedi — Beratnya Perpisahan",
+			"category": "Tragedi",
+			"associated_with": "Kemuncak Laluan",
+			"description": "Melodi pilu dan tenang mengiringi detik perpisahan yang paling sukar."
+		},
+		"epilogue": {
+			"title": "Tema Epilog — Kenangan Yang Kekal",
+			"category": "Epilog",
+			"associated_with": "Selepas Semuanya Berlalu",
+			"description": "Alunan penutup yang sayu namun penuh harapan untuk terus melangkah sambil mengenang insan tersayang."
+		}
+	},
+	"story_memories": {
+		"smem_prologue_arrival": {
+			"title": "Permulaan Baharu — Universiti Seri Angkasa",
+			"description": "Melangkah masuk melalui pintu gerbang Universiti Seri Angkasa di Melaka bersama sebuah beg roda dan hajat untuk semester yang biasa-biasa saja.",
+			"locked_hint": "Mulakan Prolog untuk membuka kenangan cerita ini."
+		},
+		"smem_prologue_dorm304": {
+			"title": "Bilik 304 & Jelajah Pertama",
+			"description": "Mengenali Daniel—riuh, setia kawan dan hafal semua jalan pintas kampus—sebelum bertemu empat siswi yang mengubah segalanya.",
+			"locked_hint": "Teruskan Prolog untuk membuka kenangan cerita ini."
+		},
+		"smem_common_first_routine": {
+			"title": "Rutin Baharu",
+			"description": "Kelas pagi, teh tarik di kafeteria dan rentak pantas kehidupan universiti di Malaysia.",
+			"locked_hint": "Capai Bab 1 Laluan Umum untuk membuka kenangan cerita ini."
+		},
+		"smem_common_group_assignment": {
+			"title": "Mengharungi Tugasan Kumpulan",
+			"description": "Tarikh akhir, perdebatan seni bina sistem di Fakulti Pengkomputeran dan belajar mempercayai rakan sekumpulan.",
+			"locked_hint": "Capai Bab 2 Laluan Umum untuk membuka kenangan cerita ini."
+		},
+		"smem_common_campus_festival": {
+			"title": "Aktiviti Kampus & Gelak Tawa",
+			"description": "Pemasangan tanglung, bunyi kamera dan tenaga tak pernah habis Hakim yang menghidupkan minggu festival kampus.",
+			"locked_hint": "Capai Bab 3 Laluan Umum untuk membuka kenangan cerita ini."
+		},
+		"smem_common_university_evening": {
+			"title": "Satu Petang Universiti",
+			"description": "Perhimpunan senja di tepi tasik ketika Laluan Umum melabuhkan tirai dan satu hubungan istimewa mula terserlah.",
+			"locked_hint": "Capai Bab 6 Laluan Umum untuk membuka kenangan cerita ini."
+		}
+	},
+	"photo_memories": {
+		"mem_farah_01_first_frame": {
+			"title": "Bingkai #01 — Amaran Dua Saat",
+			"description": "Ujian potret kampus pertama Farah untuk projek 'Melaka After Five'—merakam Aiman yang terpinga-pinga di tepi tangga halaman.",
+			"locked_hint": "Teruskan laluan Farah untuk merakam kenangan fotografi ini."
+		},
+		"mem_farah_02_campus_lens": {
+			"title": "Bingkai #02 — Di Sebalik Lensa",
+			"description": "Bayang petang di Bangunan Akademik Lama dan laluan kampus—gambar pertama yang Aiman bingkaikan sendiri guna kamera Farah.",
+			"locked_hint": "Teruskan laluan Farah untuk merakam kenangan fotografi ini."
+		},
+		"mem_farah_03_street_food": {
+			"title": "Bingkai #03 — Cendol & Kekecohan Spontan",
+			"description": "Misi cari makan meriah di bandar Melaka bersama Farah dan Mira—kuih panas, coconut shake sejuk dan gelak tawa di lorong rumah kedai warisan.",
+			"locked_hint": "Sertai aktiviti cari makan pilihan dalam laluan Farah untuk merakam kenangan ini."
+		},
+		"mem_farah_04_unedited": {
+			"title": "Bingkai #04 — Versi Tanpa Suntingan",
+			"description": "Cahaya senja tenang di tangga tepi tasik—saat Farah meletakkan kamera dan berkongsi kebimbangan yang disembunyikan di balik gurauannya.",
+			"locked_hint": "Teruskan laluan Farah untuk merakam kenangan fotografi ini."
+		},
+		"mem_farah_05_unplanned_coast": {
+			"title": "Bingkai #05 — Gambar Yang Tak Pernah Dirancang",
+			"description": "Perjalanan spontan ke pantai Melaka—kamera diletakkan di pagar kayu, dua bayang ketawa berlatarkan senja keemasan.",
+			"locked_hint": "Sertai lawatan fotografi pilihan dalam laluan Farah untuk merakam kenangan ini."
+		},
+		"mem_farah_06_mira_lanterns": {
+			"title": "Bingkai #06 — Cetakan Festival Bersama Mira",
+			"description": "Pameran tanglung petang kampus bersama Mira dan Hakim, tempat foto dokumentari harian Farah membuat pelajar lain berhenti tersenyum.",
+			"locked_hint": "Terokai babak acara kampus pilihan dalam laluan Farah untuk merakam kenangan ini."
+		},
+		"mem_farah_07_one_more_memory": {
+			"title": "Bingkai #07 — Satu Lagi Kenangan",
+			"description": "Cahaya petang di tasik universiti—sekeping gambar self-timer Aiman dan Farah tersenyum sebelah-menyebelah ketika air bertukar keemasan.",
+			"locked_hint": "Teruskan laluan Farah untuk merakam kenangan fotografi ini."
+		},
+		"mem_farah_08_after_shutter": {
+			"title": "Bingkai #08 — Kenangan Yang Kekal",
+			"description": "Dinding utama pameran 'Melaka After Five' di Universiti Seri Angkasa—bukti bahawa detik biasa yang dia perhatikan tak pernah benar-benar hilang.",
+			"locked_hint": "Tamatkan laluan Farah untuk merakam kenangan fotografi ini."
+		}
+	},
+	"journal_memories": {
+		"jmem_sofia_01_quiet_building": {
+			"title": "Catatan #01 — Bangunan Yang Sunyi",
+			"description": "Bayang petang di koridor Bangunan Akademik Lama—tempat Sofia berkata ada orang memerhati dunia dari tepi semata-mata untuk mendengar fikiran sendiri.",
+			"locked_hint": "Teruskan laluan Sofia untuk membuka kenangan jurnal ini."
+		},
+		"jmem_sofia_02_between_pages": {
+			"title": "Catatan #02 — Di Antara Helaian",
+			"description": "Kesunyian bersama di meja Perpustakaan Pusat dan teh kamomil di kafe tenang—hari Sofia bercerita kenapa dakwat terasa lebih selamat daripada kata-kata.",
+			"locked_hint": "Teruskan laluan Sofia untuk membuka kenangan jurnal ini."
+		},
+		"jmem_sofia_03_annotated_margins": {
+			"title": "Catatan #03 — Nota Pensel Di Tepi Halaman",
+			"description": "Petang santai bertukar nota pensel dalam novel lama—menyedari betapa banyaknya kejujuran tersembunyi di balik ayat yang digariskan seseorang.",
+			"locked_hint": "Terokai babak membaca pilihan bersama Sofia untuk membuka kenangan jurnal ini."
+		},
+		"jmem_sofia_04_psych_alcove": {
+			"title": "Catatan #04 — Ketenangan Yang Dilakonkan",
+			"description": "Perbualan tenang di sudut Fakulti Psikologi tentang tesis Sofia dan impiannya menjadi pendengar yang tak memaksa sesiapa memakai topeng.",
+			"locked_hint": "Terokai perbualan psikologi pilihan bersama Sofia untuk membuka kenangan jurnal ini."
+		},
+		"jmem_sofia_05_unwritten_feelings": {
+			"title": "Catatan #05 — Perasaan Yang Tidak Tertulis",
+			"description": "Cahaya petang menyentuh helaian jurnal kulit coklatnya di tepi tingkap kafe—malam Sofia akhirnya melepaskan skrip tenangnya di tepi tasik.",
+			"locked_hint": "Teruskan laluan Sofia untuk membuka kenangan jurnal ini."
+		},
+		"jmem_sofia_06_first_journal": {
+			"title": "Catatan #06 — Hadiah Seorang Kakak",
+			"description": "Berjalan malam di bawah lampu kampus ketika Sofia mengimbau jurnal kosong pertama yang dihadiahkan kakaknya Nadira bertahun-tahun dahulu.",
+			"locked_hint": "Sertai jalan malam pilihan bersama Sofia untuk membuka kenangan jurnal ini."
+		},
+		"jmem_sofia_07_empty_room": {
+			"title": "Catatan #07 — Bilik Yang Kosong",
+			"description": "Hujan monsun mengetuk tingkap kayu Bangunan Akademik Lama—saat Sofia akhirnya meluahkan rasa sunyi hidup dalam jangkaan orang lain.",
+			"locked_hint": "Teruskan laluan Sofia untuk membuka kenangan jurnal ini."
+		},
+		"jmem_sofia_08_final_entry": {
+			"title": "Catatan #08 — Catatan Terakhir",
+			"description": "Sebuah jurnal kulit coklat terletak di bangku kayu bermandikan cahaya petang—dan sebaris ayat penutup ditulis pada halaman kosong terakhir.",
+			"locked_hint": "Tamatkan laluan Sofia untuk membuka kenangan jurnal ini."
+		}
+	}
+}

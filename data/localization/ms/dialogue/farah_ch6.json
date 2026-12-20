@@ -1,0 +1,76 @@
+{
+	"title": "Bab 6 — Gambar Hari Esok",
+	"entries": {
+		"0": {
+			"overline": "LALUAN FARAH — KENANGAN YANG KEKAL",
+			"title": "Bab 6 — Gambar Hari Esok",
+			"subtitle": "Impian Disenarai Pendek, Tanglung Festival & Masa Depan Yang Jujur"
+		},
+		"1": {
+			"text": "KITA TERPILIH!! KITA BETUL-BETUL TERPILIH!! {player_name}, MIRA — BACA E-MEL TU SEBELUM SAYA PENGSAN ATAS BEANBAG NI!!"
+		},
+		"2": {
+			"text": "'Kepada Farah, kami dengan sukacitanya memaklumkan bahawa Melaka After Five telah disenarai pendek sebagai pameran dokumentari pelajar terpilih untuk Pameran Seni Visual Belia Serantau!' YA ALLAH, FARAH!!"
+		},
+		"3": {
+			"text": "Kejap — 'projek hobi comel', ya? Tolonglah sesiapa forward surat penerimaan ni dekat pengkritik jemputan hari Selasa hari tu."
+		},
+		"4": {
+			"text": "Haha, saya nak cetak dalam fon tebal saiz 48 dan tampal sebelah meja belajar saya! Dan paling best — galeri komuniti dekat bandar Melaka akan buat malam pratonton minggu depan kalau saya ambil cetakan berkilat berbingkai dari kedai cetak hari Sabtu ni!"
+		},
+		"5": {
+			"prompt": "Hakim menjengah masuk bertanya sama ada Farah nak gantung empat cetakan pratonton dekat malam tanglung akustik kampus malam ini.",
+			"choices": {
+				"help_hang_teaser_prints": "[Babak Pilihan] Tolong Farah, Mira, dan Hakim siapkan dinding pratonton mini bertanglung di Pusat Aktiviti Pelajar malam ini.",
+				"head_straight_mamak": "Langkau persiapan yang kelam-kabut tu dan terus keluar meraikan kejayaan bersama Mira dekat kedai mamak."
+			}
+		},
+		"6": {
+			"text": "Deretan tanglung bercahaya lembut di atas laman Pusat Aktiviti Pelajar sementara Hakim menyepit empat cetakan besar 'Melaka After Five' pada papan kayu. Hampir serta-merta, pelajar yang lalu-lalang memperlahankan langkah — menunjuk sambil tersenyum melihat gerai makcik kuih yang mereka kenali, hentian bas yang basah disimbah hujan, dan tangga perpustakaan kampus yang disinari cahaya petang."
+		},
+		"7": {
+			"text": "Tengok dua budak tahun pertama tu tersenyum dekat gambar payung hujan tu, Mira... mereka tak tahu pun siapa yang tangkap, tapi gambar tu ingatkan mereka pada kampung halaman. Itulah saja yang saya selalu impikan daripada sebuah kamera."
+		},
+		"8": {
+			"text": "Kau memang layak dapat setiap senyuman dekat papan tu, Farah. Jangan sekali-kali biar sesiapa yakinkan kau yang cerita orang biasa tu kecil."
+		},
+		"9": {
+			"text": "Lewat petang itu, kami meraikannya di kedai mamak yang meriah dekat kampus dengan roti canai garing, teh tarik, dan limau ais. Sebaik keterujaan awal reda menjadi borak santai yang mesra, Farah memandang penuh makna ke arah Mira dan kemudian kepadaku."
+		},
+		"10": {
+			"text": "Sebenarnya... saya akhirnya telefon ayah balik sejam tadi dan tunjuk surat penerimaan pameran tu. Ayah diam sekejap, lepas tu dia cakap kalau saya betul-betul yakin dengan kewartawanan visual dan penceritaan dokumentari, dia takkan paksa saya masuk bidang PR korporat."
+		},
+		"11": {
+			"text": "Kejap — serius ke?! Farah, berita besar tu! Maknanya idea gila lewat malam kita untuk lepas grad nanti dah rasmi balik atas meja ke?"
+		},
+		"12": {
+			"text": "Ya!! {player_name}, dengar ni — lepas kita grad nanti, saya dengan Mira nak buka satu studio penceritaan bebas kecil-kecilan dekat Malaysia: filem pendek dokumentari, esei foto kraf dan makanan tempatan, kisah visual peniaga kecil! Tak ada templat kosong tak berjiwa — cuma manusia sebenar."
+		},
+		"13": {
+			"text": "Saya tahu bunyinya menakutkan dan tak menentu kalau nak banding dengan gaji pejabat yang terjamin. Kadang-kadang saya masih risau apa jadi kalau tahun pertama kami perit... apa pendapat jujur awak, {player_name}?"
+		},
+		"14": {
+			"prompt": "Farah memandang kau melintasi meja mamak, benar-benar mengharapkan pandangan jujur kau.",
+			"choices": {
+				"back_indie_studio": "\"Dengan pandangan seni awak dan pengurusan teratur Mira, studio tu pasti akan hasilkan sesuatu yang orang takkan lupa. Teruskan — saya akan sokong awak di setiap langkah.\"",
+				"offer_build_website": "\"Daftarkan saya jadi pengasas bersama Sains Komputer tak rasmi korang — saya buatkan laman portfolio dan arkib secara percuma, bayarannya cukup coconut shake je.\"",
+				"voice_cautious_doubt": "\"Media bebas memang mencabar dari segi kewangan — mungkin kerja dua tahun dekat agensi dulu supaya simpanan awak tak cepat susut.\""
+			}
+		},
+		"15": {
+			"text": "Dengar tu, Mira?! Sokongan rasmi dah dapat! Terima kasih, {player_name} — serius, tahu yang awak percaya pada versi diri saya hari esok buat lompatan yang menakutkan ni terasa mampu saya capai!"
+		},
+		"17": {
+			"text": "DEAL!! Coconut shake tanpa had dan status tech support seumur hidup! Tengok kita — dah mula merancang hidup selepas Universiti Seri Angkasa!"
+		},
+		"19": {
+			"text": "Ada betulnya juga — saya tahu awak cakap macam tu sebab awak tak nak tengok kami susah. Cuma saya dengan Mira tengah rancang bajet betul-betul, dan kalau kami tunggu sampai semuanya terasa 100% selamat, kami akan terus tangguh impian sampai 'suatu hari nanti' takkan pernah datang."
+		},
+		"20": {
+			"text": "...Awak betul. Jangan tunggu 'suatu hari nanti' — saya sentiasa sokong awak, Farah."
+		},
+		"21": {
+			"text": "Kami melagakan tiga gelas tinggi teh tarik ais di bawah dengungan lampu pendarfluor mamak yang terang — meraikan sebuah pameran, sebuah studio masa depan, dan hari esok yang cerah yang langsung tak kami sangka sudah pun mula tergelincir dari genggaman."
+		}
+	}
+}

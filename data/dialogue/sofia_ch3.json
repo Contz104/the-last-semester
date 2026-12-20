@@ -1,0 +1,208 @@
+{
+	"id": "sofia_ch3",
+	"title": "Chapter 3 — Understanding Others",
+	"route": "sofia",
+	"next_chapter": "sofia_ch4",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "sofia",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "SOFIA ROUTE — THE PERSON NOBODY TRULY KNEW",
+			"title": "Chapter 3 — Understanding Others",
+			"subtitle": "Warm Wood Alcoves, Quiet Advice & The Listener's Mirror",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "cafeteria_afternoon",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "daniel", "expression": "worried", "anim": "slide_in" },
+				"right": { "id": "sofia", "expression": "gentle_smile", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Thursday afternoon at the Student Cafeteria, Daniel is slumped dramatically over a plate of untouched mee goreng—fretting aloud about whether he'll pass his upcoming Database practical while pretending to joke about dropping out to open a burger stall."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Seriously though, maybe Ramly burger entrepreneurship is my true calling, {player_name}. Zero SQL joins, just onions and butter!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "sofia",
+			"text": "You aren't actually afraid of SQL joins, Daniel. You're afraid of letting your parents down after they helped pay for your new laptop last semester—so cracking jokes makes the pressure feel smaller."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "daniel", "expression": "surprised" }
+			},
+			"speaker": "daniel",
+			"text": "...Whoa. Wait a second—how on earth did a Psychology senior read my entire brain in four seconds flat?! That's borderline sorcery, Sofia!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "sofia",
+			"text": "No sorcery—just listening to what you repeated twice. Break the revision into two short chapters tonight instead of staring at the whole syllabus. You'll do fine, Daniel."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "exit": "slide_out" },
+				"right": { "id": "sofia", "expression": "thoughtful" }
+			},
+			"speaker": "narrator",
+			"text": "Visibly lighter, Daniel thanks her sincerely and heads off to the computing lab with renewed energy. Watching how effortlessly Sofia eased my roommate's anxiety—just like she calmed a tearful first-year outside the psychology block earlier this week—I walk beside her back toward the warm timber corridor of the Faculty of Psychology."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_psychology",
+			"bgm": "sofia",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "narrator",
+			"text": "Sunlight warms the wooden study booths lining the Faculty of Psychology hallway. Sofia pauses near her favourite quiet alcove, stacking her thesis binders neatly beside a potted monstera."
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_opt_psych_thesis",
+			"prompt": "Sofia sets her binder down on the wooden alcove table, glancing back at you.",
+			"choices": [
+				{
+					"id": "discuss_psych_ambition",
+					"text": "[Optional Scene] Sit in the quiet Psychology alcove and ask what drew her to studying human behaviour—and what she hopes to do after graduation.",
+					"affection": { "sofia": 3 },
+					"set_flags": { "sofia_flag_psych_ambition": true },
+					"jump_label": "ch3_opt_psych"
+				},
+				{
+					"id": "ask_about_sofia_directly",
+					"text": "Skip the academic talk and ask why she always focuses on everyone else's feelings while hiding her own.",
+					"affection": { "sofia": 1 },
+					"jump_label": "ch3_mirror_scene"
+				}
+			]
+		},
+		{
+			"label": "ch3_opt_psych",
+			"type": "line",
+			"unlock_journal": "jmem_sofia_04_psych_alcove",
+			"characters": {
+				"right": { "id": "sofia", "expression": "thoughtful" }
+			},
+			"speaker": "sofia",
+			"text": "Most people assume I picked Psychology because I enjoy analysing others from a safe distance. Actually... it started because I grew up in a house where nobody ever named what they were truly feeling. Everything was polite, composed, and unspoken."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "sofia",
+			"text": "If I could build my own future completely free of expectations, I'd like to become a quiet community counsellor for university students and young adults—a room with warm wood, chamomile tea, and zero judgement where people don't have to earn love by staying flawless."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "You'd be extraordinary at that, Sofia. Honestly, half the students on campus already come to you for that exact calm."
+		},
+		{
+			"label": "ch3_mirror_scene",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "sofia", "expression": "neutral" }
+			},
+			"speaker": "narrator",
+			"text": "Sunlight shifts slowly across the polished floor tiles. Something quiet and persistent has been building in my mind all week—watching Sofia listen patiently to Daniel, to juniors, to classmates, while her own personal life remains locked behind immaculate courtesy."
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_ch3_mirror_question",
+			"prompt": "Sofia meets your gaze calmly, sensing a question waiting on your tongue.",
+			"choices": [
+				{
+					"id": "ask_who_listens_to_her",
+					"text": "\"You understand everyone around you effortlessly, Sofia. Can I ask one honest question—who actually listens to you?\"",
+					"affection": { "sofia": 3 },
+					"set_flags": { "sofia_flag_asked_who_listens": true },
+					"jump_label": "ch3_resp_listen"
+				},
+				{
+					"id": "keep_analytical",
+					"text": "\"Isn't it exhausting being everyone's unofficial therapist? You should probably charge Daniel consultation fees.\"",
+					"affection": { "sofia": 1 },
+					"jump_label": "ch3_resp_joke"
+				}
+			]
+		},
+		{
+			"label": "ch3_resp_listen",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "For three silent seconds, the poised final-year Psychology student has no ready reply. Her fingers tighten almost imperceptibly around the spine of her brown leather journal."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "sofia",
+			"text": "...Nobody has asked me that in years, {player_name}. Usually people just thank me for being 'so strong and mature' and walk away."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "sofia",
+			"text": "Maybe... maybe I'm still learning how to let someone listen without immediately turning the spotlight back on them."
+		},
+		{
+			"type": "jump",
+			"target": "ch3_close"
+		},
+		{
+			"label": "ch3_resp_joke",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "amused" }
+			},
+			"speaker": "sofia",
+			"text": "Haha, perhaps in iced coffee vouchers. Listening to others is actually the easy part, {player_name}—it's speaking honestly about myself that I'm terrible at."
+		},
+		{
+			"label": "ch3_close",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "When we part ways at the bottom of the Psychology stairs, she lingers half a second longer than usual—as if weighing how many pages of her own story she dares let another person read."
+		}
+	]
+}

@@ -1,0 +1,81 @@
+{
+	"title": "Bab 5 — Gambar Yang Tak Pernah Dirancang",
+	"entries": {
+		"0": {
+			"overline": "LALUAN FARAH — KENANGAN YANG KEKAL",
+			"title": "Bab 5 — Gambar Yang Tak Pernah Dirancang",
+			"subtitle": "Lencongan Spontan, Bayu Laut & Menghargai Saat Ini"
+		},
+		"1": {
+			"text": "Pagi Sabtu terasa segar selepas dibasuh gerimis awal pagi, meninggalkan langit Melaka terbentang biru jernih yang luar biasa. Asalnya kami rancang nak duduk kampus saja susun cetakan pameran — sehinggalah Farah muncul di luar Blok B sambil melambai dua pas bas dengan senyuman yang jelas bermakna jadual kami rasmi dibatalkan."
+		},
+		"2": {
+			"text": "Dengar sini, {player_name}: lepas hujan pagi, cahaya petang dekat pantai Melaka jadi sejernih kristal untuk dua jam je! Duduk terperap dalam bilik tenung spreadsheet memang satu jenayah besar terhadap cahaya matahari!"
+		},
+		"3": {
+			"text": "Bukan ke kita tinggal sepuluh kapsyen separuh siap dekat studio tadi?"
+		},
+		"4": {
+			"text": "Kapsyen boleh tunggu malam Ahad! Lagipun, ingat tak tujuan sebenar 'Melaka After Five'? Gambar paling cantik selalunya gambar yang tak pernah masuk dalam jadual sesiapa pun!"
+		},
+		"5": {
+			"text": "Persinggahan spontan pertama kami ialah sebuah kafe kayu yang tenang di bandar, tempat kami berteduh daripada bahang tengah hari sambil menikmati latte gula melaka ais dan roti bakar kaya mentega. Bukannya kalut nak edit gambar atau bergaya, Farah cuma menongkat dagu dengan tapak tangannya, memerhatikan aku melakar susun atur kasar laman galeri dalam taliannya di atas tisu."
+		},
+		"6": {
+			"text": "Kejap — tengok awak betul-betul nikmati hari Sabtu yang santai tanpa sekali pun jeling skrin coding! Masa mula-mula saya heret awak hari Orientasi dulu, saya ingat awak ada alahan nak keluar dari blok komputer."
+		},
+		"7": {
+			"text": "Memang pun. Rupa-rupanya awak penawar yang cukup berkesan."
+		},
+		"8": {
+			"text": "Hehe... awak tahu apa yang saya paling suka bila bersama awak, {player_name}? Bila saya diam, awak tak tanya 'kenapa awak tak buat lawak hari ni?' Dan bila saya teruja tengok bentuk awan lalu, awak betul-betul dongak ke langit sekali dengan saya."
+		},
+		"9": {
+			"prompt": "Awan petang mula menipis, membiarkan cahaya keemasan menembusi tingkap kafe.",
+			"choices": {
+				"go_coastal_trip": "[Babak Pilihan] Naik bas shuttle petang ke pantai Melaka dan kejar shot spontan cahaya senja di tepi ombak.",
+				"stay_town_walk": "Luangkan petang yang santai meneroka lorong-lorong belakang bandar Melaka yang lebih tenang sebelum balik ke kampus."
+			}
+		},
+		"10": {
+			"text": "Angin laut berhembus lembut menyapu deretan pokok ru tatkala ombak beralun perlahan menyentuh pasir keemasan. Farah meletakkan kamera mirrorless retronya cermat di atas tiang papan tanda kayu yang rata, set self-timer sepuluh saat, lalu berlari sambil ketawa merentasi pasir terus masuk ke dalam pelukanku."
+		},
+		"11": {
+			"text": "TIGA — DUA — SATU — JANGAN KELIP!! HAHA — kejap, rambut saya terbang tutup separuh dahi tadi, kan?!"
+		},
+		"12": {
+			"text": "Biar saya tengok — tak pun, tengok skrin preview ni. Rambut ditiup angin, berlatarbelakangkan Selat Melaka yang keemasan, dua-dua tengah gelak besar. Tanpa ragu, ni gambar kegemaran saya sepanjang semester."
+		},
+		"13": {
+			"text": "Saya pun sama... kejap, saya kunci fail ni dalam kad SD sekarang juga supaya tak ada siapa antara kita boleh terpadam! Shot #05 — 'Gambar Yang Tak Pernah Dirancang.'"
+		},
+		"14": {
+			"text": "Kami berjalan berkaki ayam di gigi air yang basah sehingga matahari jingga tenggelam separuh di kaki langit. Tangannya terselit erat dalam genggamanku sementara ombak perlahan-lahan menyapu hilang jejak tapak kaki kami."
+		},
+		"15": {
+			"text": "Menjelang awal senja, kami sudah kembali di Universiti Seri Angkasa, duduk bersebelahan di laluan kayu sunyi menghadap tasik tatkala langit keemasan perlahan-lahan bertukar ungu lembut."
+		},
+		"16": {
+			"text": "Hei, {player_name}... awak pernah terfikir tak betapa peliknya ingatan manusia? Masa kita betul-betul lalui satu hari Sabtu yang indah, ia cuma terasa biasa saja — seolah-olah kita akan dapat seratus lagi hari Sabtu yang sama macam ni."
+		},
+		"17": {
+			"text": "Lepas tu bertahun-tahun kemudian, terjumpa balik satu gambar rawak — coconut shake separuh cair, seseorang ketawa dalam hujan — dan tiba-tiba kita sedar petang biasa itulah sebenarnya antara hari paling bahagia dalam seluruh hidup kita."
+		},
+		"18": {
+			"prompt": "Farah memusing-musingkan kameranya perlahan di atas riba, memandang kau dengan renungan yang tenang dan penuh kasih.",
+			"choices": {
+				"promise_be_present": "\"Kalau macam tu, jangan tunggu lima tahun baru nak hargai hari ni. Sekarang juga, duduk di sini bersama awak — saya dah tahu saya takkan pernah lupa saat ni.\"",
+				"tease_full_sd_card": "\"Nasib baik awak sentiasa bawa kad SD ganti ke mana-mana — kita masih ada banyak lagi hari Sabtu nak penuhkan semuanya.\""
+			}
+		},
+		"19": {
+			"text": "...Okey, jantung saya rasmi baru saja skip dua klik shutter. Cakap benda macam tu dengan muka serius patut diharamkan tau, {player_name}."
+		},
+		"21": {
+			"text": "Haha, betul juga! Tiga kad 128 gigabait dan makin bertambah — baik awak sediakan senyuman spontan paling hensem awak untuk setiap satu daripadanya!"
+		},
+		"22": {
+			"text": "Dia menyandarkan bahunya perlahan ke bahuku tatkala tanglung kampus mula berkelip menyala di seberang tasik. Tiada seorang pun antara kami mahu petang itu berakhir — dan tiada seorang pun antara kami terbayang betapa kuatnya aku akan berpaut pada setiap gambar yang tersimpan dalam kad SD kecil itu tidak lama lagi."
+		}
+	}
+}

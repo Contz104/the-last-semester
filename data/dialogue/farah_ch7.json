@@ -1,0 +1,189 @@
+{
+	"id": "farah_ch7",
+	"title": "Chapter 7 — One More Memory",
+	"route": "farah",
+	"next_chapter": "farah_ch8",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "farah",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — MEMORIES THAT STAY",
+			"title": "Chapter 7 — One More Memory",
+			"subtitle": "Revisited Sunlight & A Ten-Second Timer",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "old_academic_building",
+			"bgm": "farah",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Friday afternoon—the day before Farah picks up the final framed prints of 'Melaka After Five' from the print shop in Melaka town. With her SD card nearly full, she pulls me along on one unhurried golden-hour walk revisiting the campus corners where our story started."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Look at the floor tiles in the Old Academic Building! Same afternoon stripes, same dust motes—remember how nervous you looked the first time I handed you my camera on manual mode?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Hey, I nailed f/2.8 on my very first shutter click. Don't rewrite history."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "farah_flag_photo_challenge" },
+			"characters": {
+				"right": { "id": "farah", "expression": "laughing" }
+			},
+			"speaker": "farah",
+			"text": "Right—and ten minutes later you tripped over a pebble and photographed your own shoelace while an orange cat judged you from a traffic cone! Never letting you live that down!"
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "farah_flag_food_hunt" },
+			"characters": {
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "farah",
+			"text": "Wait—after I grab the framed exhibition prints in town tomorrow morning, let's meet back at the Student Activity Centre at noon and grab coconut shakes with Mira, just like our Melaka food hunt!"
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "We arrive at the wooden boardwalk overlooking the university lake right as the sun dips low behind the rain trees, turning the water into liquid amber and rose."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Hold on—one last empty slot left on my 'SEMESTER — KEEP' memory card! I've got campus hallways, street stalls, rainy bus stops, even Hakim fixing his collar... wait, I only have ONE proper photo of just the two of us at our own university!"
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "farah_ch2_snapped_her" },
+			"characters": {
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "farah",
+			"text": "Well—plus the sneaky candid one you took of me right here on this railing. Still my favourite portrait of myself, by the way."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Farah balances her retro silver-and-black camera carefully atop the wide corner post of the wooden balustrade, twists the focus ring cleanly toward us, and switches on the blinking red self-timer."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "farah",
+			"text": "Ten-second self-timer!! Five times better than a two-second warning—come here, {player_name}!!"
+		},
+		{
+			"type": "line",
+			"cg": "cg_farah_06_last_photo",
+			"unlock_memory": "mem_farah_07_one_more_memory",
+			"speaker": "narrator",
+			"text": "She hurries laughing back beside me, tucking her arm warmly around mine as the tiny red LED blinks steadily against the sunset—six, five, four, three..."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_ch7_final_moment",
+			"prompt": "Warm golden sunset wraps around both of you with two seconds left before the shutter clicks.",
+			"choices": [
+				{
+					"id": "whisper_love",
+					"text": "Lean slightly closer and whisper softly against her temple: \"I love you, Farah.\"",
+					"affection": { "farah": 4 },
+					"set_flags": { "farah_vow_i_love_you": true },
+					"jump_label": "ch7_click_love"
+				},
+				{
+					"id": "hold_close_present",
+					"text": "Pull her gently against your shoulder and smile wide into the golden light—completely present in this exact second.",
+					"affection": { "farah": 4 },
+					"set_flags": { "farah_vow_stay_present": true },
+					"jump_label": "ch7_click_present"
+				}
+			]
+		},
+		{
+			"label": "ch7_click_love",
+			"type": "line",
+			"sfx": "camera_shutter",
+			"speaker": "narrator",
+			"text": "Her eyes widen for half a beat—then bloom into the brightest, tear-warm smile I have ever seen—right as the mechanical shutter snaps cleanly."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "...You totally timed that so I'd blush in the actual photo!! {player_name}—I love you too. So much it feels like my chest is glowing!"
+		},
+		{
+			"type": "jump",
+			"target": "ch7_close"
+		},
+		{
+			"label": "ch7_click_present",
+			"type": "line",
+			"sfx": "camera_shutter",
+			"speaker": "narrator",
+			"text": "Click. The warm mechanical shutter seals the second cleanly—two easy, unguarded smiles framed against the golden Melaka lake, neither of us worrying about tomorrow."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Ooh, look at the preview screen!! Zero stiffness, golden light hitting both our faces—that's it, {player_name}. That's the best frame I've ever taken in my life."
+		},
+		{
+			"label": "ch7_close",
+			"type": "line",
+			"cg": "none",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "Dusk deepens into indigo as she clicks the scratched lens cap snugly back onto the camera and waves brightly from the hostel gate."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "I'm catching the nine o'clock town shuttle tomorrow to pick up our framed prints! Meet me at the Student Activity Centre by noon, okay, {player_name}? Don't be late—I'm bringing celebratory coconut shakes!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I'll be waiting right by the steps, Farah. Text me when you head back."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She spins around once more with a joyful wave, her gold hairclip catching the amber streetlight before disappearing inside. Smiling to myself, I walk back toward Block B already looking forward to noon tomorrow."
+		}
+	]
+}

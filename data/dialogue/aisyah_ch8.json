@@ -1,0 +1,262 @@
+{
+	"id": "aisyah_ch8",
+	"title": "Chapter 8 — The Last Promise",
+	"route": "aisyah",
+	"next_chapter": "aisyah_epilogue",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "AISYAH ROUTE — FINALE",
+			"title": "Chapter 8 — The Last Promise",
+			"subtitle": "Monsoon Rain & Quiet Goodbyes",
+			"duration": 3.2
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_rain",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "rain",
+			"ambient_fade": 1.8,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Two weeks later, final examinations sweep across Universiti Seri Angkasa beneath an unbroken ceiling of grey monsoon rain. Every afternoon, silver sheets of water wash over the covered walkways and flatten the grass beside the lake."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "On the first weekend after she moved out of the hostel, Aisyah and I still spent two warm hours on her aunt's porch reviewing notes and laughing at Daniel's voice messages. By the second week, her replies grew shorter—warm, careful sentences typed between long naps—and her older sister called on Thursday evening to tell me gently that Aisyah's energy was fading quickly."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "'She asked if you could come by after your Friday paper,' her sister said softly over the phone. 'Just for a little while. The doctors said keeping her comfortable at home with family is what she wanted most.'"
+		},
+		{
+			"type": "line",
+			"bg": "residential_area",
+			"bgm": "tragedy",
+			"bgm_fade": 1.6,
+			"ambient": "rain",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "On Friday afternoon, the moment I hand in my last exam booklet, I catch a Grab straight out of campus toward the quiet Melaka residential neighbourhood where her aunt lives. Rain eases into a cool mist over red-tiled roofs and potted bougainvillea lining the narrow terrace lane."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "In my hand, wrapped in damp tissue inside a small paper bag, is a fresh cutting of green rosemary from the Faculty of Medicine courtyard—the tallest shoot from the pot she loved."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her aunt opens the front grille with a tired, grateful nod and leads me past the quiet living room to the sunlit back veranda overlooking the small home garden. The wooden shutters stand open so the cool rain-washed breeze can drift across the room."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "tired", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Aisyah is resting comfortably in a cushioned cane armchair beside the open garden door, a soft cream shawl draped across her shoulders. She looks smaller than she did a month ago, yet the instant she spots me in the doorway, that unmistakable gentle smile lights her face."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "You made it... did you survive your final Algorithm paper, {player_name}?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "I swallow hard against the tightness in my throat, step over to the low stool her family left beside her chair, and hold up the small paper bag."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Survived it—barely. And I brought a report from your courtyard department. The rosemary got so tall I had to trim a sprig just so it wouldn't block the footpath."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "She takes the fragrant green sprig between her slender fingers and breathes in softly, closing her eyes for a peaceful second."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Mmm... smells like afternoon sun outside the Medicine atrium. You really have been watering them, haven't you?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Every Tuesday and Friday. Even Mira walked past yesterday and asked why a Computer Science student was lecturing a mint pot about hydration."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "Hehe... I wish I could have seen Mira's face. Sit closer, {player_name}. Let me borrow your hand for a little while."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I sit beside her chair and hold her cool hand gently between both of mine. Outside the open veranda, stray raindrops drip from the frangipani leaves onto the damp terracotta tiles, steady as a quiet metronome."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "tired" }
+			},
+			"speaker": "aisyah",
+			"text": "I'm sorry I couldn't walk across campus with you after exams ended... I really wanted to celebrate with teh tarik and one more batch of pandan cookies."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "Don't apologize, Aisyah. You never have to apologize to me. Just resting right here with you is more than enough."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "You know... when I transferred my stuff into the hostel back at the start of the year, I was so sure this semester would just be a quiet goodbye to university. I didn't expect to laugh so much. I didn't expect flour on someone's eyebrow, or cendol in Melaka town, or someone waiting for me by a library window seat."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Thank you for never treating me like glass, {player_name}. Thank you for giving me a completely ordinary semester—because to me, ordinary was the greatest gift anyone ever gave me."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_promise_keep_writing" },
+			"speaker": "aisyah",
+			"text": "And don't forget our promise about the notebook... fill the rest of those blank pages with good days for me, okay? Even the messy, funny ones."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_promise_live_fully" },
+			"speaker": "aisyah",
+			"text": "And don't forget our promise by the lake... keep living your days properly, finish your degree, and don't ever close your heart back up."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "I won't forget, Aisyah. I promise. Not a single day."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "A soft warmth settles across her features. Her eyelids grow heavy in the gentle garden breeze, her fingers still resting lightly inside mine, the green sprig of rosemary tucked safely against her palm."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "I'm a little sleepy now... stay until the rain stops, okay, {player_name}?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I'm right here, Aisyah. Rest easy."
+		},
+		{
+			"type": "line",
+			"ambient": "none",
+			"ambient_fade": 2.4,
+			"characters": {
+				"clear": true
+			},
+			"transition": "fade",
+			"speaker": "narrator",
+			"text": "I stay beside the veranda chair as the late afternoon rain thins to silence and a pale ribbon of gold breaks across the wet Melaka rooftops. When her sister finally walks in softly with warm tea, Aisyah is sleeping peacefully beneath her cream shawl."
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"bgm": "tragedy",
+			"bgm_fade": 1.8,
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "The phone call comes just before dawn the next morning."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her older sister's voice is quiet and steady through the receiver. She tells me that Aisyah passed peacefully in her sleep in the early hours of the morning, surrounded by her family, without fear and without pain."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I thank her softly, end the call, and sit motionless on the edge of my bed in Room 304 while pale blue morning light slowly fills the window louvres."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Nothing in the room has moved. My laptop still rests on the desk. The small yellow sticky note still clings to the edge of my lamp. The laminated pandan cookie recipe card sits propped neatly beside my books."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Yet the whole world feels impossibly quiet—like a song that ended on its gentlest note, leaving the air still vibrating long after the last chord faded."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_morning",
+			"bgm": "none",
+			"bgm_fade": 2.5,
+			"transition": "fade",
+			"characters": {
+				"clear": true
+			},
+			"speaker": "narrator",
+			"text": "At the burial ground back in Muar later that day, warm tropical sunlight filters through the frangipani trees while white petals drift down onto dark earth. Daniel stands silently at my shoulder; Farah, Mira, and Hakim stand quietly behind us, holding flowers they brought from Melaka."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I set a single fresh sprig of courtyard rosemary beside the white flowers and whisper a quiet prayer for the girl who smiled through every uphill walk, baked sweetness into ordinary Tuesdays, and taught me what it meant to hold onto a single day."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We never got the five years we imagined. We never got the sunlit clinic by the coast. All we had was one semester—and somehow, it changed the rest of my life."
+		}
+	]
+}

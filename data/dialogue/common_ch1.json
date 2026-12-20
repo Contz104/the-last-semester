@@ -1,0 +1,581 @@
+{
+	"id": "common_ch1",
+	"title": "Chapter 1 — A New Routine",
+	"route": "common",
+	"next_chapter": "common_ch1_b",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"characters": {
+				"clear": true
+			},
+			"overline": "COMMON ROUTE",
+			"title": "Chapter 1 — A New Routine",
+			"subtitle": "Eight O'Clock Lectures & Teh Tarik Survival",
+			"duration": 2.6
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_afternoon",
+			"ambient": "none",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "tired",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "surprised",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "daniel",
+			"text": "BRO! Wake up! It's 7:42 and Dr. Nadia Rahman locks the auditorium doors at 8:01 sharp!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "annoyed"
+				}
+			},
+			"speaker": "aiman",
+			"text": "I've been awake since seven, Daniel. You're the one who hit snooze four times."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Details, {player_name}, minor details! Grab your lanyard—if we power-walk past the lake, we'll still have thirty seconds to pretend we weren't sprinting!"
+		},
+		{
+			"type": "line",
+			"bg": "main_academic_building_morning",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By the end of my first week at Universiti Seri Angkasa, my new timetable has settled into a predictable rhythm: 8 a.m. Algorithms, 10 a.m. Database Systems, afternoon labs, and trying not to nod off after lunch."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Morning sunlight spills across the covered walkways as students stream toward the main auditorium, clutching iced coffee cups and last-minute lecture slides."
+		},
+		{
+			"type": "line",
+			"bg": "auditorium",
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"center": {
+					"id": "dr_nadia_rahman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "Good morning, everyone. Please close your messaging tabs—yes, even in the back row—and turn your attention to slide fourteen."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Dr. Nadia Rahman stands calmly at the wooden podium. Her lectures are crisp, demanding, and refreshingly free of fluff—though half the hall sits straighter the moment her glasses catch the spotlight."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "dr_nadia_rahman",
+					"expression": "serious"
+				}
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "Before we move on to dynamic programming: if we optimize this recursive tree traversal with memoization, what happens to the worst-case time complexity—and more importantly, the space overhead?"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Silence descends across three hundred computer science students. Two rows ahead, Nadia's hand rises halfway—and Dr. Nadia Rahman's gaze pauses right on our row."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "dr_nadia_rahman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "{player_name}, since you recently transferred into our programme, would you like to walk us through the trade-off?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch1_lecture_question",
+			"prompt": "How do you handle Dr. Nadia Rahman's question?",
+			"choices": [
+				{
+					"id": "answer_cleanly",
+					"text": "Break down both the O(n) time drop and the O(n) memory table clearly.",
+					"affection": {
+						"nadia": 8
+					},
+					"set_flags": {
+						"ch1_answered_lecture": true
+					},
+					"jump_label": "ch1_lec_answer"
+				},
+				{
+					"id": "pass_concise",
+					"text": "Give a brief textbook answer so the spotlight moves on quickly.",
+					"set_flags": {
+						"ch1_passed_lecture": true
+					},
+					"jump_label": "ch1_lec_brief"
+				},
+				{
+					"id": "mutter_daniel",
+					"text": "Whisper to Daniel that you didn't sign up for morning pop quizzes, then answer.",
+					"set_flags": {
+						"ch1_joked_with_daniel": true
+					},
+					"jump_label": "ch1_lec_daniel"
+				}
+			]
+		},
+		{
+			"label": "ch1_lec_answer",
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "serious"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Memoization collapses the exponential branches down to linear time—O(n)—provided subproblems overlap, at the cost of O(n) auxiliary space for the cache plus recursion stack frames."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "dr_nadia_rahman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "Exact and well articulated. Thank you, {player_name}."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "confident",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Two rows down, Nadia glances back over her shoulder for half a second—a tiny, sharp smirk tugging at the corner of her mouth."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Not bad, transfer student. Maybe you actually will keep up this semester."
+		},
+		{
+			"type": "jump",
+			"target": "ch1_after_lecture"
+		},
+		{
+			"label": "ch1_lec_brief",
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Time drops from exponential to linear, and space increases linearly to store computed states."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "dr_nadia_rahman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "Correct, though next time mention the call stack too. Let's continue."
+		},
+		{
+			"type": "jump",
+			"target": "ch1_after_lecture"
+		},
+		{
+			"label": "ch1_lec_daniel",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Psst—better you than me, bro, my brain is still booting up!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Suppressing a sigh, I rattle off the complexity answer while Daniel gives me a silent thumbs-up under the desk."
+		},
+		{
+			"label": "ch1_after_lecture",
+			"type": "line",
+			"bg": "cafeteria_afternoon",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By 12:30 p.m., the student cafeteria hits peak Malaysian lunch-hour chaos—trays clattering, ceiling fans spinning hard against the humidity, and students negotiating for the last table in the shade."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Alright, {player_name}, behold the pinnacle of campus civilization: nasi putih, ayam masak merah, sayur kobis, and teh o ais limau—all under nine ringgit!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "hakim",
+					"expression": "smiling",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "hakim",
+			"text": "Mind if I squeeze in? Hey, {player_name}, surviving your first full week of lectures?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Surviving, yes. Thriving at 8 a.m. is still under review."
+		},
+		{
+			"type": "line",
+			"cg": "cg_common_01_cafeteria",
+			"speaker": "hakim",
+			"text": "Classic Year 2 life. Wait till Week 6 hits—half the cafeteria starts eating nasi lemak with one hand and typing lab reports with the other."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"speaker": "narrator",
+			"text": "Across the courtyard, I spot Aisyah balancing a tray of drinks alongside a small tin of pastries near Stall 5, while two tables away Farah is animatedly waving her camera at Mira over plates of mee goreng."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch1_cafeteria_lunch",
+			"prompt": "After grabbing your drink, who do you chat with during the lunch break?",
+			"choices": [
+				{
+					"id": "help_aisyah",
+					"text": "Walk over to help Aisyah carry her tray and pastry tin to a shaded table.",
+					"affection": {
+						"aisyah": 10
+					},
+					"set_flags": {
+						"ch1_lunch_aisyah": true
+					},
+					"jump_label": "ch1_lunch_aisyah_scene"
+				},
+				{
+					"id": "chat_farah",
+					"text": "Drop by Farah and Mira's table to see what Farah is photographing now.",
+					"affection": {
+						"farah": 10
+					},
+					"set_flags": {
+						"ch1_lunch_farah": true
+					},
+					"jump_label": "ch1_lunch_farah_scene"
+				},
+				{
+					"id": "stay_bros",
+					"text": "Stay with Daniel and Hakim to swap campus survival tips and game talk.",
+					"set_flags": {
+						"ch1_lunch_bros": true
+					},
+					"jump_label": "ch1_lunch_bros_scene"
+				}
+			]
+		},
+		{
+			"label": "ch1_lunch_aisyah_scene",
+			"type": "line",
+			"characters": {
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "happy",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Oh! {player_name}! Thank you so much—I made way too many pandan muffins last night and promised my lab partners I'd bring them in. Here, please take one!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "You actually bake before morning lectures? That's genuinely impressive."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Baking helps me clear my head after memorizing anatomy terms all night. Tell me if it's too sweet, okay?"
+		},
+		{
+			"type": "jump",
+			"target": "ch1_mamak_evening"
+		},
+		{
+			"label": "ch1_lunch_farah_scene",
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "mira",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "excited",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "farah",
+			"text": "{player_name}! Look—I'm doing a mini photo-series called 'The Secret Life of Campus Mee Goreng'! Tell Mira my close-up lighting is art!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "mira",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "mira",
+			"text": "Tell her the noodles are getting cold while she spends ten minutes adjusting aperture settings."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Honestly, the composition is great—but Mira's right, cold mee goreng is a campus crime."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "farah",
+			"text": "Betrayed! Two against one! Fine, I'll eat—right after ONE more shot!"
+		},
+		{
+			"type": "jump",
+			"target": "ch1_mamak_evening"
+		},
+		{
+			"label": "ch1_lunch_bros_scene",
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "hakim",
+					"expression": "happy"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "daniel",
+			"text": "See, Hakim? Told you {player_name} has his priorities straight. Now explain to him which campus printer actually works before assignment week!"
+		},
+		{
+			"type": "line",
+			"speaker": "hakim",
+			"text": "Never trust the ground-floor library printer on Mondays. Always go to the convenience store mart—costs ten sen more, saves thirty minutes of heartbreak."
+		},
+		{
+			"label": "ch1_mamak_evening",
+			"type": "line",
+			"bg": "mamak_restaurant",
+			"bgm": "main_menu",
+			"bgm_fade": 1.5,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "smiling",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "That night, Daniel insists that no Malaysian university week is officially complete without a supper run to the corner mamak just outside the university gate."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Warm fluorescent bulbs buzz above rows of stainless-steel tables and colorful plastic stools spilling onto the five-foot walkway. The rhythmic clack of a roti canai flipper echoes from the counter."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "One roti telur banjir, one maggi goreng tambah telur mata, and two teh tarik kurang manis. Tell me this isn't better than any five-star hotel."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "At ten at night after a full day of coding? Hard to argue with that."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch1_mamak_night",
+			"prompt": "The mamak breeze is cool and the night is still young.",
+			"choices": [
+				{
+					"id": "stay_late",
+					"text": "Order another round of teh tarik and hang out with Daniel until midnight.",
+					"set_flags": {
+						"ch1_mamak_late": true
+					},
+					"jump_label": "ch1_mamak_stay"
+				},
+				{
+					"id": "head_back",
+					"text": "Finish supper and head back early to review tomorrow's lab briefing.",
+					"set_flags": {
+						"ch1_early_sleep": true
+					},
+					"jump_label": "ch1_mamak_early"
+				}
+			]
+		},
+		{
+			"label": "ch1_mamak_stay",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Now you're speaking my language! Tomorrow's future-{player_name}'s problem anyway!"
+		},
+		{
+			"type": "jump",
+			"target": "ch1_end"
+		},
+		{
+			"label": "ch1_mamak_early",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Responsible roommate energy—alright, let's pay up before I start ordering roti tissue."
+		},
+		{
+			"label": "ch1_end",
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Walking back toward Block B under the warm streetlamps, the unfamiliar campus already feels a little closer to home."
+		}
+	]
+}

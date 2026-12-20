@@ -1,0 +1,132 @@
+{
+	"title": "Bab 6 — Masa Pinjaman",
+	"entries": {
+		"0": {
+			"overline": "LALUAN AISYAH — MAKNA MASA",
+			"title": "Bab 6 — Masa Pinjaman",
+			"subtitle": "Belajar Berjalan di Sisinya"
+		},
+		"1": {
+			"text": "Mengetahui kebenaran mengubah cara kita memandang tangga biasa. Sepatutnya tidak begitu—aku sudah berjanji kepada Aisyah aku tidak akan bertukar menjadi pengawal peribadi yang resah—namun menjelang petang Isnin, aku sedar diriku sudah memungkiri janji itu sebelum kami sempat melintasi ruang legar utama."
+		},
+		"2": {
+			"text": "Sini, bagi saya beg kanvas dengan buku teks patologi awak tu. Kita naik lif je daripada guna tangga—kejap, awak nak duduk dua minit dulu sebelum jalan ke kafe? Matahari terik sangat ke sekarang?"
+		},
+		"3": {
+			"text": "Aisyah berhenti melangkah betul-betul di sebelah tiang di luar sayap dewan kuliah. Dia tidak menyerahkan begnya kepadaku. Sebaliknya, dia memandangku dengan riak wajah yang hampir tidak pernah aku lihat padanya: lembut, letih, namun jelas tegas."
+		},
+		"4": {
+			"text": "{player_name}... itu dah kali keempat sejak makan tengah hari awak tanya sama ada saya nak duduk. Dan tadi kat library awak hampir melompat dari kerusi semata-mata sebab saya berdeham."
+		},
+		"5": {
+			"text": "Saya cuma nak tolong—saya tak nak awak paksa diri kuat sangat naik tangga."
+		},
+		"6": {
+			"text": "Dia membawaku melangkah senyap beberapa tapak menjauhi laluan sibuk masuk ke koridor teduh dan tenang di Bangunan Akademik Lama tempat tiada sesiapa lalu-lalang dengan tergesa-gesa."
+		},
+		"7": {
+			"text": "Saya tahu awak buat semua ni sebab awak ambil berat pasal saya. Sungguh, saya tahu hati awak penuh dengan niat yang baik. Tapi... ingat lagi tak apa yang saya cakap paling saya takut?"
+		},
+		"8": {
+			"text": "Setiap kali awak tersentak bila saya angkat buku teks saya sendiri, saya rasa bunyi jam berdetik makin kuat dalam bilik tu. Kalau setiap petang yang kita luangkan bersama bertukar jadi kiraan detik—bila awak sibuk perhatikan simptom saya bukannya bersembang dengan saya—maka saya dah pun kehilangan hari-hari yang saya masih ada."
+		},
+		"9": {
+			"text": "Kata-katanya mengena dengan jujur dan tepat. Menunduk memandang tanganku sendiri yang gelisah, aku sedar dia benar sepenuhnya. Dalam cubaan melindunginya daripada kepenatan, diam-diam aku telah membalutnya dengan ruang ketakutan yang sama yang dia bersusah payah cuba lepaskan."
+		},
+		"10": {
+			"prompt": "Aisyah dongak pandang kau dengan tenang, berharap kau faham apa yang dia betul-betul perlukan.",
+			"choices": {
+				"respect_her_lead": "\"Awak betul—saya minta maaf, Aisyah. Mulai sekarang, awak yang tentukan rentaknya. Saya cuma bawa beg awak kalau awak minta, dan saya akan dengar cakap awak bukannya sibuk mengawasi.\"",
+				"admit_own_fear": "\"Saya minta maaf. Sebenarnya saya takut kehilangan awak, dan terlalu berjaga-jaga tu cuma cara kekok saya berpura-pura yang saya masih ada kawalan atas semua ni.\""
+			}
+		},
+		"11": {
+			"text": "Terima kasih sebab betul-betul dengar cakap saya, {player_name}. Saya janji—kalau saya betul-betul perlukan bangku, lif, atau lengan awak, saya akan beritahu terus terang. Awak tak perlu meneka."
+		},
+		"12": {
+			"text": "Sekarang—memandangkan saya yang tentukan rentaknya—apa kata kita lumba ke kafe? Jalan kaki je, dilarang sama sekali berlari anak!"
+		},
+		"14": {
+			"text": "Riak wajah Aisyah terus melembut serta-merta. Dia melangkah lebih rapat lalu menyandarkan dahinya yang hangat perlahan pada bahuku buat sesaat yang sunyi."
+		},
+		"15": {
+			"text": "Saya pun takut, {player_name}. Hampir setiap malam. Sebab tu lah hari-hari yang baik ni sangat bermakna—sebab bila saya sekadar berjalan sebelah awak, ketawa pasal barisan kafe, ketakutan tu jadi senyap sekejap."
+		},
+		"16": {
+			"text": "Kalau macam tu saya berhenti terlalu mengawasi dan biar awak beritahu bila awak perlukan rehat. Setuju?"
+		},
+		"17": {
+			"text": "Setuju. Dan sekarang ni, saya sihat je—cuma sikit terasa hati sebab awak ragukan kemampuan saya angkat sebuah buku patologi!"
+		},
+		"18": {
+			"text": "Hari Sabtu itu membawa pagi yang cerah dan berangin—salah satu hari yang kuat buat Aisyah. Selepas sarapan lewat yang santai dan singgah sebentar di kedai serbaneka kampus membeli teh bunga sejuk, kami berdiri berhampiran perhentian bas Melaka dengan waktu petang yang terbentang luas di hadapan."
+		},
+		"19": {
+			"text": "Hei, {player_name}... bas pesisir ke arah Pantai Klebang bertolak dalam sepuluh minit. Saya dah lama tak tengok laut sejak sebelum exam pertengahan semester. Nak jadi spontan sikit dan tengok matahari terbenam kat tepi pantai?"
+		},
+		"20": {
+			"prompt": "Aisyah angkat dua keping tiket bas dengan senyuman cerah penuh harapan.",
+			"choices": {
+				"go_melaka_beach": "[Babak Pilihan] Naik bas pesisir ke pantai Melaka dan bersembang tentang pengajian perubatannya serta impian yang masih disayanginya.",
+				"stay_campus_lake": "Kekal berhampiran kampus dan luangkan petang yang santai di tepi tasik universiti sebelum berjumpa kawan-kawan di kedai mamak malam ini."
+			}
+		},
+		"21": {
+			"text": "Angin laut yang hangat menyapa dedaun pokok rhu di sepanjang pantai sementara ombak perlahan menghempas pasir Melaka yang keemasan. Kapal kargo di kejauhan bergerak bagaikan bayang gelap di sepanjang Selat Melaka ketika matahari mula melabuhkan diri ke dalam lautan warna pic dan ambar."
+		},
+		"22": {
+			"text": "Mmm—hirup bau bayu laut ni! Setiap kali dewan kuliah mula terasa terlalu sempit, pandang air seluas ni terus melegakan segalanya."
+		},
+		"23": {
+			"text": "Kami duduk bersebelahan di atas sebatang kayu hanyut yang licin tidak jauh dari garis air pasang, kasut ditanggalkan di sebelah kami, sambil menyedut coconut shake sejuk yang dibeli di gerai tepi jalan."
+		},
+		"24": {
+			"text": "Masa kat library dulu, awak cerita pasal Dr. Salma yang lukiskan rajah degupan jantung untuk awak waktu umur sepuluh tahun. Sekarang bila saya dah tahu kenapa awak selalu ada kat ruang menunggu tu... barulah semuanya jelas kenapa awak tak pernah putus asa dengan Perubatan."
+		},
+		"25": {
+			"text": "Kadang-kadang orang tanya saya—sebenarnya kakak saya pernah tanya sekali—'Kenapa habiskan semua tenaga ni hafal farmakologi dengan anatomi kalau awak mungkin tak sempat berkhidmat berpuluh tahun?'"
+		},
+		"26": {
+			"text": "Dan saya beritahu dia: tiada siapa tanya tukang kebun kenapa dia tanam pokok bunga kertas semata-mata kerana kelopaknya akhirnya akan gugur. Mempelajari betapa indahnya susunan tubuh manusia—memahami bagaimana jantung berdegup, bagaimana menenangkan seseorang yang ketakutan—semua itu menjadikan hidup saya lebih luas. Walaupun saya cuma sempat jadi pelajar perubatan, saya cintai setiap satu kuliahnya."
+		},
+		"27": {
+			"text": "Sama macam pesan Nenek dulu kat Muar—kita tidak mengukur hidup daripada panjang atau kuatnya ia berbunyi. Kita mengukurnya daripada selembut mana kita menghargai hari-hari yang kita terima."
+		},
+		"28": {
+			"text": "Apa lagi yang ada dalam senarai impian awak, Aisyah? Yang kecil-kecil, yang comel—cerita semuanya pada saya."
+		},
+		"29": {
+			"text": "Okey—pertama, tengok rosemary kat halaman kita tumbuh cukup tinggi sampai perlukan pasu yang lagi besar! Kedua, ajar awak buat ondeh-ondeh yang betul tanpa gula melaka meletup sampai ke siling. Ketiga... duduk betul-betul kat sini dengan awak, minum coconut shake yang mahal sikit sambil tengok matahari tenggelam ke dalam Selat."
+		},
+		"30": {
+			"text": "Tengok—nombor tiga dah pun tercapai! Tak teruk untuk hari Sabtu, kan?"
+		},
+		"31": {
+			"text": "Dia menyandarkan kepalanya perlahan pada bahuku ketika pinggir terakhir matahari jingga tenggelam di balik permukaan air. Tanganku melingkar tenang di bahunya, menghafal suhu tepat bayu laut itu dan rentak lembut ketawanya."
+		},
+		"32": {
+			"text": "Malam itu, kami bertemu semua orang di restoran mamak yang terang dan meriah berhampiran kampus. Meja besi berlaga bising di bawah lampu kalimantang, kipas siling berpusing deras di atas kepala, dan udara penuh dengan aroma menyelerakan roti tisu rangup, ayam tandoori, dan teh tarik."
+		},
+		"33": {
+			"text": "Saksikanlah! Roti tisu paling tinggi kat Melaka! Jangan sesiapa bernafas dekat-dekat, nanti runtuh pulak keajaiban seni bina ni atas riba Hakim!"
+		},
+		"34": {
+			"text": "Jangan doakan baju aku kotor, Daniel! Wei, Aisyah—seronok tengok kau keluar sekali dengan semua orang malam ni! Kami dah simpankan port betul-betul bawah kipas."
+		},
+		"35": {
+			"text": "KEJAP—sebelum sesiapa patahkan roti tisu tu, biar aku ambil gambar ramai-ramai dulu!! Aisyah, {player_name}, rapat lagi sikit—ha, NGAM!"
+		},
+		"36": {
+			"text": "Bunyi shutter kamera kedengaran jelas mengatasi dentingan gelas kaca. Di tengah-tengah Daniel yang riuh bercerita pasal keputusan bola sepak, Mira yang membebel pada Farah pasal penutup lensa, dan Hakim yang mengoyak kepingan roti rangup, Aisyah ketawa sepenuh wajahnya—benar-benar dan jelas sekali bahagia."
+		},
+		"37": {
+			"text": "Di bawah meja, jari-jemarinya mencari tanganku buat sesaat yang tenang lalu memberi genggaman lembut. Tiada seorang pun lain di meja itu yang perasan—tiada siapa memandangnya dengan risau atau kasihan—hanyalah kawan-kawan universiti biasa yang berebut siapa patut dapat ketul terakhir ayam goreng."
+		},
+		"38": {
+			"text": "Terima kasih untuk malam ni, {player_name}. Semuanya terasa sangat terang sekarang... kalaulah saya boleh simpan tepat sejam ni dalam botol dan jaga selamanya."
+		},
+		"39": {
+			"text": "Memandang senyuman hangatnya di bawah lampu neon kedai mamak yang riuh itu, aku berikrar dalam diam untuk mengingati setiap butiran malam ini—gelak tawa, teh yang hangat, dan tepat bagaimana matanya berkerut lembut ketika dia tidak gentar memikirkan hari esok."
+		}
+	}
+}

@@ -1,0 +1,228 @@
+{
+	"title": "Prolog — Sekitar Universiti Seri Angkasa",
+	"entries": {
+		"0": {
+			"text": "Selamat datang ke jantung USA—Bangunan Akademik Utama. Dewan kuliah kat atas, pejabat pentadbiran kat tingkat bawah, dan laluan berbumbung supaya kita tak cair waktu tukar kelas."
+		},
+		"1": {
+			"text": "Siapa yang rancang laluan berbumbung sambung setiap bangunan ni memang patut dapat pingat."
+		},
+		"2": {
+			"text": "Eh, Daniel! Dah bawa muka baru pusing kampus ke? Budak transfer?"
+		},
+		"3": {
+			"text": "Yo, Hakim! Ha'ah, ni {player_name}—roommate baru aku kat 304. {player_name}, ni Hakim, Tahun 3 Business Admin merangkap datuk bandar tak rasmi semua kelab kat kampus ni."
+		},
+		"4": {
+			"text": "Jangan dengar cakap dia, saya urus dua jawatankuasa je. Selamat datang ke Universiti Seri Angkasa, {player_name}! Hujung semester nanti kita ada Festival Budaya & Teknologi Kampus—singgah lah booth kami kalau berminat nak tolong!"
+		},
+		"5": {
+			"text": "Terima kasih, Hakim. Nanti saya fikir-fikirkan."
+		},
+		"6": {
+			"text": "Hakim melambai sebelum berlari anak mendapatkan sekumpulan senior yang sedang mengangkat tiang banner."
+		},
+		"7": {
+			"text": "Pesan mesra: kalau kau pandang mata Hakim lebih sepuluh saat, sedar-sedar je kau dah jadi setiausaha tiga kelab. Jom, beli air dulu sebelum tekak kering."
+		},
+		"8": {
+			"text": "Kafeteria terbuka tu riuh di bawah deretan kipas siling yang ligat berpusing. Bau ayam goreng berempah, sambal, dan teh tarik yang baru ditarik semerbak dari arah gerai-gerai."
+		},
+		"9": {
+			"text": "Tengok tu? Nasib baik kau ambil sepuluh minit je—Gerai 3 masih ada ayam goreng berempah panas lagi!"
+		},
+		"10": {
+			"text": "Sempat elak sesak waktu lunch! Tip survival nombor satu kat USA: Gerai 3 untuk nasi campur, Gerai 5 untuk teh ais kurang manis."
+		},
+		"11": {
+			"text": "Okey, aku mengaku—teh ais kat sini memang sedap juga."
+		},
+		"12": {
+			"text": "Lepas habis minum, kami menyusuri laluan papan kayu di tepi tasik universiti. Cahaya matahari berkilau di permukaan air di bawah rimbunan pokok hujan-hujan yang redup."
+		},
+		"13": {
+			"text": "Alamak—habislah! Kumpulan makmal aku baru mesej. Borang daftar kursus kami kena minta tandatangan sebelum pukul empat petang. Tak kisah kan kalau aku pecut balik ke kaunter pentadbiran dulu?"
+		},
+		"14": {
+			"text": "Pergilah. Lagipun aku memang nak tinjau perpustakaan dengan makmal komputer sebelum kelas mula."
+		},
+		"15": {
+			"text": "Mantap! Jangan sesat pula—dan kalau kau lalu dekat Pusat Aktiviti Pelajar, tolong ambilkan sticker free untuk aku sekali! Jumpa kat 304 nanti!"
+		},
+		"16": {
+			"text": "Bila Daniel dah pergi, suasana petang jadi jauh lebih tenang. Dapat masa sejam jalan sendiri macam ni memang lebih kena dengan gaya aku."
+		},
+		"17": {
+			"text": "Perpustakaan Pusat ibarat syurga daripada bahang panas Melaka—air-cond sejuk, rak buku kayu tinggi menjulang, dan meja belajar tepi tingkap yang menghadap laman hijau."
+		},
+		"18": {
+			"text": "Aku ternampak satu tempat kosong tepi tingkap yang ada soket elok. Aku letak buku nota untuk tanda tempat, lalu ke mesin air sekejap."
+		},
+		"19": {
+			"text": "Bila aku patah balik, seorang gadis bertudung krim lembut dan berkardigan putih—dengan stetoskop tersangkut kemas di bahu—sedang duduk betul-betul di meja aku, menyusun dua buah buku teks perubatan yang tebal."
+		},
+		"20": {
+			"text": "Err... tumpang tanya. Saya rasa buku nota sebelah siku awak tu saya punya."
+		},
+		"21": {
+			"text": "Eh! Sekejap—ni tempat awak ke? Ya Allah, maaf sangat! Saya cuma nampak buku nota tertutup kat sini, ingatkan ada orang tertinggal lepas kelas pagi tadi!"
+		},
+		"22": {
+			"text": "Dia terus kelam-kabut mengemas fail anatomi yang tebal itu, nampak betul-betul serba salah walaupun tutur katanya tetap lembut dan sopan."
+		},
+		"23": {
+			"text": "Saya pindah baris sebelah sekarang juga—betul, saya memang tak berniat nak ambil tempat awak."
+		},
+		"24": {
+			"prompt": "Macam mana kau nak balas Aisyah?",
+			"choices": {
+				"share_table": "\"Eh, tak payah kemas semua tu—meja ni ada dua kerusi dan banyak soket. Kita kongsi je lah.\"",
+				"polite_okay": "\"Tak apa, hal kecil je. Lagipun hari ni saya cuma jalan-jalan tinjau tempat dulu.\""
+			}
+		},
+		"25": {
+			"text": "Awak pasti ke? Terima kasih sangat—buku farmakologi ni berat macam angkat batu bata! Saya Aisyah, Perubatan tahun dua. Awak baru kat kampus ni, kan?"
+		},
+		"26": {
+			"text": "Ketara sangat ke? Saya {player_name}, pelajar transfer Sains Komputer. Tengah cari port tenang sikit sebelum kelas mula."
+		},
+		"27": {
+			"text": "Kalau macam tu, awak dah pilih tingkap paling best kat perpustakaan ni—cahaya petang kat sini redup dan cantik. Harap dapat jumpa lagi bila semester dah sibuk nanti, {player_name}."
+		},
+		"29": {
+			"text": "Baiknya awak—terima kasih sebab tak kisah. Saya Aisyah, dari Fakulti Perubatan. Kalau awak nak tempat yang lebih sunyi untuk ulang kaji nanti, sudut tingkat dua jauh lebih tenang!"
+		},
+		"30": {
+			"text": "Bagus juga tahu tu. Saya {player_name}—terima kasih bagi tahu, Aisyah."
+		},
+		"31": {
+			"text": "Dengan lambaian lembut dan senyuman manis, Aisyah kembali menatap notanya. Baru beberapa minit berborak, kehadirannya dah buat ruang itu terasa jauh lebih damai."
+		},
+		"32": {
+			"text": "Hentian seterusnya: Fakulti Pengkomputeran. Air-cond kat sini sejuk macam peti ais, dan deretan PC dua skrin berdengung perlahan."
+		},
+		"33": {
+			"text": "Aku log masuk ke salah satu komputer kosong untuk pastikan akaun pelajar transfer aku betul-betul aktif, kemudian cuba jalankan kod sorting ringkas daripada kerja kursus semester lepas."
+		},
+		"34": {
+			"text": "Baris tiga puluh empat. Semakan pivot awak tu akan keluar index error sebaik sahaja ada orang masukkan array dengan nilai pendua."
+		},
+		"35": {
+			"text": "Aku terkelip-kelip lalu menoleh. Seorang pelajar bermata tajam yang memakai blazer biru kelasi gelap berdiri di tepi meja sambil berpeluk tubuh, meneliti skrin aku macam penyemak kod yang kesuntukan masa."
+		},
+		"36": {
+			"text": "...Okey, tepat sekali. Saya tulis kod tu dalam tiga puluh saat je, sekadar nak uji compiler jalan ke tak."
+		},
+		"37": {
+			"text": "Awak {player_name}, kan? Pelajar transfer Sains Komputer yang Dr. Nadia Rahman sebut dalam notis makmal. Saya Nadia."
+		},
+		"38": {
+			"text": "Kalau awak masuk makmal algoritma kami semester ni, gaya kod cincai tiga puluh saat tu memang tak lepas. Saya suka persaingan sebenar, bukan menang mudah."
+		},
+		"39": {
+			"prompt": "Macam mana kau nak jawab Nadia?",
+			"choices": {
+				"challenge_back": "\"Jangan risau—bila saya dah mula serius nanti, mungkin awak pula kena kerja lebih keras nak kekal kat atas.\"",
+				"stay_chill": "\"Terima kasih sebab tegur bug tu. Jujurnya, saya cuma nak lulus tanpa berjaga sampai pagi.\""
+			}
+		},
+		"40": {
+			"text": "Heh. Berani cakap besar untuk orang yang tinggal off-by-one bug pada hari pertama. Bagus—saya pegang kata-kata awak tu dalam makmal minggu depan."
+		},
+		"42": {
+			"text": "Merendah diri konon? Baiklah—kita tengok berapa lama prinsip 'asal lulus' tu bertahan bila Dr. Nadia Rahman bagi assignment kumpulan pertama nanti."
+		},
+		"43": {
+			"text": "Selepas mengetik smartwatch-nya sekali, Nadia melangkah ke arah barisan server di belakang. Perkataan kompetitif pun rasa tak cukup nak gambarkan dia—dan entah kenapa, aku rasa semester tenang aku baru je dapat pesaing."
+		},
+		"44": {
+			"text": "Keluar semula ke bawah terik matahari, aku melintas dataran Pusat Aktiviti Pelajar. Khemah kelab yang berwarna-warni membarisi laman sambil para pelajar sibuk menyiapkan booth orientasi."
+		},
+		"45": {
+			"text": "YES! Kekalkan sudut tu—jangan kelip mata! Oh, cahaya belakang kat tiang tu memang lawa gila!"
+		},
+		"46": {
+			"text": "Sekejap—apa yang baru jadi ni? Awak baru ambil gambar saya ke?"
+		},
+		"47": {
+			"text": "Mestilah! Awak model sukarelawan pukul 3:30 untuk papan Sorotan Pelajar Baru Mass Comm, kan? Suka sangat ekspresi minimalis 'budak transfer sesat' tu—nampak real!"
+		},
+		"48": {
+			"text": "Farah! Berhenti serang hendap orang lalu-lalang sesuka hati! Sukarelawan pukul 3:30 tu baru mesej lima minit lepas, dia sangkut kat perhentian bas!"
+		},
+		"49": {
+			"text": "EH—serius ke?! Alamak, haha! Maaf sangat! Saya Farah, budak Mass Comm—dan penyelamat yang pegang clipboard ni Mira. Saya BETUL-BETUL minta maaf, saya ternampak orang berdiri dalam pencahayaan cantik, terus masuk mod jurugambar!"
+		},
+		"50": {
+			"prompt": "Macam mana reaksi kau terhadap Farah?",
+			"choices": {
+				"play_along": "\"Kalau muka keliru saya ni naik kat poster kampus, saya caj awak sekurang-kurangnya segelas teh ais.\"",
+				"ask_delete": "\"Tak ada hal—cuma janji jangan letak gambar muka terpinga-pinga saya kat papan utama.\""
+			}
+		},
+		"51": {
+			"text": "Setuju! Segelas teh ais—eh, tambah roti tisu kat mamak sekali lah! Muka selamba awak sebenarnya menjadi juga, encik... eh, siapa nama awak?"
+		},
+		"52": {
+			"text": "{player_name}. Sains Komputer."
+		},
+		"53": {
+			"text": "Catat, {player_name}! Lain kali bila saya betul-betul perlukan subjek gambar, saya dah tahu nak cari siapa!"
+		},
+		"55": {
+			"text": "Sumpah—saya padam depan mata awak sekarang juga! Tapi tetap juga, awak tak payah bayar yuran model dan saya hutang awak snek tanda minta maaf lain kali kita terserempak!"
+		},
+		"56": {
+			"text": "Maaf sekali lagi pasal tenaga berlebihan dia ni. Selamat datang ke Universiti Seri Angkasa."
+		},
+		"57": {
+			"text": "Mira perlahan-lahan menarik Farah yang masih tersengih itu balik ke khemah fotografi. Berborak dua minit je dengan dia, rasa macam baru teguk tiga cawan kopi O."
+		},
+		"58": {
+			"text": "Menjelang lewat petang bila langit mula bertukar keemasan, aku melencong melepasi blok-blok baharu ke arah sayap bangunan yang lebih lama dan sunyi—gerbang berwarna krim yang sedikit usang dililit tumbuhan menjalar di bawah pokok hujan-hujan."
+		},
+		"59": {
+			"text": "Berbeza dengan dataran sibuk tadi, tiada siapa yang tergesa-gesa di sini. Rasanya seperti sudut tersembunyi kampus yang ditinggalkan masa dengan tenang."
+		},
+		"60": {
+			"text": "Kebanyakan pelajar ambil masa sekurang-kurangnya satu semester penuh sebelum jumpa laman ni. Awak jumpa pada petang pertama."
+		},
+		"61": {
+			"text": "Berdiri di bawah teduhan laluan bergerbang itu ialah seorang pelajar senior yang memegang sebuah jurnal berkulit nipis. Suaranya tenang, teratur, dan kelihatan begitu bersahaja."
+		},
+		"62": {
+			"text": "Eh—macam mana awak tahu hari ni hari pertama saya?"
+		},
+		"63": {
+			"text": "Awak berhenti tiga saat depan papan tanda laluan, jeling bangku-bangku kosong, lepas tu hembus nafas macam baru lepas keluar dari bilik yang terlalu sesak. Psikologi tahun akhir—saya Sofia. Membaca gerak-geri orang dah jadi tabiat."
+		},
+		"64": {
+			"text": "Awak nampak macam seseorang yang lebih selesa memerhati dari jauh sedikit, daripada terus terjun ke tengah keriuhan."
+		},
+		"65": {
+			"prompt": "Macam mana kau nak jawab Sofia?",
+			"choices": {
+				"honest_reply": "\"Kantoi juga akhirnya. Lebih senang nak faham sesuatu tempat bila kita dengar dulu sebelum bercakap.\"",
+				"dry_deflect": "\"Sebenarnya saya cuma nak jimat bateri sosial untuk baki minggu ni.\""
+			}
+		},
+		"66": {
+			"text": "Jarang jumpa orang macam tu kat sini. Ramai terlalu sibuk menyusun apa nak cakap seterusnya sampai terlepas pandang apa yang ada depan mata."
+		},
+		"67": {
+			"text": "Saya {player_name}. Pelajar transfer Sains Komputer."
+		},
+		"68": {
+			"text": "Senang berkenalan dengan awak, {player_name}. Kalau kampus rasa terlalu bising nanti, teduhan kat sini sentiasa terbuka."
+		},
+		"70": {
+			"text": "Jawapan yang praktikal—dan mungkin sangat jujur. Kalau macam tu, saya tak nak habiskan bateri awak lagi hari ni."
+		},
+		"71": {
+			"text": "Saya {player_name}. Seronok dapat berbual dengan awak, Sofia."
+		},
+		"72": {
+			"text": "Sofia mengangguk tenang lalu menghilang di sebalik deretan tiang, meninggalkan rasa ingin tahu yang sukar aku tepis—seperti seseorang yang mudah membaca isi hati orang lain, sambil menutup rapat helaian kisahnya sendiri."
+		}
+	}
+}

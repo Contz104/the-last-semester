@@ -1,0 +1,267 @@
+{
+	"id": "nadia_ch4",
+	"title": "Chapter 4 — Beyond the Competition",
+	"route": "nadia",
+	"next_chapter": "nadia_ch5",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "nadia",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "NADIA ROUTE — THE THINGS WE CANNOT CONTROL",
+			"title": "Chapter 4 — Beyond the Competition",
+			"subtitle": "Regional Qualifiers, Melaka Coffee & Dropping the Armour",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "auditorium",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" },
+				"center": { "id": "dr_nadia_rahman", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "nadia", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Applause echoes across the tiered seats of the University Auditorium as the regional qualifier leaderboard freezes on the projector screen: #1 — Universiti Seri Angkasa (Team project-angkasa): 98.4 / 100."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "Zero dropped packets during the live stress demo, and your fallback scheduler handled the simulated Melaka monsoon surge effortlessly. Well done, both of you—get some rest before the national finals next week."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "exit": "fade_out" },
+				"right": { "id": "nadia", "expression": "confident" }
+			},
+			"speaker": "nadia",
+			"text": "Ninety-eight point four! Did you see the judge's face when our telemetry index resolved twelve thousand requests in under two milliseconds?!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I mostly noticed you grinning like you just unlocked a hidden boss stage. Still want to complain about Dr. Nadia Rahman pairing us up?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "nadia",
+			"text": "I'm reserving final judgement until after the national finals! ...Wait. Actually—come on, grab your jacket. No lab tonight. I'm taking you into Melaka town to celebrate, my treat."
+		},
+		{
+			"type": "line",
+			"bg": "local_cafe",
+			"bgm": "nadia",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "nadia", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "An hour later, we're tucked into a sunlit corner table at a small wooden shophouse café in Melaka town—two tall iced Americanos, a warm slice of burnt cheesecake between us, and a quiet lo-fi synth track humming gently from the overhead speaker."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "While stirring her ice cubes, Nadia taps a quiet four-beat rhythm against the tabletop without even realizing it—and pulls a slim pocket sketchbook from her bag instead of a coding notebook."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" }
+			},
+			"speaker": "aiman",
+			"text": "Hold everything. Is that... minimal UI art and isometric café sketches? Nadia, are you secretly an illustrator too?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "nadia",
+			"text": "Hey—don't peek! It's just rough layout doodles I draw while listening to synthwave playlists at night. Clean grids, typography, little architectural facades... it calms my brain down when I've been staring at terminal logs for eight hours."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "They're genuinely clean—way better than anything I've ever mocked up in CSS. Wait, you've been holding out on me—gaming champion, systems engineer, and secret designer?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "Most people at campus only ever see the girl barking about Git commit hygiene in Lab 3. Honestly, it was easier keeping it that way—nobody gets too close if you look slightly intimidating."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Didn't really work on me, did it?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "happy" }
+			},
+			"speaker": "nadia",
+			"text": "Clearly your survival instincts are defective, {player_name}. You saw me glaring at a whiteboard and decided to argue about hash collisions anyway."
+		},
+		{
+			"type": "line",
+			"bg": "melaka_town_street",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "After the café, we stroll down the lively heritage streets of Melaka town as afternoon heat softens into golden hour. We split hot crispy apam balik from a street cart, argue good-naturedly over which retro soundtrack deserves the top spot on her playlist, and pause along the shaded shophouse arches."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "nadia_flag_gaming_rematch" },
+			"characters": {
+				"right": { "id": "nadia", "expression": "confident" }
+			},
+			"speaker": "nadia",
+			"text": "By the way, once national finals are over, you're getting your arcade rematch—and this time I'm picking my secondary character so you have a fighting chance."
+		},
+		{
+			"type": "line",
+			"bg": "melaka_beach",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Before taking the evening shuttle back to Universiti Seri Angkasa, we detour fifteen minutes down the coast to watch the sun sink into the Strait of Malacca. Warm orange light glitters over gentle waves while the evening wind tugs loose strands of Nadia's dark hair across her cheek."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Funny, isn't it? Two months ago I was convinced you were just an annoying transfer student trying to beat my lab scores."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "And now?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "narrator",
+			"text": "Nadia looks out toward the glowing orange horizon, hugging her elbows lightly against the sea breeze. For once, the sharpest debater in the Faculty of Computing seems to be searching carefully for the right words."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "...Now I catch myself saving the seat beside Workstation 14 before you even text. I catch myself wondering what you'll say before I even open a pull request. And honestly, {player_name}, it kind of terrifies me—because I have no idea how to turn that off."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Hearing someone as guarded as Nadia admit something that vulnerable stops every sarcastic joke in my throat. Warm sea air rushes past us as the sun touches the horizon."
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_ch4_romance_step",
+			"prompt": "Nadia glances sideways at you in the amber sunset light, waiting with quiet, uncharacteristic uncertainty.",
+			"choices": [
+				{
+					"id": "confess_honestly",
+					"text": "Step beside her and take her hand gently. \"Don't turn it off, Nadia. I stopped seeing you as just a rival weeks ago—I've fallen for you.\"",
+					"affection": { "nadia": 4 },
+					"set_flags": { "nadia_couple_confirmed": true, "nadia_confess_direct": true },
+					"jump_label": "ch4_rom_direct"
+				},
+				{
+					"id": "confess_playful_warm",
+					"text": "\"If this is a competition over who fell first, Nadia, you already lost. I really care about you—not just as my teammate.\"",
+					"affection": { "nadia": 4 },
+					"set_flags": { "nadia_couple_confirmed": true, "nadia_confess_playful": true },
+					"jump_label": "ch4_rom_playful"
+				}
+			]
+		},
+		{
+			"label": "ch4_rom_direct",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "Her fingers tense for a split second when my hand closes over hers—then soften completely, lacing cleanly between mine."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "nadia",
+			"text": "You really don't hesitate when it counts, do you? ...Okay. Fine. I've fallen for you too, {player_name}. Stubborn idiot."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_rom_close"
+		},
+		{
+			"label": "ch4_rom_playful",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "A genuine, bright laugh escapes her—sweeping away the last trace of nervousness as she reaches over and catches my sleeve before sliding her hand smoothly into mine."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "First time in my life I'm actually glad to lose a race to you, {player_name}. I care about you too—way more than I ever planned to."
+		},
+		{
+			"label": "ch4_rom_close",
+			"type": "line",
+			"bg": "university_lake_night",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "When we return to campus beneath the quiet stars, neither of us lets go of the other's hand until we reach the warm lantern light by the dorm walkway. For one luminous evening, everything feels steady, earned, and completely ours."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Neither of us knows yet that the past Nadia tried so hard to outrun is already waiting right outside the campus gates."
+		}
+	]
+}

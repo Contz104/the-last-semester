@@ -1,0 +1,400 @@
+{
+	"id": "common_ch6",
+	"title": "Chapter 6 — A University Evening",
+	"route": "common",
+	"next_chapter": "",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"characters": {
+				"clear": true
+			},
+			"overline": "COMMON ROUTE FINALE",
+			"title": "Chapter 6 — A University Evening",
+			"subtitle": "Lanterns by the Lake & A Turning Point",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_evening",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "For once, the afternoon rain clears out completely. A rich orange-gold Melaka sunset paints the glass archway of Universiti Seri Angkasa as students stream toward the Student Activity Centre."
+		},
+		{
+			"type": "line",
+			"bg": "student_activity_centre",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"center": {
+					"id": "hakim",
+					"expression": "happy",
+					"anim": "slide_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "hakim",
+			"text": "Welcome to USA's Mid-Semester Campus Evening! Acoustic music on the main steps, student food stalls on the left, and the photography gallery right by the lake!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "mira",
+					"expression": "smiling",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "mira",
+			"text": "And miraculously, everything actually started on time! Enjoy the night, {player_name}—you earned a break after exam week."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"cg": "cg_common_03_university_evening",
+			"bgm": "main_menu",
+			"bgm_fade": 1.8,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Warm golden light reflects across the university lake as laughter, guitar chords, and the scent of grilled satay drift along the wooden boardwalk."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"speaker": "narrator",
+			"text": "Not far down the boardwalk, Aisyah is admiring the lakeside lights with a warm paper cup of tea. Near the pavilion steps, Nadia leans against the railing with a cold drink, watching the crowd with a wry smile. By the lantern arch, Farah is cheerfully snapping evening portraits with her mirrorless camera. And further down beneath the quiet rain trees, Sofia stands looking out over the water."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch6_evening_walk",
+			"prompt": "As the sunset fades into twilight, who do you spend this quiet evening moment with?",
+			"choices": [
+				{
+					"id": "evening_aisyah",
+					"text": "Walk along the lakeside boardwalk with Aisyah.",
+					"affection": {
+						"aisyah": 15
+					},
+					"set_flags": {
+						"ch6_evening_aisyah": true
+					},
+					"jump_label": "ch6_scene_aisyah"
+				},
+				{
+					"id": "evening_nadia",
+					"text": "Head over to the railing and talk with Nadia.",
+					"affection": {
+						"nadia": 15
+					},
+					"set_flags": {
+						"ch6_evening_nadia": true
+					},
+					"jump_label": "ch6_scene_nadia"
+				},
+				{
+					"id": "evening_farah",
+					"text": "Join Farah under the lantern arch to help with her night shots.",
+					"affection": {
+						"farah": 15
+					},
+					"set_flags": {
+						"ch6_evening_farah": true
+					},
+					"jump_label": "ch6_scene_farah"
+				},
+				{
+					"id": "evening_sofia",
+					"text": "Step beneath the quiet rain trees to join Sofia by the water.",
+					"affection": {
+						"sofia": 15
+					},
+					"set_flags": {
+						"ch6_evening_sofia": true
+					},
+					"jump_label": "ch6_scene_sofia"
+				},
+				{
+					"id": "evening_friends",
+					"text": "Grab skewers and hang out by the festival stalls with Daniel, Hakim, and Mira.",
+					"set_flags": {
+						"ch6_evening_friends": true
+					},
+					"jump_label": "ch6_scene_friends"
+				}
+			]
+		},
+		{
+			"label": "ch6_scene_aisyah",
+			"type": "line",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "happy",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Look at the reflection of the lights on the water, {player_name}. Doesn't it feel like the whole semester paused just for tonight?"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "ch4_noticed_aisyah_tired"
+			},
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "And thank you for looking out for me lately without making a fuss. Being around you feels easy... like I don't have to pretend everything is effortless."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Anytime, Aisyah. Let's grab another round of warm tea before the stalls pack up."
+		},
+		{
+			"type": "jump",
+			"target": "ch6_night_close"
+		},
+		{
+			"label": "ch6_scene_nadia",
+			"type": "line",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "smiling",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Well, well—the transfer student actually survived mid-terms without imploding. Impressed?"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "ch2_coffee_nadia"
+			},
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "embarrassed"
+				}
+			},
+			"speaker": "nadia",
+			"text": "...Look, about that night outside the convenience store—and exam week. I'm not great at saying thank you, {player_name}. Just know I don't forget people who actually show up."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Good. Because I still plan on beating your benchmark scores next month."
+		},
+		{
+			"type": "jump",
+			"target": "ch6_night_close"
+		},
+		{
+			"label": "ch6_scene_farah",
+			"type": "line",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"sfx": "camera_shutter",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "big_smile",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "farah",
+			"text": "Got it!! Look at the golden reflections behind us—this might actually be my favourite shot of the whole year!"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "ch3_encouraged_farah"
+			},
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "farah",
+			"text": "Hey, {player_name}... remember what you said on Melaka street? Having someone who actually believes in the stuff I want to shoot makes this campus feel way brighter. Stick around for the next adventure, okay?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "As long as you give me a two-second warning before snapping the shutter, deal."
+		},
+		{
+			"type": "jump",
+			"target": "ch6_night_close"
+		},
+		{
+			"label": "ch6_scene_sofia",
+			"type": "line",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "sofia",
+					"expression": "gentle_smile",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "sofia",
+			"text": "I wondered if you'd drift away from the noisy part of the festival too. The lake is much kinder once the crowd settles."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "ch4_sofia_masks_talk"
+			},
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "sofia",
+			"text": "You once asked if I ever get tired of always being the calm one. Lately, when I'm talking with you, {player_name}... I find I don't have to work so hard to keep the script up."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "No scripts required here, Sofia. Whenever you want to talk, I'll listen."
+		},
+		{
+			"type": "jump",
+			"target": "ch6_night_close"
+		},
+		{
+			"label": "ch6_scene_friends",
+			"type": "line",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"center": {
+					"id": "hakim",
+					"expression": "happy",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Now THAT is how you end mid-semester—free skewers, live acoustic guitar, and zero compiler errors!"
+		},
+		{
+			"type": "line",
+			"speaker": "hakim",
+			"text": "Glad you transferred here, {player_name}. Half the semester is still ahead of us—make it count!"
+		},
+		{
+			"label": "ch6_night_close",
+			"type": "line",
+			"bg": "dormitory_exterior_night",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Walking back toward Block B beneath a starry Melaka night sky, the sound of music and laughter slowly fades behind me."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "When I first stepped through the gates of Universiti Seri Angkasa, all I wanted was a quiet degree and an ordinary semester. Somewhere between eight o'clock lectures, rainy nights, and unexpected conversations, ordinary stopped being enough."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				}
+			},
+			"bgm": "none",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"ambient_fade": 1.4,
+			"speaker": "aiman",
+			"text": "The second half of the semester begins tomorrow—and I already know whose story I don't want to walk away from."
+		},
+		{
+			"type": "route_select"
+		}
+	]
+}

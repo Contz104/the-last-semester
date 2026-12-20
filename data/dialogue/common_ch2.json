@@ -1,0 +1,499 @@
+{
+	"id": "common_ch2",
+	"title": "Chapter 2 — Group Assignment",
+	"route": "common",
+	"next_chapter": "common_ch2_b",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"characters": {
+				"clear": true
+			},
+			"overline": "COMMON ROUTE",
+			"title": "Chapter 2 — Group Assignment",
+			"subtitle": "Deadlines, Merge Conflicts & Stubborn Rivals",
+			"duration": 2.6
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "dr_nadia_rahman",
+					"expression": "serious",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "neutral",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "This semester's Systems & Algorithms project accounts for thirty percent of your final grade. You will work in teams of three, assigned by the faculty list."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "A collective groan ripples across the computing lab as the projector flashes the team pairings."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Wait—Team 4: {player_name}, Daniel... and NADIA?! Bro, we either get an A+ or we don't survive the code review!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "confident",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Relax, Daniel. I don't bite—as long as nobody pushes broken code to the main branch at 3 a.m."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "ch1_answered_lecture"
+			},
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "nadia",
+			"text": "At least {player_name} actually knows his complexity bounds from Monday's lecture. Maybe this team won't be a disaster."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Good to see your faith in humanity is thriving. Let's look at the spec before you declare us doomed."
+		},
+		{
+			"type": "line",
+			"bg": "library_evening",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "tired",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "serious"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Two days later, sunset light pours across the Central Library tables. Spread between us are three laptops, half-empty water bottles, and a diagram that has already been redrawn twice."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "If we structure the graph indexer cleanly from the start, we can finish the core engine by Friday and spend the weekend optimizing edge cases. I'm not settling for a B+."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "daniel",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Wait, Friday?! Nadia, I still have two Database lab sheets and a quiz on Thursday—if I write both the parser AND the test suite by Friday, I'm going to start dreaming in segmentation faults!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "annoyed"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Then I'll take the parser too. It's faster if I handle the critical path myself anyway."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her shoulders stiffen slightly—not out of arrogance, I realize, but like someone used to carrying everything alone because asking for help feels like losing."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch2_project_role",
+			"prompt": "How do you handle the team's workload?",
+			"choices": [
+				{
+					"id": "challenge_split",
+					"text": "\"Hold on—you're not solo-carrying a three-person project. Split the core engine with me, and let Daniel handle UI and integration tests.\"",
+					"affection": {
+						"nadia": 12
+					},
+					"set_flags": {
+						"ch2_matched_nadia": true
+					},
+					"jump_label": "ch2_role_challenge"
+				},
+				{
+					"id": "cover_daniel",
+					"text": "\"I'll take half of Daniel's parser workload so nobody burns out before Friday.\"",
+					"affection": {
+						"nadia": 5
+					},
+					"set_flags": {
+						"ch2_supported_daniel": true
+					},
+					"jump_label": "ch2_role_daniel"
+				},
+				{
+					"id": "strict_module",
+					"text": "\"Let's each lock our own module interface and stick to our lanes.\"",
+					"set_flags": {
+						"ch2_solo_module": true
+					},
+					"jump_label": "ch2_role_solo"
+				}
+			]
+		},
+		{
+			"label": "ch2_role_challenge",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "nadia",
+			"text": "...You're seriously telling me to hand over half the core engine?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Yeah. And if my module benchmarks slower than yours, I'll buy you coffee for a week. Deal?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Heh... Fine. You're on, {player_name}. Better start budgeting for espresso."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_convenience_store"
+		},
+		{
+			"label": "ch2_role_daniel",
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "daniel",
+					"expression": "happy"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "daniel",
+			"text": "{player_name}, you absolute legend! I owe you nasi lemak for a month!"
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "...Alright. As long as the interface contract holds, that works for me."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_convenience_store"
+		},
+		{
+			"label": "ch2_role_solo",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "serious"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Clear boundaries. Fine—just don't miss Thursday's merge window."
+		},
+		{
+			"label": "ch2_convenience_store",
+			"type": "line",
+			"bg": "campus_convenience_store",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Thursday night, 9:30 p.m. Daniel heads back to Block B to grab chargers while I stop by the campus convenience store for snacks and cold drinks."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "worried",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Near the glass storefront outside, Nadia stands with her phone pressed to her ear. Even through the glass, I can see her jaw clenched tight."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "...Yes, I heard you. My CGPA is still above 3.9, and I'm leading the systems lab this term. I don't need reminding about what happens if I slip. Goodnight."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She ends the call, lets out a slow breath that looks far heavier than a student assignment, and steps inside—instantly slipping her sharp, composed expression back into place the second she notices me."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "nadia",
+			"text": "{player_name}? What are you still doing out here?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch2_nadia_call",
+			"prompt": "Nadia clearly doesn't want anyone prying into her phone call.",
+			"choices": [
+				{
+					"id": "offer_coffee",
+					"text": "Hand her an iced canned coffee without asking about the call. \"Thought you looked like you could use caffeine.\"",
+					"affection": {
+						"nadia": 12
+					},
+					"set_flags": {
+						"ch2_coffee_nadia": true
+					},
+					"jump_label": "ch2_coffee_warm"
+				},
+				{
+					"id": "keep_business",
+					"text": "Nod politely and mention you just finished pushing the latest lab commit.",
+					"set_flags": {
+						"ch2_kept_professional": true
+					},
+					"jump_label": "ch2_coffee_cool"
+				}
+			]
+		},
+		{
+			"label": "ch2_coffee_warm",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "embarrassed"
+				}
+			},
+			"speaker": "nadia",
+			"text": "...Wait. You didn't ask who was on the phone."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aiman",
+			"text": "None of my business. Besides, people usually just want a cold drink and five minutes of quiet after calls like that."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "For a brief moment, the sharp competitive armor drops completely. She pops the can open with a soft click."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "...Thanks, {player_name}. You're annoyingly perceptive when you want to be."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_presentation"
+		},
+		{
+			"label": "ch2_coffee_cool",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Good. I'll review the pull request when I get back to my room. Don't stay up too late."
+		},
+		{
+			"label": "ch2_presentation",
+			"type": "line",
+			"bg": "faculty_computing",
+			"bgm": "campus_day",
+			"bgm_fade": 1.2,
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Friday afternoon arrives—and when we run our live demo in front of Dr. Nadia Rahman, every single benchmark passes on the first try."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch2_presentation_prep",
+			"prompt": "Dr. Nadia Rahman awards Team 4 top marks in the lab session.",
+			"choices": [
+				{
+					"id": "credit_team",
+					"text": "\"Good teamwork—couldn't have hit that latency without Nadia's profiler and Daniel's test cases.\"",
+					"affection": {
+						"nadia": 6
+					},
+					"set_flags": {
+						"ch2_extra_rehearsal": true
+					},
+					"jump_label": "ch2_win_team"
+				},
+				{
+					"id": "celebrate_food",
+					"text": "\"Awesome. Now nobody mention the word 'algorithm' until Monday.\"",
+					"set_flags": {
+						"ch2_trusted_build": true
+					},
+					"jump_label": "ch2_win_chill"
+				}
+			]
+		},
+		{
+			"label": "ch2_win_team",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Hmph. Well... I suppose having decent teammates isn't entirely terrible."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_end"
+		},
+		{
+			"label": "ch2_win_chill",
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Seconded! Motion carried unanimously!"
+		},
+		{
+			"label": "ch2_end",
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				},
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Still, as we pack up our laptops, I can't quite forget the tired look on Nadia's face outside the convenience store—or how much weight sits quietly behind her determination to never lose."
+		}
+	]
+}

@@ -1,0 +1,86 @@
+{
+	"title": "Bab 6 — Malam di Universiti",
+	"entries": {
+		"0": {
+			"overline": "PENUTUP LALUAN UMUM",
+			"title": "Bab 6 — Malam di Universiti",
+			"subtitle": "Tanglung di Tepi Tasik & Titik Peralihan"
+		},
+		"1": {
+			"text": "Sekali ini, hujan petang langsung tidak turun. Langit senja Melaka yang jingga keemasan mewarnai gerbang kaca Universiti Seri Angkasa ketika para pelajar berpusu-pusu menuju ke Pusat Aktiviti Pelajar."
+		},
+		"2": {
+			"text": "Selamat datang ke Malam Kampus Pertengahan Semester USA! Muzik akustik kat tangga utama, gerai makanan pelajar sebelah kiri, dan galeri fotografi betul-betul kat tepi tasik!"
+		},
+		"3": {
+			"text": "Dan ajaibnya, semua benda betul-betul mula ikut jadual! Nikmati malam ni, {player_name}—awak memang layak berehat lepas minggu exam."
+		},
+		"4": {
+			"text": "Cahaya keemasan berkilau di permukaan tasik universiti sementara gelak tawa, petikan gitar, dan aroma sate bakar beralun lembut menyusuri pelantar kayu."
+		},
+		"5": {
+			"text": "Tidak jauh di hujung pelantar, Aisyah sedang menikmati pantulan lampu tepi tasik sambil memegang secawan kertas teh panas. Dekat tangga astaka, Nadia bersandar pada pagar dengan minuman sejuk, memerhati orang ramai sambil tersenyum sinis. Di bawah gerbang tanglung, Farah ceria merakam potret malam dengan kamera mirrorless-nya. Dan jauh sedikit di bawah rimbunan pokok hujan-hujan yang redup, Sofia berdiri merenung permukaan air."
+		},
+		"6": {
+			"prompt": "Ketika senja perlahan-lahan berlabuh menjadi malam, dengan siapa kau nak luangkan detik tenang ini?",
+			"choices": {
+				"evening_aisyah": "Jalan menyusuri pelantar tepi tasik bersama Aisyah.",
+				"evening_nadia": "Melangkah ke arah pagar dan berbual dengan Nadia.",
+				"evening_farah": "Sertai Farah di bawah gerbang tanglung untuk bantu dia tangkap gambar malam.",
+				"evening_sofia": "Melangkah ke bawah pohon hujan-hujan yang sunyi untuk temani Sofia di tepi air.",
+				"evening_friends": "Beli sate dengan cucuk-cucuk sambil lepak kat gerai festival dengan Daniel, Hakim, dan Mira."
+			}
+		},
+		"7": {
+			"text": "Tengok pantulan lampu atas air tu, {player_name}. Rasa macam seluruh semester berhenti sekejap khas untuk malam ni je, kan?"
+		},
+		"8": {
+			"text": "Dan terima kasih sebab ambil berat pasal saya kebelakangan ni tanpa buat saya rasa segan. Duduk dekat awak rasa senang hati... macam saya tak perlu pura-pura semuanya sentiasa ringan."
+		},
+		"9": {
+			"text": "Bila-bila masa je, Aisyah. Jom kita ambil secawan lagi teh panas sebelum gerai mula berkemas."
+		},
+		"11": {
+			"text": "Amboi—budak transfer ni rupa-rupanya lepas juga minggu midterm tanpa pengsan. Kagum tak?"
+		},
+		"12": {
+			"text": "...Dengar sini, pasal malam kat luar kedai serbaneka hari tu—dengan minggu exam sekali. Saya memang tak pandai sangat nak ucap terima kasih, {player_name}. Cuma ketahuilah yang saya tak pernah lupa orang yang betul-betul ada bila diperlukan."
+		},
+		"13": {
+			"text": "Baguslah. Sebab saya masih berhajat nak kalahkan skor benchmark awak bulan depan."
+		},
+		"15": {
+			"text": "Dapat!! Tengok pantulan cahaya keemasan kat belakang kita tu—ni mungkin gambar kegemaran saya untuk sepanjang tahun ni!"
+		},
+		"16": {
+			"text": "Hei, {player_name}... ingat lagi apa yang awak cakap kat lorong Melaka hari tu? Ada seseorang yang betul-betul percaya pada apa yang saya nak rakam buat kampus ni rasa jauh lebih bermakna. Jangan ke mana-mana untuk pengembaraan seterusnya, okey?"
+		},
+		"17": {
+			"text": "Selagi awak bagi amaran dua saat sebelum tekan shutter kamera, setuju."
+		},
+		"19": {
+			"text": "Saya tertanya-tanya juga tadi, sama ada awak akan menjauh daripada bahagian festival yang riuh tu. Tasik ni jauh lebih mendamaikan bila hiruk-pikuk orang ramai mula surut."
+		},
+		"20": {
+			"text": "Awak pernah tanya sama ada saya penat asyik jadi orang yang sentiasa tenang. Kebelakangan ni, bila berbual dengan awak, {player_name}... saya sedar saya tak perlu lagi bersusah payah menjaga skrip."
+		},
+		"21": {
+			"text": "Tak perlu skrip apa-apa kat sini, Sofia. Bila-bila masa awak nak bercerita, saya sedia dengar."
+		},
+		"23": {
+			"text": "HAA, INI baru cara yang betul untuk tutup minggu midterm—sate percuma, gitar akustik live, dan sifar compiler error!"
+		},
+		"24": {
+			"text": "Seronok kau transfer ke sini, {player_name}. Separuh semester lagi masih menunggu kat depan—manfaatkan betul-betul!"
+		},
+		"25": {
+			"text": "Melangkah pulang menuju ke Blok B di bawah langit malam Melaka yang berbintang, alunan muzik dan gelak tawa perlahan-lahan sayup ditelan jarak."
+		},
+		"26": {
+			"text": "Sewaktu mula-mula melangkah masuk ke pintu gerbang Universiti Seri Angkasa, yang aku mahukan hanyalah ijazah yang tenang dan semester yang biasa-biasa saja. Entah di mana di antara kuliah pukul lapan pagi, malam-malam hujan, dan perbualan yang tidak diduga, sekadar menjadi biasa sudah tidak lagi mencukupi."
+		},
+		"27": {
+			"text": "Separuh kedua semester bermula esok—dan aku sudah tahu kisah siapa yang aku tidak sanggup tinggalkan."
+		}
+	}
+}

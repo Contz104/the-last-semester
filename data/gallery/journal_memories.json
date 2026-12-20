@@ -1,0 +1,82 @@
+{
+	"jmem_sofia_01_quiet_building": {
+		"id": "jmem_sofia_01_quiet_building",
+		"route": "sofia",
+		"optional": false,
+		"chapter": "sofia_ch1",
+		"title": "Entry #01 — The Quiet Building",
+		"description": "Afternoon shadows across the Old Academic Building corridor—where Sofia noted that some people observe the world from the margins simply to hear themselves think.",
+		"locked_hint": "Continue Sofia's route to unlock this journal memory.",
+		"cg_id": "cg_sofia_01_old_building"
+	},
+	"jmem_sofia_02_between_pages": {
+		"id": "jmem_sofia_02_between_pages",
+		"route": "sofia",
+		"optional": false,
+		"chapter": "sofia_ch2",
+		"title": "Entry #02 — Between the Pages",
+		"description": "Shared silence across a sunlit Central Library table and chamomile tea at a quiet café—the day Sofia spoke of why written ink feels safer than spoken words.",
+		"locked_hint": "Continue Sofia's route to unlock this journal memory.",
+		"cg_id": "cg_sofia_02_library"
+	},
+	"jmem_sofia_03_annotated_margins": {
+		"id": "jmem_sofia_03_annotated_margins",
+		"route": "sofia",
+		"optional": true,
+		"chapter": "sofia_ch2",
+		"title": "Entry #03 — Pencilled Margins",
+		"description": "An unhurried evening trading pencilled notes inside worn paperback novels—discovering how much honesty hides inside the sentences someone underlines.",
+		"locked_hint": "Explore an optional reading scene with Sofia to unlock this journal memory.",
+		"cg_id": "cg_sofia_03_cafe"
+	},
+	"jmem_sofia_04_psych_alcove": {
+		"id": "jmem_sofia_04_psych_alcove",
+		"route": "sofia",
+		"optional": true,
+		"chapter": "sofia_ch3",
+		"title": "Entry #04 — Performative Calm",
+		"description": "A quiet conversation in the Faculty of Psychology alcove about Sofia's thesis on emotional masking—and her personal dream of becoming a listener nobody has to perform for.",
+		"locked_hint": "Explore an optional psychology conversation with Sofia to unlock this journal memory.",
+		"cg_id": ""
+	},
+	"jmem_sofia_05_unwritten_feelings": {
+		"id": "jmem_sofia_05_unwritten_feelings",
+		"route": "sofia",
+		"optional": false,
+		"chapter": "sofia_ch4",
+		"title": "Entry #05 — Unwritten Feelings",
+		"description": "Warm light catching the pages of her brown leather journal by a café window—the evening Sofia let her composed script slip beside the university lake.",
+		"locked_hint": "Continue Sofia's route to unlock this journal memory.",
+		"cg_id": "cg_sofia_04_journal"
+	},
+	"jmem_sofia_06_first_journal": {
+		"id": "jmem_sofia_06_first_journal",
+		"route": "sofia",
+		"optional": true,
+		"chapter": "sofia_ch5",
+		"title": "Entry #06 — A Sister's Gift",
+		"description": "A quiet night walk beneath the campus lamps where Sofia recalled the very first blank journal her older sister Nadira placed in her hands years ago.",
+		"locked_hint": "Join an optional evening walk with Sofia to unlock this journal memory.",
+		"cg_id": ""
+	},
+	"jmem_sofia_07_empty_room": {
+		"id": "jmem_sofia_07_empty_room",
+		"route": "sofia",
+		"optional": false,
+		"chapter": "sofia_ch6",
+		"title": "Entry #07 — The Empty Room",
+		"description": "Monsoon rain against the weathered shutters of the Old Academic Building—where Sofia finally spoke aloud the loneliness of living inside someone else's expectations.",
+		"locked_hint": "Continue Sofia's route to unlock this journal memory.",
+		"cg_id": "cg_sofia_05_emotional"
+	},
+	"jmem_sofia_08_final_entry": {
+		"id": "jmem_sofia_08_final_entry",
+		"route": "sofia",
+		"optional": false,
+		"chapter": "sofia_epilogue",
+		"title": "Entry #08 — The Final Entry",
+		"description": "A brown leather journal resting in warm sunlight on a wooden bench—and a single closing line written across the final blank page.",
+		"locked_hint": "Complete Sofia's route to unlock this journal memory.",
+		"cg_id": "cg_sofia_06_empty_page"
+	}
+}

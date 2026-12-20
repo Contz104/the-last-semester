@@ -1,0 +1,56 @@
+{
+	"title": "Epilog — Melampaui Baris Terakhir",
+	"entries": {
+		"0": {
+			"overline": "LALUAN NADIA — EPILOG",
+			"title": "Melampaui Baris Terakhir",
+			"subtitle": "Empat Bulan Kemudian — Universiti Seri Angkasa"
+		},
+		"1": {
+			"text": "Empat bulan kemudian, cahaya matahari lewat petang yang keemasan menyorot condong ke arah Workstation 14 di Makmal 3. Di skrin monitor hadapanku, kursor berkelip tenang pada baris 452 fail 'scheduler_core.py.'"
+		},
+		"2": {
+			"text": "Sepanjang dua bulan pertama, aku langsung tak sanggup membuka repo itu. Setiap kali memandang pendrive perak Nadia di atas meja, terasa seperti satu pengkhianatan untuk menaip walau satu huruf tanpa dia menjenguk di sebelah bahuku untuk membantah nama variable aku."
+		},
+		"3": {
+			"text": "Kemudian pada suatu malam hujan, aku membuka folder kedua di dalam N-01—lakaran UI isometriknya yang kemas bersama sebuah fail README ringkas yang didrafkannya seminggu sebelum kelayakan: 'Enjin transit awam dan aksesibiliti kampus open-source untuk pelajar Malaysia. Dibina dengan jujur, untuk disiapkan dan dikongsi.'"
+		},
+		"4": {
+			"text": "Aku menjalankan set lengkap benchmark integrasi buat kali terakhir. Sepuluh ribu request simulasi transit Melaka meluncur laju di skrin terminal. Beberapa saat kemudian, satu baris ringkasan hijau yang kemas tertera di bahagian bawah: '48/48 ujian lulus — 0 kegagalan — purata latensi 1.4ms.'"
+		},
+		"5": {
+			"text": "Pada baris 412, tepat di atas empat puluh baris graceful shutdown yang aku tulis mengikut gaya kemas miliknya sendiri, aku membiarkan komen asalnya kekal—cuma menukar 'TODO' kepada 'DONE.' Kemudian aku push release v1.0 'project-angkasa' ke repositori open-source awam atas nama kami berdua, meletakkan namanya dahulu."
+		},
+		"6": {
+			"text": "Dua hari kemudian, sewaktu pameran akhir tahun Fakulti Pengkomputeran di Auditorium Universiti, 'project-angkasa' dilancarkan secara langsung pada tablet kampus—memetakan laluan pejalan kaki mesra akses serta jadual bas kampus secara masa nyata untuk setiap pelajar Universiti Seri Angkasa."
+		},
+		"7": {
+			"text": "Pihak pentadbiran universiti telah mengguna pakai sistem transit ini secara kekal, {player_name}—dan ibu bapa Nadia minta saya sampaikan kepada awak bahawa melihat namanya tertera pada skrin utama amat bermakna buat mereka, tak terungkap dengan kata-kata. Adik lelakinya juga semakin sihat dan bersekolah seperti biasa, dan kes mahkamah telah selesai dengan adil minggu lalu."
+		},
+		"8": {
+			"text": "Sifar bug depan satu auditorium penuh, bro—dan dua budak tahun satu dah fork repo tu nak tambah hentian bas dekat bandar Melaka. Nadia mesti buat-buat cool je depan orang, lepas tu diam-diam tenung jumlah star sepanjang malam."
+		},
+		"9": {
+			"text": "Dia pun mesti dah tinggal tujuh belas komen review cerewet pasal format README aku. ...Ya. Aku rasa dia mesti suka."
+		},
+		"10": {
+			"text": "Selepas pameran berakhir, aku singgah di kedai serbaneka kampus di bawah langit senja yang redup keemasan, lalu mengambil dua tin sejuk latte dark roast tanpa gula dari peti sejuk kaca."
+		},
+		"11": {
+			"text": "Berdiri di tepi pagar tasik yang berkilauan disinari cahaya senja keemasan, aku meletakkan setin kopi sejuk perlahan-lahan di atas palang kayu di sebelahku, membuka satu lagi, lalu meneguknya perlahan."
+		},
+		"12": {
+			"text": "Aku masih berhutang dengannya Pusingan Keempat di arked, segelas matcha latte ais, dan satu permohonan maaf yang tulus kerana pernah menyangka dia sekadar seorang perfeksionis yang dingin."
+		},
+		"13": {
+			"text": "Di dalam poket jaketku, pendrive perak yang dingin itu—'N-01'—berlaga perlahan dengan gugusan kunciku. Hidup ini tidak pernah memberi kita pengakhiran yang kemas dan deterministik seperti yang sering kita impikan. Akan sentiasa ada perkara yang melangkaui segala pelan yang kita susun—perkara yang tak mampu kita kawal."
+		},
+		"14": {
+			"text": "Namun kodnya kini hidup di setiap skrin di seluruh kampus, keluarganya selamat, dan setiap kali aku membuka terminal lalu memilih untuk tidak mengambil jalan pintas yang tidak jujur, sebahagian daripada semangat dan ketegasannya terus hidup bersama aku—melampaui baris terakhir."
+		},
+		"15": {
+			"title": "Kod Yang Belum Selesai",
+			"subtitle": "Laluan Nadia Tamat — Perkara Yang Tak Mampu Kita Kawal"
+		}
+	}
+}

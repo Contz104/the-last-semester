@@ -1,0 +1,219 @@
+{
+	"id": "farah_ch5",
+	"title": "Chapter 5 — Pictures We Never Planned",
+	"route": "farah",
+	"next_chapter": "farah_ch6",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "farah",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — MEMORIES THAT STAY",
+			"title": "Chapter 5 — Pictures We Never Planned",
+			"subtitle": "Spontaneous Detours, Salt Air & Being Present",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "bus_terminal",
+			"bgm": "farah",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "excited", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Saturday morning wakes up freshly rinsed by an early drizzle, leaving Melaka's sky an impossibly clean blue. Originally we planned to stay on campus sorting exhibition prints—until Farah showed up outside Block B holding two bus passes and an expression that clearly meant our schedule was officially cancelled."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Listen to me, {player_name}: after a morning rain, the afternoon light along the Melaka coast turns crystal-clear for maybe two hours! Staying indoors staring at spreadsheets would be a literal crime against sunlight!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Didn't we leave ten captions half-finished in the studio?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "playful" }
+			},
+			"speaker": "farah",
+			"text": "Captions can wait till Sunday night! Besides, remember the whole point of 'Melaka After Five'? The best pictures are always the ones nobody scheduled on a calendar!"
+		},
+		{
+			"type": "line",
+			"bg": "local_cafe",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "Our first unplanned stop is a quiet timber-beamed café in town where we wait out a brief midday heatwave over iced gula melaka lattes and toasted kaya butter buns. Instead of rushing to edit or pose, Farah rests her chin on her palm, simply watching me sketch a rough layout for her online gallery on a paper napkin."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Wait—look at you actually enjoying a slow Saturday without checking your terminal once! When I first grabbed you on Orientation Day, I thought you were allergic to leaving the computing block."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I was. You turned out to be a pretty persuasive cure."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "farah",
+			"text": "Hehe... you know what I love most about being with you, {player_name}? When I'm quiet, you don't ask 'why aren't you being funny today?' And when I'm excited about a stray cloud shape, you actually look up at the sky with me."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_opt_coastal_trip",
+			"prompt": "Afternoon clouds thin into warm golden sunbeams outside the café windows.",
+			"choices": [
+				{
+					"id": "go_coastal_trip",
+					"text": "[Optional Scene] Catch the afternoon shuttle out to the Melaka beach and chase golden-hour candid shots by the tide.",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_flag_coastal_trip": true },
+					"jump_label": "ch5_opt_beach"
+				},
+				{
+					"id": "stay_town_walk",
+					"text": "Spend a relaxed afternoon exploring the quieter back lanes of Melaka town before heading back to campus.",
+					"affection": { "farah": 1 },
+					"jump_label": "ch5_meaning_talk"
+				}
+			]
+		},
+		{
+			"label": "ch5_opt_beach",
+			"type": "line",
+			"bg": "melaka_beach",
+			"bgm": "farah",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "narrator",
+			"text": "Warm salt wind sweeps through the casuarina trees as waves roll gently onto the golden sand. Farah props her retro mirrorless camera carefully atop a flat wooden signpost, switches on the ten-second self-timer, and sprints laughing back across the sand right into my arm."
+		},
+		{
+			"type": "line",
+			"cg": "cg_farah_05_together",
+			"unlock_memory": "mem_farah_05_unplanned_coast",
+			"sfx": "camera_shutter",
+			"speaker": "farah",
+			"text": "THREE—TWO—ONE—DON'T BLINK!! HAHA—wait, my hair blew straight across half my forehead, didn't it?!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Let me check—nope, look at the preview. Wind-tangled hair, golden Strait behind us, both of us cracking up. Easily my favourite photo of the entire semester."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Mine too... wait, I'm locking this file on the SD card right now so neither of us can ever accidentally delete it! Frame #05—'Pictures We Never Planned.'"
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "We walk barefoot along the wet edge of the tide until the orange sun dips half below the water, her hand tucked warmly inside mine while waves wash away our footprints behind us."
+		},
+		{
+			"label": "ch5_meaning_talk",
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "By early evening we're back at Universiti Seri Angkasa, resting side by side on the quiet wooden walkway overlooking the lake while golden sky melts into soft violet."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Hey, {player_name}... do you ever think about how weird memory is? When you're actually inside a really good Saturday, it just feels normal—like you'll get a hundred more Saturdays exactly like it."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Then years later, one random photo pops up—a half-melted coconut shake, somebody laughing in a rainstorm—and suddenly you realize that ordinary afternoon was actually one of the happiest days of your whole life."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_ch5_photo_meaning",
+			"prompt": "Farah turns her camera gently in her lap, looking at you with quiet warmth.",
+			"choices": [
+				{
+					"id": "promise_be_present",
+					"text": "\"Then let's not wait five years to appreciate today. Right now, sitting here with you—I already know I'm never forgetting this.\"",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_ch5_present_moment": true },
+					"jump_label": "ch5_resp_present"
+				},
+				{
+					"id": "tease_full_sd_card",
+					"text": "\"Good thing you carry spare SD cards everywhere—we've still got plenty of Saturdays left to fill them up.\"",
+					"affection": { "farah": 2 },
+					"set_flags": { "farah_ch5_plenty_saturdays": true },
+					"jump_label": "ch5_resp_cards"
+				}
+			]
+		},
+		{
+			"label": "ch5_resp_present",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "farah",
+			"text": "...Okay, my heart officially just skipped two shutter clicks. Saying stuff like that so seriously should be illegal, {player_name}."
+		},
+		{
+			"type": "jump",
+			"target": "ch5_end"
+		},
+		{
+			"label": "ch5_resp_cards",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "laughing" }
+			},
+			"speaker": "farah",
+			"text": "Haha, true! Three 128-gigabyte cards and counting—you better prepare your best candid smile for every single one!"
+		},
+		{
+			"label": "ch5_end",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She leans her shoulder warmly against mine as the campus lanterns flicker awake across the lake. Neither of us wants the evening to end—and neither of us imagines how fiercely I will soon cling to every single frame stored on that small SD card."
+		}
+	]
+}

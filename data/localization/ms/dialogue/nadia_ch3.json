@@ -1,0 +1,127 @@
+{
+	"title": "Bab 3 — Di Sebalik Markah Sempurna",
+	"entries": {
+		"0": {
+			"overline": "LALUAN NADIA — PERKARA YANG TAK MAMPU KITA KAWAL",
+			"title": "Bab 3 — Di Sebalik Markah Sempurna",
+			"subtitle": "Sembilan Puluh Empat Peratus & Panggilan Tak Berjawab"
+		},
+		"1": {
+			"text": "Petang Rabu, Dr. Nadia Rahman menampal senarai markah midterm Operating Systems pada papan kenyataan kaca di luar Bangunan Akademik Utama. Di sekeliling kami, pelajar Sains Komputer berkerumun—ada yang bersorak lega, ada yang mengeluh panjang melihat peratusan masing-masing."
+		},
+		"2": {
+			"text": "TUJUH PULUH LAPAN PERATUS!! Mantap!! Itu B+ padu tanpa stay up langsung! Kejap—biar aku tengok kau punya, {player_name}... lapan puluh sembilan! Cun! Dan Nadia... sembilan puluh empat! Paling tinggi dalam satu batch lagi, memang tak pelik langsung!"
+		},
+		"3": {
+			"text": "Daniel melangkah riang menuju kafeteria untuk meraikan markahnya, meninggalkan koridor kembali lengang. Namun Nadia masih tidak berganjak walau seinci dari papan kenyataan kaca itu. Jemarinya menggenggam erat tepi fail di tangan, merenung angka '94%' seolah-olah itu gred gagal."
+		},
+		"4": {
+			"text": "Nadia? Kau baru je kalahkan seratus dua puluh orang. Kenapa muka kau macam baru terpadam database production?"
+		},
+		"5": {
+			"text": "Aku hilang enam markah dekat soalan pembuktian memory-paging sebab tersalah baca satu subklausa. Sembilan puluh empat bukan sembilan puluh lapan. Kalau CGPA aku turun walaupun 0.04 semester ni, tier biasiswa yuran aku akan disemak semula."
+		},
+		"6": {
+			"text": "94% tu tetap 4.00 penuh, Nadia. Biasiswa kau takkan ke mana-mana—kau sendiri tahu."
+		},
+		"7": {
+			"text": "Senanglah kau cakap bila tak ada orang tengah tunggu satu silap kecil untuk buktikan kau tak mampu pikul semuanya! Lupakan je—aku kena semak balik rubrik pemarkahan sebelum aku hilang lagi markah bodoh."
+		},
+		"8": {
+			"text": "Belum sempat aku membalas, dia berpaling pantas lalu melangkah laju menuruni koridor menuju tangga. Itu bukan sekadar ego akademik biasa—ada getar rapuh dan terdesak dalam suaranya yang membuatkan dadaku terasa berat."
+		},
+		"9": {
+			"text": "Dua jam kemudian, senja melabuhkan rona ungu lembut dan jingga di langit halaman asrama. Ketika berjalan pulang dari kedai serbaneka sambil membawa dua tin kopi yang sudah menjadi tabiat, aku ternampak Nadia duduk sendirian di anak tangga konkrit rendah bersebelahan tempat letak basikal—telefonnya terpegang longgar di atas lutut, panggilan baru sahaja dimatikan."
+		},
+		"10": {
+			"text": "Buat pertama kalinya, tiada senyuman sinis, tiada kata-kata pedas, tiada perisai langsung. Bahunya sedikit jatuh, matanya merenung kosong ke arah tar jalan yang kian gelap sementara bunyi cengkerik senja kedengaran dari bawah rimbunan bunga raya."
+		},
+		"11": {
+			"text": "Tawaran damai. Latte dark roast tanpa gula—dan aku janji takkan sebut pasal soalan paging atau CGPA sekurang-kurangnya selama dua puluh minit."
+		},
+		"12": {
+			"text": "Dia mendongak, terkejut setengah saat, lalu menyambut tin aluminium sejuk itu dengan kedua-dua belah tangan dan melepaskan keluhan panjang yang perlahan."
+		},
+		"13": {
+			"text": "...Aku terkasar dengan kau dekat luar bangunan akademik tadi. Maaf, {player_name}. Kau tak patut kena tempias macam tu."
+		},
+		"14": {
+			"text": "Tak apalah. Kau nampak macam tengah pikul beban yang jauh lebih berat daripada enam markah tu. Nak cerita apa sebenarnya yang jadi?"
+		},
+		"15": {
+			"text": "Kau memang suka tanya terus-terang, kan? Okeylah... mak aku baru telefon dari rumah. Syarikat logistik lama ayah aku pernah bertelagah teruk dengan bekas rakan kongsi beberapa tahun lepas—kes mahkamah, hutang, orang keliling memerhati keluarga kami macam tunggu masa je kami jatuh."
+		},
+		"16": {
+			"text": "Mak ayah aku habiskan semua simpanan yang ada semata-mata nak pertahankan rumah dan pastikan adik lelaki aku terus bersekolah. Dapat biasiswa penuh ke Universiti Seri Angkasa adalah satu-satunya benda bersih yang tak ada sesiapa boleh rampas daripada kami—satu-satunya jaminan yang kalau aku grad sebagai pelajar terbaik dan dapat kerja jurutera yang stabil, keluarga aku akhirnya boleh bernafas lega semula."
+		},
+		"17": {
+			"text": "Jadi ya... bila aku hilang enam markah bodoh tu, aku bukan nampak angka 94. Aku teringat balik suara saudara-mara yang mengata keluarga kami dah habis. Aku rasa kalau aku leka walau seminggu je, semuanya akan runtuh balik."
+		},
+		"18": {
+			"text": "Segalanya terjawab dalam sekelip mata—kenapa dia enggan melepaskan modulnya kepada orang lain, kenapa setiap benchmark dilayan bagai soal hidup dan mati, kenapa kehilangan kawalan jauh lebih menggerunkannya daripada kegagalan itu sendiri. Namun dari cara suaranya menegang ketika menyebut 'bertelagah dengan rakan kongsi', aku masih terasa ada bahagian yang jauh lebih gelap yang belum dia ceritakan."
+		},
+		"19": {
+			"prompt": "Nadia meletakkan dagu dekat lututnya, menanti reaksi kau dengan riak sedikit berjaga-jaga.",
+			"choices": {
+				"validate_and_ground": "\"Itu beban yang terlalu berat untuk kau pikul seorang diri, Nadia. Kau dah memang hebat—kau tak perlu sempurna setiap saat semata-mata nak buktikan kau layak ada kat sini.\"",
+				"offer_steady_shoulder": "\"Patutlah kau obses sangat dengan kod deterministik—sekurang-kurangnya algoritma berlaku adil. Bersandarlah sikit dekat aku bila keadaan jadi terlalu serabut, okey?\"",
+				"tell_ignore_family": "\"Jujurnya, mak ayah kau tak patut letakkan kesilapan bisnes diorang atas bahu kau. Kau patut berhenti jawab panggilan diorang dan hidup untuk diri sendiri je.\""
+			}
+		},
+		"20": {
+			"text": "...Tak pernah ada orang cakap dekat aku yang aku tak perlu jadi sempurna. Selalunya orang sama ada puji sikap perfeksionis aku, ataupun menyampah terus."
+		},
+		"21": {
+			"text": "Terima kasih, {player_name}. Betul-betul terima kasih. Aku mungkin tetap akan obses dengan test case—tabiat lama susah nak ubah—tapi dengar kau cakap macam tu betul-betul buat dada aku lega."
+		},
+		"23": {
+			"text": "Haha... okey, tak payahlah kau nak bedah seluruh personaliti aku dalam satu ayat. Tapi betul, kod tak menipu—kalau satu fungsi rosak, kau trace stack dan baiki. Hidup sebenar tak sebersih tu."
+		},
+		"24": {
+			"text": "Cuma... mungkin tumpang bersandar dekat seorang budak transfer yang degil sekali-sekala tak adalah teruk sangat."
+		},
+		"26": {
+			"text": "Jangan cakap macam tu pasal mak ayah aku, {player_name}. Ayah aku bukan buat silap sebab cuai—dia cuma tak sanggup buat kerja tak jujur, dan keluarga kami yang tanggung akibatnya. Aku takkan buang diorang semata-mata nak senangkan hidup aku sendiri."
+		},
+		"27": {
+			"text": "...Aku terlepas cakap, Nadia. Aku tak tahu cerita sebenar, dan aku tak patut sesuka hati menghakimi keluarga kau. Aku minta maaf."
+		},
+		"28": {
+			"text": "...Lupakan jelah. Kau pun mana tahu semua tu. Jom habiskan kopi kita sebelum hilang sejuk."
+		},
+		"29": {
+			"text": "Ketika angin petang semakin dingin, kami berjalan perlahan menyusuri laluan pejalan kaki di tepi tasik universiti. Pantulan cahaya jingga beriak tenang di permukaan air yang gelap."
+		},
+		"30": {
+			"prompt": "Laluan tepi tasik terasa damai dan tidak sesak menjelang malam.",
+			"choices": {
+				"ask_her_own_dream": "[Babak Pilihan] Berjalan satu pusingan lagi di tepi tasik dan tanya apa yang Nadia mahu bina untuk dirinya sendiri—di luar gred atau tanggungjawab keluarga.",
+				"walk_back_quietly": "Kekalkan perbualan ringan dan hantar dia pulang ke pintu pagar asrama sebelum hari semakin lewat."
+			}
+		},
+		"31": {
+			"text": "Apa yang aku nak untuk diri sendiri? Huh... tak pernah ada orang tanya aku soalan tu. Semua orang cuma tanya bank besar atau syarikat tech gergasi mana yang aku nak apply lepas grad nanti."
+		},
+		"32": {
+			"text": "Jujurnya? Aku suka buat dev tools—enjin open-source yang kemas, compiler ringan, sistem transit macam 'project-angkasa' yang orang Malaysia biasa betul-betul boleh guna tanpa kena bayar langganan. Benda yang bertahan lama sebab dibina betul-betul, bukan sebab logo gah."
+		},
+		"33": {
+			"text": "Tengok tu—terus berseri muka kau bila cerita pasal projek open-source. Inilah Nadia yang aku suka tengok."
+		},
+		"34": {
+			"text": "D-diamlah! Jangan pandang aku macam tu—aku cuma cerita plan kerjaya aku je! ...Tapi mungkin lepas Cabaran Sistem Kebangsaan nanti, kita patut betul-betul launch project-angkasa secara open-source atas nama kita berdua."
+		},
+		"35": {
+			"text": "Setuju. Lepas kita sapu tempat pertama nanti."
+		},
+		"36": {
+			"text": "Di bawah cahaya lampu tepi tasik yang keemasan, Nadia membuang tin kopinya yang kosong ke dalam tong kitar semula lalu berhenti sejenak sebelum melangkah ke laluan asrama."
+		},
+		"37": {
+			"text": "Hei, {player_name}... terima kasih sebab tak lari bila topeng 'pelajar terbaik sempurna' tu retak sikit malam ni. Jumpa esok dekat Makmal 3."
+		},
+		"38": {
+			"text": "Melihat kelibatnya melangkah di bawah limpahan lampu jalan, aku sedar persaingan yang mempertemukan kami perlahan-lahan telah berubah menjadi sesuatu yang jauh lebih dalam—dan jauh lebih rapuh daripada apa yang sempat aku fahami."
+		}
+	}
+}

@@ -1,0 +1,329 @@
+{
+	"id": "sofia_ch7",
+	"title": "Chapter 7 — What Was Never Written",
+	"route": "sofia",
+	"next_chapter": "sofia_ch8",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "SOFIA ROUTE — THE PERSON NOBODY TRULY KNEW",
+			"title": "Chapter 7 — What Was Never Written",
+			"subtitle": "Unopened Envelopes & The Last Honest Evening",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"bgm": "sofia",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "worried", "anim": "fade_in" },
+				"right": { "id": "daniel", "expression": "serious", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Sofia goes back to her family's house outside Melaka over the weekend to collect her graduation documents. All Saturday and most of Sunday, her messages remain unread—two grey ticks sitting silently at the bottom of my phone screen."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Still nothing from Sofia, bro? Look, I know she's usually private, so maybe her family just dragged her through one of those marathon formal dinners."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" }
+			},
+			"speaker": "aiman",
+			"text": "Maybe. Except she always replies before midnight—even if it's just three words to say she's tired."
+		},
+		{
+			"type": "line",
+			"sfx": "dialogue_advance",
+			"speaker": "narrator",
+			"text": "Right as Daniel sets his mug down, my phone vibrates sharply against the wooden desk. One message from Sofia: 'Back on campus. Could you meet me by the lake boardwalk before the lights dim?'"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "neutral" }
+			},
+			"speaker": "daniel",
+			"text": "Go, {player_name}. Take your jacket too—the evening breeze off the water gets cold after rain. I'll leave the latch unlocked."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"ambient_fade": 1.4,
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "worried", "anim": "fade_in" },
+				"right": { "id": "sofia", "expression": "serious", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Sunset has burned down to a narrow ribbon of copper and violet behind the lakeside palms. Sofia stands at the far end of the wooden boardwalk, her slate-teal cardigan buttoned to the collar, clutching a thick bundle wrapped neatly in brown paper alongside her leather journal."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She isn't crying. Yet the stillness in her shoulders feels completely different from her usual composure—like glass that has already cracked all the way through and is only holding its shape because nobody has touched it yet."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Sofia... are you okay? You look exhausted."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "sofia",
+			"text": "I'm not exhausted, {player_name}. For the first time in four years, I'm completely awake. I just wish it hadn't taken opening a locked drawer to get here."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She sets the brown-paper bundle gently onto the wooden railing between us. Inside aren't textbooks or visa forms—they are envelopes. Dozens of them, stamped with postmarks from Penang, Ipoh, and Kuala Lumpur, addressed in neat slanted handwriting to 'Sofia.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Every single seal is still unbroken."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" }
+			},
+			"speaker": "aiman",
+			"text": "Wait... twenty envelopes? All unopened? Who sent these?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "serious" }
+			},
+			"speaker": "sofia",
+			"text": "Nadira. My older sister. Twenty-one letters—one every two months since the winter she walked out of our house."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Yesterday morning, my parents were at an alumni breakfast. I went into my father's study to look for my birth certificate for the graduation registry—and a small brass key slipped out of his desk blotter. I never broke a rule in that house once in twenty-three years... until yesterday."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "sofia",
+			"text": "For four years, my parents told me Nadira cut us all off because she was selfish. They told me she never asked how I was doing, never congratulated me on university, never cared whether I was lonely."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Meanwhile, my father was intercepting every single letter at the mailbox before I got home from class—locking them in his drawer right underneath my non-refundable London flight tickets and the pre-signed enrollment papers for a law-and-management degree I never applied for."
+		},
+		{
+			"type": "line",
+			"condition": { "flag": "sofia_flag_sister_memory", "equals": true },
+			"characters": {
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "sofia",
+			"text": "Remember what I told you on our night walk—about Nadira handing me my very first brown leather journal so I'd have somewhere honest to speak? In the very first envelope she wrote, 'Tell me when you fill the first hundred pages, Sofi. I kept a spare key for you.'"
+		},
+		{
+			"type": "line",
+			"condition": { "flag": "sofia_flag_psych_ambition", "equals": true },
+			"characters": {
+				"right": { "id": "sofia", "expression": "serious" }
+			},
+			"speaker": "sofia",
+			"text": "And underneath the London itinerary, my father had even written a note to the admissions consultant saying my Psychology degree here was 'a harmless undergraduate distraction' before I joined the family firm."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "annoyed" }
+			},
+			"speaker": "aiman",
+			"text": "That's not protecting you, Sofia. That's erasing your whole life—and keeping you isolated from the one family member who actually understood you."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "sofia",
+			"text": "I know. Funny how a Psychology final-year student can diagnose control patterns in every textbook case study—and still need twenty-one unopened stamps to see it in her own hallway."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_night",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "sofia", "expression": "thoughtful" }
+			},
+			"speaker": "narrator",
+			"text": "Warm campus lamps click on along the boardwalk, casting rippling gold lines across the dark water. Crickets begin their steady chorus in the tall grass beyond the lake."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Did you... did you call the return address on the newest letter?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "sofia",
+			"text": "From a payphone near the highway rest stop, so my father's billing statements wouldn't log the number. Nadira picked up on the second ring. Neither of us could speak for almost a full minute."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Relief flickers across my chest—then immediately tightens into an uneasy chill. The way Sofia holds her hands neatly folded over her journal feels strangely final, as though she has already packed away everything she intends to carry."
+		},
+		{
+			"type": "line",
+			"condition": { "flag": "sofia_flag_trusted_freedom", "equals": true },
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "sofia",
+			"text": "In the rain at the Old Academic Building, you told me you stood behind whatever choice truly belonged to me—not my father's plan, and not even what you wished for yourself. You have no idea how much courage those words gave me today."
+		},
+		{
+			"type": "line",
+			"condition": { "flag": "sofia_flag_asked_stay", "equals": true },
+			"characters": {
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "sofia",
+			"text": "In the rain, you asked me to stay here in Melaka with you and fight them together. Part of me wanted to say yes more than anything I've ever wanted... which is how I realized how dangerous staying within reach of my father's house would be for both of us."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "worried" }
+			},
+			"speaker": "aiman",
+			"text": "Sofia—wait. What are you planning to do after final exams? You're talking like..."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "sofia",
+			"text": "Shh. Not tonight, {player_name}. Tonight, let's not talk about fathers, visas, or graduation dates. Just walk to the end of the boardwalk with me and pretend we're two ordinary students who still have all the time in the world."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We walk slowly along the weathered timber planks while the dark lake reflects the campus rooftops. Neither of us mentions the looming exam week or the heavy silence waiting back at her dormitory. Every ordinary sentence feels impossibly fragile—like trying to cup rainwater in open palms."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "sofia",
+			"text": "Can I ask you one selfish thing before we head back, {player_name}? If one day the version of me that everyone here expects—the polite honor student, the obedient daughter—simply stops existing... what will you remember?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_ch7_final_promise",
+			"prompt": "Sofia looks at you quietly beneath the lakeside lantern, holding her leather journal close to her chest.",
+			"choices": [
+				{
+					"id": "vow_knew_real_her",
+					"text": "\"I'll remember the real Sofia—the one who reads in the quiet building, drinks chamomile tea, and never needed to perform around me.\"",
+					"affection": { "sofia": 4 },
+					"set_flags": { "sofia_vow_knew_real_her": true },
+					"jump_label": "ch7_vow_real"
+				},
+				{
+					"id": "vow_write_to_me",
+					"text": "\"Don't leave me with just memories, Sofia. Wherever you end up, promise me you'll write back once you're finally free.\"",
+					"affection": { "sofia": 2 },
+					"set_flags": { "sofia_vow_write_to_me": true },
+					"jump_label": "ch7_vow_write"
+				}
+			]
+		},
+		{
+			"label": "ch7_vow_real",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "aiman",
+			"text": "I never cared about the honor roll or your father's blueprint. I'll always remember the real Sofia—the one who sits in the quiet corridor, writes honest thoughts in the margins, and finally let herself breathe beside me."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Then even if nobody else ever reads my name the right way... at least one person in Melaka knew who I really was. That's more than I ever thought I'd have.",
+			"jump_label": "ch7_ending_beat"
+		},
+		{
+			"label": "ch7_vow_write",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" },
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "Don't ask me to talk about you in the past tense, Sofia. Wherever you go to breathe—just promise me you won't leave everything on a blank page. Write back when you're safe."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "I can't make a promise I don't know if I'll be safe enough to keep, {player_name}... because I've spent my whole life watching broken promises hurt people. But I will carry your words further than you think.",
+			"jump_label": "ch7_ending_beat"
+		},
+		{
+			"label": "ch7_ending_beat",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" },
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "narrator",
+			"text": "Sofia steps closer and rests her forehead gently against my shoulder—just for five quiet breaths. No dramatic speech, no hurried tears; only the warmth of her knit cardigan and the faint scent of paper and rain."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Thank you for listening to the person nobody else bothered to ask about, {player_name}. Goodnight."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "fade_out" }
+			},
+			"speaker": "narrator",
+			"text": "She slips her fingers softly from mine and turns toward the campus walkway. Under the amber streetlamps, her shadow lengthens and disappears behind the row of rain trees—and a cold, quiet certainty tells me that morning is going to arrive far too soon."
+		}
+	]
+}

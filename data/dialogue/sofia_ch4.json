@@ -1,0 +1,193 @@
+{
+	"id": "sofia_ch4",
+	"title": "Chapter 4 — The Unwritten Feelings",
+	"route": "sofia",
+	"next_chapter": "sofia_ch5",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "sofia",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "SOFIA ROUTE — THE PERSON NOBODY TRULY KNEW",
+			"title": "Chapter 4 — The Unwritten Feelings",
+			"subtitle": "Chamomile Steam, Ink on Paper & Stepping Past the Script",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "local_cafe",
+			"bgm": "sofia",
+			"bgm_fade": 1.5,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "sofia", "expression": "thoughtful", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Late Sunday afternoon, warm honey light spills through the tall timber windows of the independent café off campus. I arrive ten minutes early with a steaming pot of chamomile tea from the counter—and pause quietly beside our corner booth."
+		},
+		{
+			"type": "line",
+			"cg": "cg_sofia_04_journal",
+			"unlock_journal": "jmem_sofia_05_unwritten_feelings",
+			"speaker": "narrator",
+			"text": "Sofia is already seated by the sunlit window, her long dark hair falling softly beside her cheek as her fountain pen moves smoothly across the cream pages of her brown leather journal. For a rare unguarded second, her face holds neither polite distance nor practised poise—just quiet, pensive warmth."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Oh—{player_name}. You remembered chamomile without asking. Wait—did you just stand there watching me write?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Didn't want to break your train of thought. You look peaceful when you're writing."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "...Actually, I was writing about how strange this past month has been. Usually, whenever someone tries to get close to me, they fall in love with the calm, composed image—and the second I feel tired or uncertain, they look disappointed."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "sofia",
+			"text": "With you, I don't feel like I'm failing an exam if I sit in silence for five minutes. You even remember how I take my tea."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "sofia_ch2_respected_privacy" },
+			"speaker": "sofia",
+			"text": "And you never once tried to pry into my journal—which somehow made me want to share my thoughts with you more than anyone else."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "narrator",
+			"text": "When the café lights dim for evening, we walk back together beneath the overhanging rain trees bordering the university lake. Amber reflections ripple softly across the dark water as dusk settles into deep indigo."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "thoughtful" }
+			},
+			"speaker": "sofia",
+			"text": "Hey, {player_name}... I've always been careful with words, because once you say something true out loud, you can't put it back inside a closed notebook."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "worried" }
+			},
+			"speaker": "sofia",
+			"text": "Even knowing I'm in my final year—even knowing my life outside this campus is far more complicated than I've told you yet—I find myself wanting to spend every quiet evening beside you. Tell me honestly... am I imagining this between us?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_ch4_confession",
+			"prompt": "Sofia stands quietly beneath the warm lakeside lamp, letting her guard down completely for the first time.",
+			"choices": [
+				{
+					"id": "confess_gentle_hand",
+					"text": "Reach out gently and take her hand. \"You're not imagining anything, Sofia. I've fallen for you—not the calm mask, the real person underneath.\"",
+					"affection": { "sofia": 4 },
+					"set_flags": { "sofia_couple_confirmed": true, "sofia_confess_gentle": true },
+					"jump_label": "ch4_resp_gentle"
+				},
+				{
+					"id": "confess_quiet_honesty",
+					"text": "\"Every afternoon since the Old Academic Building, you're the person I look forward to seeing most. You don't have to hide your heart from me, Sofia.\"",
+					"affection": { "sofia": 4 },
+					"set_flags": { "sofia_couple_confirmed": true, "sofia_confess_honest": true },
+					"jump_label": "ch4_resp_honest"
+				},
+				{
+					"id": "hesitate_cautious",
+					"text": "\"I really care about you, Sofia, though if your life outside campus is that complicated, maybe we shouldn't rush into labels yet.\"",
+					"affection": { "sofia": -2 },
+					"set_flags": { "sofia_ch4_hesitated": true },
+					"jump_label": "ch4_resp_hesitate"
+				}
+			]
+		},
+		{
+			"label": "ch4_resp_gentle",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "Her hand trembles faintly inside mine for half a heartbeat—then closes steadily around my fingers as a soft, unguarded blush warms her cheeks."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "sofia",
+			"text": "...I've spent twenty-three years rehearsing the safest answer to every question, {player_name}. Right now I don't have a script at all—except that I've fallen for you too."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_close"
+		},
+		{
+			"label": "ch4_resp_honest",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "She steps lightly closer under the amber lamp glow, resting her forehead briefly against my shoulder before slipping her fingers quietly into mine."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Hearing you say that so calmly... it feels like finally setting down a coat I've been wearing indoors for years. I care about you deeply, {player_name}."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_close"
+		},
+		{
+			"label": "ch4_resp_hesitate",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "A quiet shadow flickers across her dark eyes before her polite, composed smile gently steadies itself again."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "...You're probably wiser than I am to be cautious. Still—thank you for being honest with me instead of making promises you weren't sure of. I still cherish these walks with you, {player_name}."
+		},
+		{
+			"label": "ch4_close",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Under the quiet starry Melaka sky, we walk slowly back from the lake—both of us feeling how rare it is to be truly seen, even as the quiet weight of her unspoken family life waits just around the bend."
+		}
+	]
+}

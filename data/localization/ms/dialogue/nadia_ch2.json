@@ -1,0 +1,142 @@
+{
+	"title": "Bab 2 — Debug Bersama",
+	"entries": {
+		"0": {
+			"overline": "LALUAN NADIA — PERKARA YANG TAK MAMPU KITA KAWAL",
+			"title": "Bab 2 — Debug Bersama",
+			"subtitle": "Kopi Tin, Race Condition & Rematch di Arked"
+		},
+		"1": {
+			"text": "Menjelang malam Khamis, 'project-angkasa' sudah lulus empat puluh dua ujian automatik—dan kini sedang kalah teruk dalam pertarungan memalukan menentang Test #43."
+		},
+		"2": {
+			"text": "Benda ni lulus sepuluh kali berturut-turut bila aku run dengan debug logging hidup, tapi crash dekat iteration ke-700 bila aku tutup logging! Aku rasa race condition ni memang sengaja nak cari pasal dengan aku."
+		},
+		"3": {
+			"text": "Heisenbug klasik tu. Print logging tu perlahankan worker thread cukup-cukup untuk sorok timing clash. Nah—undur dua inci dan minum kopi sikit sebelum kau tenung monitor tu sampai berlubang."
+		},
+		"4": {
+			"text": "Aku menolak setin latte sejuk dari kedai serbaneka kampus melintasi meja, betul-betul di sebelah keyboardnya. Titisan wap air meninggalkan lingkaran kemas pada permukaan meja—sebiji seperti malam di luar kedai serbaneka sewaktu Bab 2 dulu."
+		},
+		"5": {
+			"text": "Kejap—latte dark roast tanpa gula, sejuk, jenama sebiji macam dekat kedai serbaneka... kau betul-betul ingat air apa aku minum malam tu?"
+		},
+		"6": {
+			"text": "Programmer yang peka. Lagipun tu je satu-satunya kopi tin dekat kampus ni yang rasa dia tak macam karamel cair."
+		},
+		"7": {
+			"text": "Dia membuka penutup tin dengan bunyi desisan tajam, meneguk perlahan, lalu menyandarkan sikunya di sebelah aku supaya kami sama-sama meneliti stack trace yang menyala di dalam makmal yang malap. Di luar tingkap, cahaya lampu jalan kampus memanjang jingga merentasi halaman yang lengang."
+		},
+		"8": {
+			"text": "Tengok timestamp 19:42:03.118... paket GPS bas kampus tu masuk tepat masa route cache tengah buat eviction. Kita lupa nak pin read pointer sebelum lepaskan bucket lock!"
+		},
+		"9": {
+			"text": "Tepat sekali. Letak atomic reference count pada snapshot sebelum eviction—lima baris kod, selesai terus."
+		},
+		"10": {
+			"text": "Lima minit kemudian, skrin test runner memaparkan deretan hijau pekat: 10,000 iteration serentak, 0 race fault, purata masa tindak balas 1.8 milisaat. Nadia tertawa kecil penuh lega sambil menggenggam penumbuk sekali, sebelum tersedar aku sedang memerhatinya."
+		},
+		"11": {
+			"text": "Ehem. Throughput yang boleh diterima. Cepat push branch tu sebelum staf makmal halau kita pukul sembilan setengah."
+		},
+		"12": {
+			"text": "Pagi Sabtu tiba dengan tenang—enjin teras kami mendahului jadual, memberi kami enam jam ruang rehat sebelum semakan hari Isnin bersama Dr. Nadia Rahman. Kami berjumpa di luar kedai serbaneka kampus; hari itu Nadia menyarung jaket kasual hijau zaitun, bukannya kemeja kuliahnya yang sentiasa kemas."
+		},
+		"13": {
+			"text": "Kejap—tak bawa beg laptop? Kau okey tak ni, Nadia, ke ada penyamar dah curi kad matrik kau?"
+		},
+		"14": {
+			"text": "Server high-performance pun perlukan scheduled maintenance, {player_name}. Lagipun—kita ada dua jam sebelum hujan petang turun. Jadi, apa plan?"
+		},
+		"15": {
+			"prompt": "Nadia kelihatan benar-benar santai buat pertama kalinya sepanjang minggu ini.",
+			"choices": {
+				"arcade_rematch": "[Babak Pilihan] Cabar dia berentap best-of-three untuk game lawan dan game irama di arked pusat beli-belah berdekatan.",
+				"library_quiet_review": "Beli teh tarik ais dan luangkan petang yang santai menyemak slaid pertandingan di Perpustakaan Pusat."
+			}
+		},
+		"16": {
+			"text": "Tiga puluh minit kemudian, cahaya neon dan dentuman muzik sintesizer menyambut kami di arked tingkat atas sebuah pusat beli-belah di Melaka. Nadia menyinsing lengan jaketnya dengan riak fokus macam finalis e-sukan, meletakkan jari-jarinya ringan di atas butang mesin arked."
+		},
+		"17": {
+			"text": "Kau sendiri yang minta best-of-three masa kau kantoi tengok aku dekat sini bulan lepas—jangan cakap aku tak bagi amaran bila aku frame-trap main character kau nanti!"
+		},
+		"18": {
+			"text": "Cakap banyak tak guna, Nadia. Masuk token dan tunjuk sikit kombo kau."
+		},
+		"19": {
+			"text": "Pusingan Pertama memang habis aku kena bantai—Nadia menyambung kombo balas dua belas pukulan sebelum aku sempat menahan, tersengih puas. Masuk Pusingan Kedua, aku akhirnya dapat membaca corak serangannya yang agresif dan mencuri kemenangan dengan baki nyawa tinggal sepiksel."
+		},
+		"20": {
+			"text": "KEJAP—macam mana kau sempat block serangan atas tu?! Mana ada orang boleh baca mix-up tu ikut refleks! Oh, siaplah kau dekat Pusingan Ketiga!"
+		},
+		"21": {
+			"text": "Pusingan Ketiga bertukar menjadi riuh dengan gelak tawa—bahu kami berlaga di depan kabinet yang bercahaya, butang ditekan bertalu-talu sehingga Nadia melancarkan pukulan pemutus yang tipis ketika masa berbaki dua saat."
+		},
+		"22": {
+			"text": "YES!! Dua lawan satu! Juara mutlak Melaka—dan kau hutang aku satu matcha latte ais dekat food court tingkat bawah!"
+		},
+		"23": {
+			"text": "Di food court tingkat bawah yang terang dan riuh, kami berkongsi semangkuk nasi ayam claypot yang masih berasap bersama dua gelas air sejuk. Melihat Nadia ketawa lepas tanpa mengerling jam tangan atau memikirkan rubrik markah terasa seperti menemui sisi dirinya yang tak pernah dilihat sesiapa pun di kampus."
+		},
+		"24": {
+			"text": "...Terima kasih sebab heret aku keluar ke sini, {player_name}. Jujurnya, kadang-kadang aku terlupa yang aku sebenarnya boleh je buat benda semata-mata sebab seronok, tanpa perlu fikir nak letak dalam resume."
+		},
+		"25": {
+			"text": "Bila-bila masa. Cuma siap sedialah, aku memang nak berlatih parry tu sebelum Pusingan Keempat."
+		},
+		"26": {
+			"text": "Malam Ahad, sepuluh jam sebelum semakan kemajuan bersama Dr. Nadia Rahman, masalah mula muncul. Sewaktu menjalankan stress test di tingkat mezanin perpustakaan, aku terjumpa satu bug edge-case yang halus dalam parser 'scheduler_core' milik Nadia sendiri—setiap kali jadual bas Melaka mempunyai timestamp melangkaui tengah malam, comparator tarikhnya terus mencetuskan unhandled exception."
+		},
+		"27": {
+			"text": "Nadia turun ke bawah sepuluh minit tadi untuk menjawab panggilan telefon berhampiran tangga. Meneliti pull request miliknya yang masih terbuka, aku sudah nampak pembetulan tepat tiga baris itu—dan aku tahu benar betapa dia berbangga memastikan setiap commit miliknya sentiasa bersih."
+		},
+		"28": {
+			"prompt": "Nadia kembali ke meja dengan wajah sedikit lesu selepas panggilan telefonnya, tidak menyedari bug timestamp tengah malam itu.",
+			"choices": {
+				"debug_together_openly": "Tunjukkan terus test yang gagal kepadanya secara berterus-terang: \"Jumpa bug peralihan tengah malam dalam scheduler_core—jom kita betulkan dan test semula sama-sama.\"",
+				"tease_and_fix": "\"Berita baik: akhirnya aku jumpa bug dalam kod Nadia yang kononnya kebal tu. Berita buruk: kau kena belanja aku teh tarik sambil kita baiki.\"",
+				"silent_hotfix": "Diam-diam push hotfix terus ke branch miliknya tanpa memberitahu supaya dia tidak rasa malu."
+			}
+		},
+		"29": {
+			"text": "Peralihan tengah malam untuk bas kampus 23:59? Aduh—tajam betul mata kau, {player_name}. Kalau Dr. Nadia Rahman masukkan log ujian semalaman esok, memang habis demo kita."
+		},
+		"30": {
+			"text": "Dan... terima kasih sebab tunjuk terus-terang tanpa buat kecoh atau nak tunjuk pandai. Rasa pelik tapi lega bila ada orang tolong tengokkan blind spot aku bukan sebab nak cari salah."
+		},
+		"32": {
+			"text": "Amboi?! Meh sini aku tengok stack trace tu—oh, yalah, modulo tengah malam! Berlagak betul muka kau sekarang, {player_name}. Baiklah, satu teh tarik—kurang manis—lepas semua test bertukar hijau."
+		},
+		"33": {
+			"text": "Walaupun jawapannya pedas, dia tetap tersenyum sambil merapatkan badan ke arah keyboard di sebelah aku, bahunya tersentuh perlahan pada bahuku ketika kami menguji semula kod itu."
+		},
+		"35": {
+			"text": "Sepuluh minit kemudian, Nadia menjalankan 'git pull' dan terus terpaku—merenung commit daripada aku yang mengubah suai modulnya tanpa sepatah pun makluman."
+		},
+		"36": {
+			"text": "Kau ubah comparator aku dan force-merge tanpa bagitahu aku langsung?! Kenapa—kau ingat aku tak boleh terima hakikat yang aku buat silap?"
+		},
+		"37": {
+			"text": "Bukan macam tu—kau nampak tertekan sangat lepas panggilan tadi, jadi aku ingat biar aku betulkan senyap-senyap dulu."
+		},
+		"38": {
+			"text": "Jangan buat benda sorok-sorok belakang aku, {player_name}. Aku dah cukup ramai orang dalam hidup yang sorokkan benda kononnya 'demi kebaikan aku.' Lain kali kalau ada yang rosak, cakap terus depan muka aku."
+		},
+		"39": {
+			"text": "Getaran pedih yang tertahan dalam suaranya jelas menunjukkan ayat itu bukan sekadar tentang git commit. Aku mengangguk perlahan dan meminta maaf dengan ikhlas, berjanji takkan membelakanginya lagi—dan selepas hening yang tegang, dia melepaskan keluhan perlahan lalu meredakan marahnya."
+		},
+		"40": {
+			"text": "Sewaktu berjalan pulang ke arah asrama di bawah cahaya lampu kampus yang malap keemasan, telefon Nadia bergetar dua kali di dalam poket jaketnya. Dia mengerling nama pemanggil di skrin—rahangnya menegang serta-merta—lalu mematikan deringan tanpa menjawab."
+		},
+		"41": {
+			"text": "Semuanya okey dekat rumah?"
+		},
+		"42": {
+			"text": "Biasalah, mak ayah aku telefon nak pastikan GPA aku masih cantik. Skrip sama je setiap minggu. Tidurlah awal, {player_name}—esok kita ada semakan besar."
+		},
+		"43": {
+			"text": "Suaranya tenang, seakan-akan skrip yang sudah dihafal berkali-kali. Namun melihat dia melangkah masuk ke pintu asrama sambil menggenggam erat telefonnya, hati aku tetap rasa tak sedap—apa pun yang menanti di hujung talian itu jauh lebih berat daripada sekadar slip keputusan."
+		}
+	}
+}

@@ -1,0 +1,156 @@
+{
+	"id": "demo_choices",
+	"title": "Phase 4 Demo — Campus Choices & Affection",
+	"route": "common",
+	"next_chapter": "",
+	"entries": [
+		{
+			"type": "line",
+			"bg": "university_courtyard_afternoon",
+			"bgm": "main_menu",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "daniel",
+			"text": "Lectures are done for the day, {player_name}! Four different groups asked if you're free this afternoon—where are you heading?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "campus_afternoon_plan",
+			"prompt": "How do you spend the afternoon at Universiti Seri Angkasa?",
+			"choices": [
+				{
+					"id": "study_aisyah",
+					"text": "Join Aisyah at the Central Library for a quiet study session.",
+					"affection": { "aisyah": 6 },
+					"set_flags": { "helped_aisyah_library": true },
+					"jump_label": "branch_aisyah"
+				},
+				{
+					"id": "code_nadia",
+					"text": "Challenge Nadia in the Computer Lab debugging sprint.",
+					"affection": { "nadia": 6, "farah": -1 },
+					"set_flags": { "competed_with_nadia": true },
+					"jump_label": "branch_nadia"
+				},
+				{
+					"id": "photo_farah",
+					"text": "Help Farah shoot campus photos near the Student Activity Centre.",
+					"affection": { "farah": 6 },
+					"set_flags": { "helped_farah_shoot": true },
+					"jump_label": "branch_farah"
+				},
+				{
+					"id": "books_sofia",
+					"text": "Meet Sofia at the Old Academic Building to trade book notes.",
+					"affection": { "sofia": 6 },
+					"set_flags": { "met_sofia_balcony": true },
+					"jump_label": "branch_sofia"
+				}
+			]
+		},
+		{
+			"label": "branch_aisyah",
+			"type": "line",
+			"bg": "library_afternoon",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smile", "anim": "fade_in" }
+			},
+			"speaker": "aisyah",
+			"text": "Thanks for saving me a seat, {player_name}. I brought homemade butter cookies to share while we revise!"
+		},
+		{
+			"type": "jump",
+			"target": "reconverge_evening"
+		},
+		{
+			"label": "branch_nadia",
+			"type": "line",
+			"bg": "computer_lab_afternoon",
+			"characters": {
+				"right": { "id": "nadia", "expression": "serious", "anim": "fade_in" }
+			},
+			"speaker": "nadia",
+			"text": "Not bad—your sorting algorithm shaved twelve milliseconds off mine. Don't expect me to lose next time."
+		},
+		{
+			"type": "jump",
+			"target": "reconverge_evening"
+		},
+		{
+			"label": "branch_farah",
+			"type": "line",
+			"bg": "student_activity_centre_afternoon",
+			"characters": {
+				"right": { "id": "farah", "expression": "happy", "anim": "fade_in" }
+			},
+			"speaker": "farah",
+			"text": "These golden-hour shots turned out amazing! Come on, teh ais at the mamak is on me!"
+		},
+		{
+			"type": "jump",
+			"target": "reconverge_evening"
+		},
+		{
+			"label": "branch_sofia",
+			"type": "line",
+			"bg": "old_academic_building_afternoon",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smile", "anim": "fade_in" }
+			},
+			"speaker": "sofia",
+			"text": "It's rare to find someone who actually reads the margins. Thank you for spending the afternoon here, {player_name}."
+		},
+		{
+			"label": "reconverge_evening",
+			"type": "line",
+			"bg": "dorm_room_304_afternoon",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "daniel", "expression": "smile", "anim": "slide_in" }
+			},
+			"speaker": "daniel",
+			"text": "You're back! So, how did the afternoon go?"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "helped_aisyah_library",
+				"min_milestone": { "aisyah": "Acquaintance" }
+			},
+			"speaker": "daniel",
+			"text": "Wait—are those Aisyah's famous library cookies? Bro, you just upgraded from stranger to campus VIP!"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"choice_equals": { "campus_afternoon_plan": "code_nadia" },
+				"min_affection": { "nadia": 5 }
+			},
+			"speaker": "daniel",
+			"text": "You survived a coding sprint with Nadia and she actually smiled? Respect."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"flags": { "helped_farah_shoot": true }
+			},
+			"speaker": "daniel",
+			"text": "Let me guess—Farah took forty candid photos of you blinking?"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "met_sofia_balcony"
+			},
+			"speaker": "daniel",
+			"text": "The Old Academic Building? Sofia barely talks to anyone up there—you must've made an impression."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "End of Phase 4 Choice & Affection Demonstration."
+		}
+	]
+}

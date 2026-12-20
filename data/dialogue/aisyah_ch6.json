@@ -1,0 +1,352 @@
+{
+	"id": "aisyah_ch6",
+	"title": "Chapter 6 — Borrowed Time",
+	"route": "aisyah",
+	"next_chapter": "aisyah_ch7",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "aisyah",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "AISYAH ROUTE — THE MEANING OF TIME",
+			"title": "Chapter 6 — Borrowed Time",
+			"subtitle": "Learning How to Walk Beside Her",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "main_academic_building_afternoon",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "aisyah", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Knowing the truth changes the way you look at ordinary stairs. It shouldn't—I promised Aisyah I wouldn't turn into a nervous bodyguard—yet by Monday afternoon, I catch myself failing that promise before we even cross the main atrium."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Here, give me your tote bag and the pathology textbook. We can take the lift instead of the steps—wait, do you want to sit for two minutes before we walk to the cafeteria? Is the sun too harsh right now?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "serious" }
+			},
+			"speaker": "narrator",
+			"text": "Aisyah stops walking right beside the pillar outside the lecture wing. She doesn't hand me her bag. Instead, she looks at me with an expression I have almost never seen on her face: gentle, tired, and unmistakably firm."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "{player_name}... that's the fourth time since lunch you've asked if I need to sit down. And earlier in the library you practically jumped out of your chair just because I cleared my throat."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "confused" }
+			},
+			"speaker": "aiman",
+			"text": "I'm just trying to help—I don't want you pushing yourself too hard on the stairs."
+		},
+		{
+			"type": "line",
+			"bg": "old_academic_building",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.5,
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" },
+				"right": { "id": "aisyah", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "She leads me quietly a few paces off the busy walkway into the shaded, peaceful corridor of the Old Academic Building where nobody is hurrying past."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "I know you're doing it because you care about me. Truly, I know your heart is in the kindest place. But... remember what I told you I was most afraid of?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "worried" }
+			},
+			"speaker": "aisyah",
+			"text": "Every time you flinch when I lift my own textbook, I feel the clock ticking louder in the room. If every afternoon we spend together turns into a countdown—where you're watching me for symptoms instead of talking to me—then I've already lost the days I still have."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her words strike cleanly and honestly. Looking down at my own restless hands, I realize she is completely right. In trying to protect her from strain, I had quietly started wrapping her in the exact bubble of fear she fought so hard to escape."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_ch6_balance",
+			"prompt": "Aisyah looks up at you quietly, hoping you understand what she really needs.",
+			"choices": [
+				{
+					"id": "respect_her_lead",
+					"text": "\"You're right—I'm sorry, Aisyah. From now on, you set the pace. I'll carry your bag only if you ask, and I'll listen to you instead of hovering.\"",
+					"affection": { "aisyah": 3 },
+					"set_flags": { "aisyah_flag_respected_autonomy": true },
+					"jump_label": "ch6_resp_autonomy"
+				},
+				{
+					"id": "admit_own_fear",
+					"text": "\"I'm sorry. The truth is I'm scared of losing you, and hovering was my clumsy way of pretending I had some control over it.\"",
+					"affection": { "aisyah": 3 },
+					"set_flags": { "aisyah_flag_admitted_fear": true },
+					"jump_label": "ch6_resp_fear"
+				}
+			]
+		},
+		{
+			"label": "ch6_resp_autonomy",
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "Thank you for actually hearing me, {player_name}. I promise—if I really need a bench, a lift, or your arm, I will tell you out loud. You don't have to guess."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Now—since I'm setting the pace—how about we race to the cafeteria? Walking speed only, strictly no jogging!"
+		},
+		{
+			"type": "jump",
+			"target": "ch6_beach_invite"
+		},
+		{
+			"label": "ch6_resp_fear",
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Aisyah's expression softens instantly. She steps closer and rests her warm forehead lightly against my shoulder for a quiet second."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "I'm scared too, {player_name}. Almost every night. That's why the good days matter so much—because when I'm just walking beside you, laughing about cafeteria queues, the fear gets quiet for a while."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Then I'll stop hovering and let you tell me when you need a break. Deal?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Deal. And right now, I'm completely fine—just mildly offended that you doubted my ability to carry one pathology book!"
+		},
+		{
+			"label": "ch6_beach_invite",
+			"type": "line",
+			"bg": "bus_terminal",
+			"bgm": "aisyah",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "That Saturday brings a bright, breezy morning—one of Aisyah's strong days. After a relaxed brunch and a quick stop at the campus convenience store for chilled chrysanthemum tea, we find ourselves standing near the Melaka bus stand with a wide-open afternoon ahead."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Hey, {player_name}... the coastal bus toward Pantai Klebang leaves in ten minutes. I haven't seen the sea since before mid-terms. Want to be slightly reckless and catch the sunset by the water?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_opt_future_dreams",
+			"prompt": "Aisyah holds up two bus tickets with a bright, expectant grin.",
+			"choices": [
+				{
+					"id": "go_melaka_beach",
+					"text": "[Optional Scene] Catch the coastal bus to the Melaka beach and talk about her medical studies and the dreams she still loves.",
+					"affection": { "aisyah": 3 },
+					"set_flags": { "aisyah_flag_beach_dreams": true },
+					"jump_label": "ch6_opt_beach"
+				},
+				{
+					"id": "stay_campus_lake",
+					"text": "Stay closer to campus and spend a relaxed afternoon by the university lake before meeting everyone at the mamak tonight.",
+					"affection": { "aisyah": 1 },
+					"jump_label": "ch6_mamak_gathering"
+				}
+			]
+		},
+		{
+			"label": "ch6_opt_beach",
+			"type": "line",
+			"bg": "melaka_beach",
+			"bgm": "aisyah",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "Warm salt wind lifts the casuarina needles along the shore as gentle waves roll across the golden Melaka sand. Distant cargo ships drift like dark silhouettes along the Strait of Malacca while the sun lowers into an ocean of peach and amber."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Mmm—smell the sea breeze! Whenever the lecture halls start feeling too small, looking out at water this wide fixes everything immediately."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We sit side by side on a smooth weathered log just above the tide line, shoes kicked off beside us, sipping cold coconut shakes from the roadside stall."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_flag_extra_library" },
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" }
+			},
+			"speaker": "aiman",
+			"text": "Back in the library, you told me about Dr. Salma drawing heartbeat diagrams for you when you were ten. Now that I know why you were in those waiting rooms... it makes so much more sense why you never gave up on Medicine."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "People sometimes ask me—well, my older sister asked me once—'Why spend all this energy memorising pharmacology and anatomy if you might not get decades to practise?'"
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "And I told her: nobody asks a gardener why she plants bougainvillea just because the petals eventually fall. Learning how wonderfully intricate a human body is—understanding why a heart beats, how to comfort someone who's afraid—that made my life bigger. Even if I only get to be a medical student, I loved every single lecture."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_flag_childhood_memories" },
+			"speaker": "aisyah",
+			"text": "Just like Nenek used to say in Muar—you don't measure a life by its length or its volume. You measure it by how gently you held the days you were given."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "What else is on your list of dreams, Aisyah? The small ones, the silly ones—tell me all of them."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "laughing" }
+			},
+			"speaker": "aisyah",
+			"text": "Okay—one, seeing our courtyard rosemary grow tall enough to need a bigger pot! Two, teaching you how to make proper ondeh-ondeh without exploding palm sugar on the ceiling. Three... sitting right here with you, eating overpriced coconut shakes while the sun drops into the Strait."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Look—number three is already checked off! Not bad for a Saturday, right?"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She leans her head lightly against my shoulder as the last rim of orange sun dips below the water. My arm rests steadily around her, memorizing the exact temperature of the sea breeze and the quiet rhythm of her laughter."
+		},
+		{
+			"label": "ch6_mamak_gathering",
+			"type": "line",
+			"bg": "mamak_restaurant",
+			"bgm": "campus_day",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" },
+				"center": { "id": "aisyah", "expression": "happy", "anim": "fade_in" },
+				"right": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "That evening, we meet everyone at the bright, bustling mamak restaurant near campus. Steel tables clatter under the warm fluorescent tubes, ceiling fans whirr overhead, and the air smells gloriously of crispy roti tisu, tandoori chicken, and teh tarik."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Behold! The tallest roti tisu in Melaka! Nobody breathe near it or the whole architectural marvel collapses onto Hakim's lap!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "hakim", "expression": "happy", "anim": "fade_in" }
+			},
+			"speaker": "hakim",
+			"text": "Don't jinx my shirt, Daniel! Hey, Aisyah—good to see you out with the whole crew tonight! We saved you the spot right under the fan."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "big_smile", "anim": "slide_in" }
+			},
+			"speaker": "farah",
+			"text": "WAIT—before anyone snaps the roti tisu in half, let me get a group shot!! Aisyah, {player_name}, scoot closer—yes, PERFECT!"
+		},
+		{
+			"type": "line",
+			"sfx": "camera_shutter",
+			"characters": {
+				"center": { "id": "aisyah", "expression": "laughing" }
+			},
+			"speaker": "narrator",
+			"text": "The camera shutter clicks sharply over the clinking of glass tumblers. In the middle of Daniel yelling over football scores, Mira lecturing Farah about lens caps, and Hakim tearing strips of crisp roti, Aisyah laughs with her whole face—completely, unmistakably happy."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "fade_out" },
+				"center": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Under the table, her fingers find mine for a quiet second and give a soft squeeze. Nobody else at the table notices—nobody looks at her with worry or pity—just ordinary university friends arguing over who gets the last piece of ayam goreng."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Thank you for tonight, {player_name}. Everything feels so bright right now... I wish I could bottle this exact hour and keep it forever."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Looking at her warm smile under the loud neon lights of the mamak, I silently vow to remember every single detail of this night—the laughter, the warm tea, and the exact way her eyes crinkled when she wasn't afraid of tomorrow."
+		}
+	]
+}

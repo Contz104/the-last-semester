@@ -1,0 +1,410 @@
+{
+	"id": "aisyah_ch4",
+	"title": "Chapter 4 — A Fragile Routine",
+	"route": "aisyah",
+	"next_chapter": "aisyah_ch5",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "aisyah",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "AISYAH ROUTE — THE MEANING OF TIME",
+			"title": "Chapter 4 — A Fragile Routine",
+			"subtitle": "Nasi Lemak, Melaka Streets & An Honest Heart",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "cafeteria_morning",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "aisyah", "expression": "happy", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "For the next ten days, the clouds stay high and bright, and Aisyah seems genuinely rested again. Without either of us ever scheduling it formally, our days weave together into the gentlest routine I've ever known."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Good morning! I beat the eight-fifteen queue and rescued the last two packets of warm nasi lemak with extra ikan bilis. Also, I told the uncle 'less sweet' for your teh tarik—did I remember right?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Spot on. At this rate I'm going to forget how to function on mornings without you."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "aisyah",
+			"text": "Hey—you can't drop lines like that before I've even had my first sip of tea! My heart isn't awake yet."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_flag_patient_trust" },
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Ever since that rainy afternoon behind the Main Academic Building, something unspoken has softened between us. She doesn't flinch when our hands brush over a notebook anymore, and her laughter comes easier—unhurried and real."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_flag_pressed_early" },
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Even after the tense moment behind the Main Academic Building, Aisyah didn't pull away. If anything, she seems quietly relieved that I kept my word and stopped hovering—letting our ordinary days simply breathe."
+		},
+		{
+			"type": "line",
+			"bg": "melaka_town_street",
+			"bgm": "aisyah",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "On Sunday afternoon, we take the local bus into Melaka town. Pastel heritage shophouses glow in the bright tropical sun, red lanterns sway lazily above the narrow streets, and the sweet roasted scent of gula melaka cendol drifts from a corner stall."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Ooh, look at the tiny hand-painted ceramic cups in that shop window! And the kuih nyonya stall is still open—if we don't split a box of kuih seri muka right now, I'm revoking your Melaka residency!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "You're taking this tour-guide role very seriously. Alright—two bowls of cendol and a box of kuih, my treat."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "laughing" }
+			},
+			"speaker": "aisyah",
+			"text": "Wait, let's split it! You're a Computer Science student surviving on scholarship coffee, not a secret millionaire!"
+		},
+		{
+			"type": "line",
+			"sfx": "camera_shutter",
+			"characters": {
+				"center": { "id": "farah", "expression": "excited", "anim": "slide_in" }
+			},
+			"speaker": "farah",
+			"text": "AHA!! Caught in glorious 4K!! Don't move—that sunlight hitting the red shutters behind you two is literally illegal levels of photogenic!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "embarrassed" },
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "aiman",
+			"text": "Farah?! Do you just materialize whenever two people try to eat cendol in peace?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "farah", "expression": "playful" }
+			},
+			"speaker": "farah",
+			"text": "I'm shooting heritage street portraits for my assignment! Wait—let me look at the preview... oh, Aisyah, your smile in this frame is SO warm! I'll send you both the raw photo tonight—no charge, consider it an investment in campus romance!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "exit": "slide_out" },
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "narrator",
+			"text": "With a cheerful wave and another mischievous grin, Farah disappears down the street toward the riverfront before either of us can protest. Aisyah covers her warm cheeks with both palms, laughing softly."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Well... I guess the whole Mass Communication faculty will think we're on a very official date now."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Would that be such a terrible rumour?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "...Not even a little bit."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "aisyah",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "By the time our bus rolls back through the university gates, the late afternoon sky has deepened into warm honey and rose. We still have an hour before night settles over the lake."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_opt_evening_walk",
+			"prompt": "Golden evening light stretches across the quiet lakeside boardwalk.",
+			"choices": [
+				{
+					"id": "take_lakeside_walk",
+					"text": "[Optional Scene] Take the slow loop around the university lake and ask Aisyah about her childhood memories back in Muar.",
+					"affection": { "aisyah": 3 },
+					"set_flags": { "aisyah_flag_evening_walk": true, "aisyah_flag_childhood_memories": true },
+					"jump_label": "ch4_opt_walk_start"
+				},
+				{
+					"id": "sit_at_pavilion",
+					"text": "Sit together on the wooden lakeside bench and watch the sunset colours fade over the water.",
+					"affection": { "aisyah": 1 },
+					"jump_label": "ch4_twilight_talk"
+				}
+			]
+		},
+		{
+			"label": "ch4_opt_walk_start",
+			"type": "line",
+			"cg": "cg_aisyah_04_evening",
+			"bgm": "aisyah",
+			"bgm_fade": 1.5,
+			"speaker": "narrator",
+			"text": "We follow the curved wooden walkway beneath the overhanging rain trees. Dragonflies skim the amber surface of the lake, and for several quiet minutes the only sounds are our slow footsteps and a warm evening breeze rustling the leaves."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "You mentioned your grandmother's baking back at the café. Did you grow up helping her in the kitchen?"
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Every single school holiday! Her kitchen in Muar had green patterned tiles and a ceiling fan that clicked once per rotation. Because I wasn't allowed to run around in the midday sun with my cousins when I was little, Nenek always set a wooden stool beside her counter for me."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "She taught me how to knot pandan leaves so the fragrance wouldn't turn bitter, how to tell when butter was soft just by pressing a thumb into it, and how to plant leftover mint stems in old Milo tins behind the veranda."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "She sounds like an extraordinary woman. I can see where you got your warmth from."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "She used to tell me, 'Aisyah, you don't measure a good life by how loud it is. You measure it by how gently you held the days you were given.' I didn't really understand what she meant when I was nine. Lately... I think about it almost every day."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "She pulls the cream 'Small Good Things' notebook out briefly as we reach the lakeside railing, resting it against the warm timber to jot down today's date: 'Cendol in Melaka town, Farah's surprise photo, and walking slowly by the lake.'"
+		},
+		{
+			"label": "ch4_twilight_talk",
+			"type": "line",
+			"bg": "university_lake_night",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Dusk gives way to deep tropical indigo. Warm golden lamps blink awake along the lakeside railing, sending long shimmering ribbons across the water."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Hey, {player_name}... can I ask you something? When you imagine five years from now—after you graduate from Universiti Seri Angkasa—what does a normal Tuesday look like for you?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Honestly? Nothing huge. Building software that actually helps real people instead of just burning investor money. A quiet apartment with too many bookshelves, decent kopi o in the morning, and still keeping in touch with Daniel and everyone here."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "What about you, Aisyah? Five years from now—paediatrics ward? A quiet community clinic near the coast? Or secretly opening a pandan bakery on weekends?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Aisyah looks down at the shimmering dark water. A hush stretches across the railing—long enough that I can hear the crickets singing beneath the rain trees."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "...I think I'd love a tiny sunlit clinic with rosemary pots by the window, and a tin of cookies on the counter for nervous kids. Even just imagining it makes me smile."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "'Even just imagining it.' She didn't say 'when I open it.' She didn't say 'in five years I'll be there.' The phrasing hangs softly in the warm night air, gentle and aching."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "You know what's funny? Before this semester, I was convinced university was just something I had to get through quietly—attend classes, pass exams, smile politely, don't ask too much of anyone. Then you transferred here and stole my quiet library corner."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "aisyah",
+			"text": "And suddenly even Tuesday afternoons feel like something I want to slow down and keep."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "My heart beats steadier, louder in the warm quiet. I've never been good at grand speeches or dramatic confessions—I spent most of my life keeping everyone at arm's length. Yet standing beside Aisyah under the lakeside lamps, every hesitation simply falls away."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_ch4_confession_moment",
+			"prompt": "Aisyah's hand rests gently on the wooden railing inches from yours.",
+			"choices": [
+				{
+					"id": "hold_hand_confess",
+					"text": "Rest your hand gently over hers and tell her honestly: \"I've fallen for you, Aisyah. I want to spend these days with you—not just as study partners.\"",
+					"affection": { "aisyah": 4 },
+					"set_flags": { "aisyah_couple_confirmed": true, "aisyah_confession_direct": true },
+					"jump_label": "ch4_confess_direct"
+				},
+				{
+					"id": "gentle_confess",
+					"text": "\"I'm terrible with big words, Aisyah—but every ordinary day since I met you has mattered more because you were in it. I really like you.\"",
+					"affection": { "aisyah": 3 },
+					"set_flags": { "aisyah_couple_confirmed": true, "aisyah_confession_gentle": true },
+					"jump_label": "ch4_confess_gentle"
+				}
+			]
+		},
+		{
+			"label": "ch4_confess_direct",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "When my fingers settle gently over hers, I notice how unexpectedly cool her hands are despite the warm Melaka evening. She doesn't pull back—instead, her fingers curl softly around mine."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "aisyah",
+			"text": "{player_name}... are you really sure? I mean—I'm not always easy to keep up with, and sometimes I'm quieter than I mean to be..."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I'm sure. I don't need effortless—I just want you."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_confess_reply"
+		},
+		{
+			"label": "ch4_confess_gentle",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "embarrassed" },
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "narrator",
+			"text": "Her eyes brighten under the golden lamp glow, a tiny laugh catching softly in her throat as she reaches over and links her cool fingers gently with mine."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "For someone who claims he's terrible with words, {player_name}, that might be the sweetest thing anyone has ever said to me."
+		},
+		{
+			"label": "ch4_confess_reply",
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "I like you too, {player_name}. So much that it scared me a little to admit it out loud."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "worried" }
+			},
+			"speaker": "narrator",
+			"text": "For a fleeting second, happiness and a quiet, unspoken fear cross her face at the exact same time. She squeezes my hand once—firmly, as if memorizing the warmth—before leaning her forehead briefly against my shoulder."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "...There's something important I need to tell you soon, {player_name}. Not tonight—tonight I just want to hold your hand and walk back slowly under the lights. Promise you'll still listen when I'm ready?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "I promise, Aisyah. Whenever you're ready."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We walk the whole way back from the lake with our fingers intertwined, neither of us rushing the quiet steps. I feel happier than I've felt in years—even as a faint, quiet chill lingers at the edge of my chest, wondering what truth waits just beyond the horizon."
+		}
+	]
+}

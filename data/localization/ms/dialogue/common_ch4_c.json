@@ -1,0 +1,58 @@
+{
+	"title": "Bab 4 (Bahagian III) — Senja Keemasan & Buku Pinjaman",
+	"entries": {
+		"0": {
+			"text": "Hujung minggu tiba bersama langit Melaka yang cerah dan bayu laut yang nyaman. Sebelum minggu midterm menelan seluruh jadual, masih sempat lagi untuk satu petang yang santai."
+		},
+		"1": {
+			"prompt": "Mana kau nak luangkan petang hujung minggu yang santai ni?",
+			"choices": {
+				"beach_farah": "[Acara Pilihan] Ikut Farah dan Mira ke pantai Melaka untuk shoot gambar senja dan jalan-jalan cari makan.",
+				"book_sofia": "[Acara Pilihan] Jumpa Sofia di Bangunan Akademik Lama untuk pinjam novel yang dia syorkan.",
+				"skip_ch4c_rest": "Tak nak buat mana-mana — duduk santai di bilik asrama petang hujung minggu ni."
+			}
+		},
+		"2": {
+			"text": "TENGOK MATAHARI TERBENAM ATAS SELAT TU!! Mira, {player_name}, jujur je lah—beli coconut shake lepas tu drive ke pantai ni idea hujung minggu paling mantap dalam sejarah, kan?!"
+		},
+		"3": {
+			"text": "Saya akui—angin laut memang jauh lebih seronok daripada tenung slaid kuliah. Cuma jangan sampai kamera awak terjun masuk air pasang gara-gara kejar pantulan cahaya sudah."
+		},
+		"4": {
+			"text": "Sementara Mira berjalan ke gerai tepi jalan membeli keropok lekor panas, Farah menurunkan kameranya lalu merenung ombak jingga yang beralun lembut melepasi deretan pokok ru."
+		},
+		"5": {
+			"text": "Tahu tak apa yang saya suka bila tangkap gambar tempat macam ni, {player_name}? Walaupun nanti masing-masing dah pindah atau habis belajar, sekeping gambar tu jadi bukti yang kita betul-betul pernah ada kat sini—ketawa sama-sama, makan jajan tepi jalan, tengok matahari terbenam yang sama."
+		},
+		"6": {
+			"text": "Kalau macam tu, teruskan je lah tangkap gambar, Farah. Kena ada seseorang yang pastikan kita tak lupa."
+		},
+		"7": {
+			"text": "Janji! Haa berdiri elok-elok kat situ—satu gambar senja khas untuk budak Sains Komputer paling tenang kat Melaka!"
+		},
+		"9": {
+			"text": "Ini dia—naskhah yang penuh dengan catatan saya. Amaran awal: saya memang suka gariskan ayat-ayat yang terlalu jujur sampai buat orang rasa tak senang duduk."
+		},
+		"10": {
+			"text": "Dia menghulurkan sebuah novel yang sudah sedikit lusuh di tepinya. Ketika senja kian melabuhkan tirai, kami beriringan melangkah santai dari gerbang bangunan lama yang dimamah usia menuju ke pelantar kayu yang sunyi di tepi tasik universiti."
+		},
+		"11": {
+			"text": "Boleh saya tanya sesuatu yang agak berfalsafah sikit, {player_name}? Pada pandangan awak, kenangan tu milik orang yang melaluinya—atau milik orang yang tinggal dan terus mengingatinya?"
+		},
+		"12": {
+			"text": "...Kedua-duanya, agaknya. Kita lalui sesuatu detik tu untuk diri sendiri dulu, tapi orang yang berkongsi masa tu dengan kita akhirnya terus membawa sebahagian daripada diri kita—walaupun lepas kita dah melangkah keluar dari bilik."
+		},
+		"13": {
+			"text": "Membawa sebahagian daripada diri seseorang... Jawapan awak tu jauh lebih lembut daripada kebanyakan buku teks psikologi. Terima kasih sebab sudi teman saya berjalan malam ni, {player_name}."
+		},
+		"14": {
+			"text": "Menjelang malam Ahad, ketenangan sebelum ribut pun berakhir—minggu exam midterm sudah pun menanti di depan mata."
+		},
+		"16": {
+			"text": "Daripada keluar, aku pilih untuk duduk di Bilik 304 dengan secawan Milo sambil ulang kaji nota kuliah ketika angin petang bertiup masuk melalui tingkap nako."
+		},
+		"17": {
+			"text": "Menjelang malam Ahad, ketenangan sebelum ribut pun berakhir—tarikh akhir pertengahan semester sedang menunggu di depan mata."
+		}
+	}
+}

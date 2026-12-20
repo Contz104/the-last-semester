@@ -1,0 +1,72 @@
+{
+	"title": "Bab 3 — Memahami Orang Lain",
+	"entries": {
+		"0": {
+			"overline": "LALUAN SOFIA — INSAN YANG TIADA SIAPA BENAR-BENAR KENALI",
+			"title": "Bab 3 — Memahami Orang Lain",
+			"subtitle": "Sudut Kayu Redup, Nasihat Tenang & Cermin Pendengar"
+		},
+		"1": {
+			"text": "Petang Khamis di Kafeteria Pelajar, Daniel tersandar lesu penuh drama di hadapan sepinggan mi goreng yang belum terusik — merungut lantang sama ada dia mampu lulus ujian praktikal Pangkalan Data tidak lama lagi, sambil berpura-pura bergurau mahu berhenti belajar dan membuka gerai burger."
+		},
+		"2": {
+			"text": "Seriuslah, mungkin jadi usahawan burger Ramly memang jalan hidup sebenar aku, {player_name}. Tak ada SQL join, cuma bawang dengan mentega!"
+		},
+		"3": {
+			"text": "Awak bukannya takutkan SQL join pun, Daniel. Awak takut mengecewakan mak ayah awak lepas mereka bantu belikan laptop baharu awak semester lepas — jadi bergurau buat tekanan tu rasa lebih ringan sikit."
+		},
+		"4": {
+			"text": "...Wah. Kejap — macam mana pula senior Psikologi boleh baca seluruh otak saya dalam empat saat tepat?! Ini dah macam ilmu sihir, Sofia!"
+		},
+		"5": {
+			"text": "Bukan sihir — cuma dengar apa yang awak ulang dua kali tadi. Pecahkan ulang kaji kepada dua bab pendek malam ni, jangan renung seluruh silibus sekali gus. Awak boleh buat, Daniel."
+		},
+		"6": {
+			"text": "Kelihatan jauh lebih lega, Daniel mengucapkan terima kasih dengan ikhlas lalu melangkah menuju makmal komputer dengan semangat baharu. Memerhatikan betapa mudahnya Sofia meredakan keresahan rakan sebilikku — sama seperti cara dia menenangkan seorang pelajar tahun pertama yang menangis di luar blok psikologi awal minggu ini — aku berjalan di sisinya kembali ke koridor berkayu di Fakulti Psikologi."
+		},
+		"7": {
+			"text": "Cahaya matahari petang menyinari ruang belajar berkayu yang berderet di sepanjang koridor Fakulti Psikologi. Sofia berhenti di sudut sunyi kegemarannya, menyusun fail tesisnya dengan kemas di sebelah pasu pokok monstera."
+		},
+		"8": {
+			"prompt": "Sofia meletakkan failnya di atas meja kayu di sudut itu sambil menoleh ke arah kau.",
+			"choices": {
+				"discuss_psych_ambition": "[Adegan Pilihan] Duduk di sudut sunyi Fakulti Psikologi dan tanya apa yang mendorongnya mempelajari tingkah laku manusia — serta impiannya selepas tamat pengajian.",
+				"ask_about_sofia_directly": "Langkau perbualan akademik dan tanya terus mengapa dia selalu memberi perhatian pada perasaan orang lain sambil menyembunyikan perasaannya sendiri."
+			}
+		},
+		"9": {
+			"text": "Ramai sangka saya pilih Psikologi sebab saya suka menganalisis orang dari jarak selamat. Sebenarnya... semuanya bermula sebab saya membesar dalam rumah yang tiada siapa pernah berani menamakan apa yang mereka rasa. Semuanya sopan, terkawal, dan dipendam saja."
+		},
+		"10": {
+			"text": "Kalau saya boleh bina masa depan sendiri yang bebas sepenuhnya daripada jangkaan sesiapa, saya teringin jadi kaunselor komuniti untuk pelajar universiti dan anak muda — sebuah bilik berdinding kayu yang nyaman, teh kamomil, dan tanpa sebarang penghakiman, tempat orang tak perlu berpura-pura sempurna semata-mata untuk rasa layak disayangi."
+		},
+		"11": {
+			"text": "Awak pasti akan jadi luar biasa dalam bidang tu, Sofia. Jujurnya, separuh pelajar di kampus ni pun memang dah datang mencari awak demi ketenangan yang sama."
+		},
+		"12": {
+			"text": "Cahaya matahari beralih perlahan melintasi jubin lantai yang berkilat. Sesuatu yang senyap namun berterusan telah bermain di fikiranku sepanjang minggu — melihat Sofia mendengar dengan penuh sabar luahan Daniel, junior, dan rakan sekelas, sedangkan hidup peribadinya sendiri kekal terkunci di balik kesopanan yang tiada cela."
+		},
+		"13": {
+			"prompt": "Sofia membalas pandangan kau dengan tenang, seolah-olah dapat mengesan ada satu soalan yang sudah lama menanti di hujung lidah kau.",
+			"choices": {
+				"ask_who_listens_to_her": "\"Awak faham semua orang di sekeliling awak dengan begitu mudah, Sofia. Boleh saya tanya satu soalan jujur — siapa sebenarnya yang mendengar luahan awak?\"",
+				"keep_analytical": "\"Tak penat ke jadi ahli terapi tak rasmi untuk semua orang? Awak patut kenakan bayaran rundingan pada Daniel tu.\""
+			}
+		},
+		"14": {
+			"text": "Untuk tiga saat yang hening, pelajar tahun akhir Psikologi yang sentiasa tenang itu tidak mempunyai jawapan yang siap tersedia. Jari-jarinya menggenggam tulang jurnal kulit coklatnya sedikit lebih erat, hampir tidak ketara."
+		},
+		"15": {
+			"text": "...Dah bertahun-tahun tiada siapa pernah tanya saya soalan tu, {player_name}. Selalunya orang cuma berterima kasih sebab saya 'begitu kuat dan matang', lepas tu berlalu begitu saja."
+		},
+		"16": {
+			"text": "Mungkin... mungkin saya masih belajar bagaimana nak izinkan seseorang mendengar cerita saya, tanpa segera mengalihkan tumpuan semula kepada mereka."
+		},
+		"18": {
+			"text": "Haha, mungkin boleh bayar dengan baucar kopi ais. Mendengar orang lain sebenarnya bahagian yang mudah, {player_name} — bercerita dengan jujur tentang diri sendiri yang saya masih lemah."
+		},
+		"19": {
+			"text": "Ketika kami berpisah di kaki tangga Fakulti Psikologi, dia berhenti setengah saat lebih lama daripada biasa — seolah-olah sedang menimbang berapa banyak halaman daripada kisahnya sendiri yang berani dibiarkan dibaca oleh orang lain."
+		}
+	}
+}

@@ -1,0 +1,100 @@
+{
+	"id": "common_neutral_ending",
+	"title": "Common Route — An Ordinary Semester",
+	"route": "neutral",
+	"next_chapter": "",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "main_menu",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "COMMON ROUTE CONCLUSION",
+			"title": "An Ordinary Semester",
+			"subtitle": "Quiet Days & Unspoken Paths",
+			"duration": 3.0
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_afternoon",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "The second half of the semester passes at Universiti Seri Angkasa much like the first—quietly, steadily, and without sudden turns. Morning lectures blend into afternoon labs, and before anyone realizes it, final exams are already behind us."
+		},
+		{
+			"type": "line",
+			"bg": "cafeteria_evening",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"center": { "id": "hakim", "expression": "happy", "anim": "fade_in" },
+				"right": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "daniel",
+			"text": "Last paper done, grades pending, and we didn't fail a single lab! Admit it, {player_name}—transferring to Melaka worked out pretty well, didn't it?"
+		},
+		{
+			"type": "line",
+			"speaker": "hakim",
+			"text": "Wait until next semester, you two. Same campus, fresh clubs, new assignments—and hopefully fewer last-minute printers jamming on showcase morning."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "mira", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "mira",
+			"text": "Have a good semester break, {player_name}. Catch some real rest before everything starts up again."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Walking alone past the university lake as the warm Melaka sunset fades into amber, I pass the familiar corners of campus—the library windows, the computing lab stairs, the old academic wing, the lantern boardwalk."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Aisyah, Nadia, Farah, and Sofia each wave warmly whenever our paths cross between buildings, friendly and polite as ever. Yet each of them carries a deeper story I never quite stepped close enough to share."
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Back in Room 304, I pack my bag for the semester break. When I first arrived at Universiti Seri Angkasa, all I asked for was a peaceful, ordinary degree—and that is exactly what I kept."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Still, looking out over the quiet campus lights one last time, I can't help wondering how different this semester might have been if I had reached out just a little closer to someone."
+		},
+		{
+			"type": "ending",
+			"ending_id": "neutral_conclusion",
+			"record_ending": false,
+			"is_neutral": true,
+			"title": "An Ordinary Semester",
+			"theme": "Common Route — Neutral Conclusion",
+			"quote": "You kept the quiet university life you asked for—yet deeper stories remain waiting if you choose to reach out on another playthrough."
+		}
+	]
+}

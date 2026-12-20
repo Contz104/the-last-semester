@@ -1,0 +1,189 @@
+{
+	"id": "aisyah_epilogue",
+	"title": "Epilogue — After the Flowers Fade",
+	"route": "aisyah",
+	"next_chapter": "",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "epilogue",
+			"bgm_fade": 2.2,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "AISYAH ROUTE — EPILOGUE",
+			"title": "After the Flowers Fade",
+			"subtitle": "Six Months Later — Universiti Seri Angkasa",
+			"duration": 3.4
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_morning",
+			"bgm": "epilogue",
+			"bgm_fade": 2.0,
+			"ambient": "campus",
+			"ambient_fade": 1.8,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Six months later, a new semester opens at Universiti Seri Angkasa. Fresh first-year students drag oversized suitcases past the glass entrance archway, squinting at campus maps in the bright Melaka morning sun."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Time doesn't erase an absence—anyone who tells you grief disappears in half a year is lying. There are still afternoons when I glance up from my laptop expecting to see pastel flashcards stacked across from me, and for two quiet seconds my chest still aches."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Yet the days didn't turn grey. Somehow, step by steady step, the warmth she left behind stayed louder than the emptiness."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_medicine",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Before my nine o'clock software engineering lecture, I take my usual morning detour across the bright white corridor of the Faculty of Medicine. Along the sunlit brick ledge, the potted mint, pandan, and rosemary sit vibrant and lush—the rosemary now standing tall in a larger terracotta pot I repotted last month."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_flag_herb_caretaker" },
+			"speaker": "narrator",
+			"text": "I lift the little green watering can from beneath the bench and pour gently around the mint roots, leaving the rosemary soil light and airy just the way she taught me. 'Rosemary likes dry feet, mint drinks like Daniel after futsal.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "A couple of new first-year medical students smile as they walk past the flourishing herbs. None of them know who planted this corner—yet every morning, her patience is still quietly blooming in the sunlight."
+		},
+		{
+			"type": "line",
+			"bg": "main_academic_building_morning",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "daniel",
+			"text": "Oi, {player_name}! Hold up—is that what I think it is sticking out of your backpack?!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Keep your voice down, Daniel. It's a test batch—I used Aisyah's laminated card at the community café yesterday morning. Fair warning, the edges got slightly darker than hers."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_cookie_stars" },
+			"characters": {
+				"right": { "id": "daniel", "expression": "laughing" }
+			},
+			"speaker": "daniel",
+			"text": "Wait—did you actually shape one into a lopsided starfish?! Haha—man, let me try one... whoa. Hold on. These are legitimately good, bro! Crisp outside, warm gula melaka inside!"
+		},
+		{
+			"type": "line",
+			"condition": { "forbid_flag": "aisyah_cookie_stars" },
+			"characters": {
+				"right": { "id": "daniel", "expression": "happy" }
+			},
+			"speaker": "daniel",
+			"text": "Whoa—crisp edge, melted gula melaka right in the centre! Dude, you actually nailed the pandan butter cookies! Save a couple for Mira and Farah after class!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "smiling" }
+			},
+			"speaker": "daniel",
+			"text": "You're doing good, {player_name}. Really. She'd be grinning ear to ear watching you hand out homemade cookies before an eight-thirty class."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "She'd probably still tease me for weighing the flour to the exact gram. Come on—let's grab coffee before Dr. Nadia locks the lecture doors."
+		},
+		{
+			"type": "line",
+			"bg": "library_afternoon",
+			"bgm": "epilogue",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "That afternoon, once my lectures wrap up, I carry my laptop up to the third oak table beside the tall windows of the Central Library. Golden tropical sunlight spills across the warm wood, illuminating the quiet aisle."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Before opening a single code editor, I draw Aisyah's small cream-bound 'Small Good Things' notebook from my coat pocket and turn gently to the last entry she ever wrote—the page she asked me to save for a day when I needed to remember her."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her neat, rounded handwriting fills the quiet lined paper in soft brown ink:"
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "'To {player_name} — If you are reading this, I hope the Melaka sun is warm today and you remembered to drink water. Thank you for sitting across from me by the window, for walking slowly beside me in the rain, and for letting me be completely ordinary with you.'"
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "'Don't be sad for the pages I didn't reach. Every single day we shared was full to the brim. Keep looking for the small good things—they are still waiting for you everywhere.'"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "A warm tear slips quietly onto my wrist, followed immediately by a soft, steady breath. I wipe it away, turn carefully to the next clean page, uncap my pen, and write today's date in the top margin."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_promise_keep_writing" },
+			"speaker": "narrator",
+			"text": "'First day of the new semester. The courtyard rosemary grew tall enough for a bigger pot. Baked pandan butter cookies without setting off the smoke alarm—Daniel approved. Keeping our promise, one page at a time.'"
+		},
+		{
+			"type": "line",
+			"condition": { "forbid_flag": "aisyah_promise_keep_writing" },
+			"speaker": "narrator",
+			"text": "'First day of the new semester. The courtyard rosemary is thriving in the morning sun. Shared homemade pandan cookies with Daniel before class. Living every ordinary day properly—just as I promised you by the lake.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I close the cream notebook gently and look out the tall library window toward the swaying rain trees and the shimmering edge of the university lake."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The flowers fade, the semesters move on, and time refuses to pause for anyone. Yet sometimes, the smallest moments become the memories we treasure the most—and as long as I carry them forward, none of our days will ever truly be lost."
+		},
+		{
+			"type": "ending",
+			"ending_id": "the_last_promise",
+			"title": "The Last Promise",
+			"subtitle": "Aisyah Route Complete — The Meaning of Time"
+		}
+	]
+}

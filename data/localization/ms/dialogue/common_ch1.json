@@ -1,0 +1,153 @@
+{
+	"title": "Bab 1 — Rutin Baharu",
+	"entries": {
+		"0": {
+			"overline": "LALUAN UMUM",
+			"title": "Bab 1 — Rutin Baharu",
+			"subtitle": "Kelas Pukul Lapan & Bertahan Dengan Teh Tarik"
+		},
+		"1": {
+			"text": "BRO! Bangun! Dah pukul 7:42, Dr. Nadia Rahman kunci pintu auditorium tepat pukul 8:01!"
+		},
+		"2": {
+			"text": "Aku dah bangun dari pukul tujuh lagi, Daniel. Kau yang tekan snooze empat kali."
+		},
+		"3": {
+			"text": "Hal kecil je tu, {player_name}, hal kecil! Capai lanyard kau—kalau kita jalan laju lintas tasik, sempat lagi tiga puluh saat nak buat-buat tenang macam tak berlari tadi!"
+		},
+		"4": {
+			"text": "Menjelang hujung minggu pertama aku di Universiti Seri Angkasa, jadual baharu aku dah mula ikut rentak tetap: Algoritma pukul 8 pagi, Sistem Pangkalan Data pukul 10 pagi, makmal sebelah petang, dan cuba sedaya upaya tak terlelap lepas makan tengah hari."
+		},
+		"5": {
+			"text": "Cahaya matahari pagi menyinari laluan berbumbung sambil para pelajar berpusu-pusu ke auditorium utama, memegang cawan kopi ais dan menatap slaid kuliah saat akhir."
+		},
+		"6": {
+			"text": "Selamat pagi semua. Sila tutup tab mesej masing-masing—ya, termasuk yang di barisan belakang—dan tumpukan perhatian pada slaid empat belas."
+		},
+		"7": {
+			"text": "Dr. Nadia Rahman berdiri tenang di podium kayu. Kuliahnya padat, mencabar, dan langsung tak meleret—walaupun separuh dewan terus duduk tegak sebaik cermin matanya memantulkan cahaya lampu."
+		},
+		"8": {
+			"text": "Sebelum kita beralih kepada dynamic programming: jika kita optimumkan lintasan pokok rekursif ini dengan memoization, apakah yang berlaku kepada time complexity kes terburuk—dan yang lebih penting, kos ruang memorinya?"
+		},
+		"9": {
+			"text": "Suasana terus senyap di kalangan tiga ratus pelajar Sains Komputer. Dua baris di hadapan, tangan Nadia mula terangkat separuh—dan pandangan Dr. Nadia Rahman terhenti tepat pada barisan kami."
+		},
+		"10": {
+			"text": "{player_name}, memandangkan awak baru bertukar masuk ke program kami, sudi jelaskan trade-off antara kedua-duanya?"
+		},
+		"11": {
+			"prompt": "Macam mana kau nak jawab soalan Dr. Nadia Rahman?",
+			"choices": {
+				"answer_cleanly": "Huraikan dengan jelas penurunan masa kepada O(n) dan kos memori O(n).",
+				"pass_concise": "Beri jawapan ringkas ikut buku teks supaya tumpuan cepat beralih.",
+				"mutter_daniel": "Bisik kat Daniel yang kau tak daftar untuk kuiz mengejut pagi-pagi, lepas tu baru jawab."
+			}
+		},
+		"12": {
+			"text": "Memoization menurunkan cabang eksponen kepada masa linear—O(n)—asalkan submasalahnya bertindih, dengan kos ruang tambahan O(n) untuk cache dan call stack rekursi."
+		},
+		"13": {
+			"text": "Tepat dan tersusun penjelasannya. Terima kasih, {player_name}."
+		},
+		"14": {
+			"text": "Dua baris di hadapan, Nadia menoleh ke belakang sekilas—senyuman sinis yang nipis terukir di hujung bibirnya."
+		},
+		"15": {
+			"text": "Boleh tahan juga, budak transfer. Mungkin awak memang mampu ikut rentak semester ni."
+		},
+		"17": {
+			"text": "Masa turun daripada eksponen ke linear, dan penggunaan ruang meningkat secara linear untuk simpan hasil yang dah dikira."
+		},
+		"18": {
+			"text": "Betul, cuma lain kali sebutkan call stack juga. Mari kita teruskan."
+		},
+		"20": {
+			"text": "Psst—nasib baik kau bukan aku, bro, otak aku tengah loading lagi ni!"
+		},
+		"21": {
+			"text": "Sambil menahan keluhan, aku terus menyebut jawapan complexity tu sementara Daniel mengangkat ibu jari senyap-senyap di bawah meja."
+		},
+		"22": {
+			"text": "Menjelang 12:30 tengah hari, kafeteria pelajar sampai ke kemuncak huru-hara waktu makan tengah hari—dulang berlaga, kipas siling berpusing ligat melawan bahang, dan pelajar sibuk mencari meja kosong di tempat teduh."
+		},
+		"23": {
+			"text": "Okey, {player_name}, saksikan menu paling berbaloi kat kampus ni: nasi putih, ayam masak merah, sayur kobis, dengan teh o ais limau—semuanya bawah sembilan ringgit!"
+		},
+		"24": {
+			"text": "Tak kisah kan kalau saya tumpang duduk? Hei, {player_name}, boleh tahan lagi minggu pertama kelas penuh?"
+		},
+		"25": {
+			"text": "Bertahan tu, ya. Nak cergas pukul lapan pagi tu masih dalam pertimbangan."
+		},
+		"26": {
+			"text": "Biasalah hidup Tahun 2. Tunggu masuk Minggu 6 nanti—separuh kafeteria makan nasi lemak sebelah tangan, sebelah lagi menaip laporan makmal."
+		},
+		"27": {
+			"text": "Di seberang laman, aku ternampak Aisyah membawa dulang air bersama satu tin kecil kuih dekat Gerai 5, sementara dua meja dari situ Farah rancak mengacah kameranya ke arah Mira di depan sepinggan mee goreng."
+		},
+		"28": {
+			"prompt": "Lepas ambil air, kau nak borak dengan siapa waktu rehat tengah hari ni?",
+			"choices": {
+				"help_aisyah": "Pergi tolong Aisyah angkat dulang dan tin kuihnya ke meja yang teduh.",
+				"chat_farah": "Singgah meja Farah dan Mira tengok apa pula yang Farah tangkap gambar kali ni.",
+				"stay_bros": "Duduk dengan Daniel dan Hakim bertukar tip hidup kampus serta sembang pasal game."
+			}
+		},
+		"29": {
+			"text": "Eh! {player_name}! Terima kasih banyak—malam tadi saya terlampau banyak buat mufin pandan, jadi saya bawa untuk kawan-kawan makmal. Nah, ambillah satu!"
+		},
+		"30": {
+			"text": "Awak betul-betul sempat buat kek sebelum kelas pagi? Hebat juga tu."
+		},
+		"31": {
+			"text": "Buat pastri ni buat fikiran saya tenang lepas semalaman hafal istilah anatomi. Beritahu saya kalau manis sangat, ya?"
+		},
+		"33": {
+			"text": "{player_name}! Tengok ni—saya tengah buat siri foto mini bertajuk 'Kehidupan Rahsia Mee Goreng Kampus'! Cakap kat Mira pencahayaan dekat ni satu seni!"
+		},
+		"34": {
+			"text": "Cakap kat dia mee tu dah nak sejuk sebab sepuluh minit dia sibuk laraskan aperture kamera."
+		},
+		"35": {
+			"text": "Jujurnya, komposisi tu memang cantik—tapi Mira betul juga, biar mee goreng sampai sejuk tu memang satu jenayah kampus."
+		},
+		"36": {
+			"text": "Mana aci! Dua lawan satu! Baiklah, saya makan—tapi lepas SATU lagi gambar!"
+		},
+		"38": {
+			"text": "Tengok tu, Hakim? Kan aku dah cakap {player_name} tahu mana yang penting. Sekarang terangkan kat dia printer kampus mana yang betul-betul elok waktu minggu assignment!"
+		},
+		"39": {
+			"text": "Jangan sekali-kali percaya printer library tingkat bawah hari Isnin. Terus je pergi kedai serbaneka—mahal sepuluh sen, tapi jimat tiga puluh minit sakit hati."
+		},
+		"40": {
+			"text": "Malam itu, Daniel berkeras kata minggu pertama universiti di Malaysia tak rasmi lengkap tanpa supper di kedai mamak simpang betul-betul luar pagar."
+		},
+		"41": {
+			"text": "Lampu kalimantang terang menyala di atas deretan meja keluli tahan karat dan kerusi plastik berwarna-warni yang melimpah sampai ke kaki lima. Bunyi berirama penebar roti canai kedengaran dari arah kaunter."
+		},
+		"42": {
+			"text": "Satu roti telur banjir, satu maggi goreng tambah telur mata, dan dua teh tarik kurang manis. Cakap kat aku, tak ke ni lagi sedap daripada hotel lima bintang?"
+		},
+		"43": {
+			"text": "Pukul sepuluh malam lepas seharian hadap kod? Susah nak sangkal tu."
+		},
+		"44": {
+			"prompt": "Angin malam kat mamak terasa nyaman dan malam pun masih awal.",
+			"choices": {
+				"stay_late": "Order teh tarik satu pusingan lagi dan lepak dengan Daniel sampai tengah malam.",
+				"head_back": "Habiskan makan dan balik awal untuk semak taklimat makmal esok."
+			}
+		},
+		"45": {
+			"text": "Ha, baru kena dengan selera aku! Hal esok tu biar {player_name} esok pagi je yang pening!"
+		},
+		"47": {
+			"text": "Amboi, aura roommate bertanggungjawab ni—baiklah, jom bayar sebelum aku terjebak order roti tisu pula."
+		},
+		"48": {
+			"text": "Berjalan pulang ke Blok B di bawah simbahan lampu jalan, kampus yang dulunya asing ini dah mula terasa semakin dekat di hati."
+		}
+	}
+}

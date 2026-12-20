@@ -1,0 +1,289 @@
+{
+	"id": "prologue_01",
+	"title": "Prologue — A New Beginning",
+	"route": "prologue",
+	"next_chapter": "prologue_02",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "campus_day",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"ambient_fade": 1.4,
+			"characters": { "clear": true },
+			"overline": "PROLOGUE — A NEW BEGINNING",
+			"title": "THE LAST SEMESTER",
+			"subtitle": "Universiti Seri Angkasa  ·  Melaka, Malaysia",
+			"duration": 3.0
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_morning",
+			"speaker": "narrator",
+			"text": "The morning sun over Melaka is already warm enough to turn a five-minute walk into a cardio workout."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Behind me, the campus shuttle groans back onto the main road, leaving a faint trail of exhaust and the quiet rustle of bougainvillea swaying along the entrance gate."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Universiti Seri Angkasa—a modern private campus tucked on the outskirts of Melaka, surrounded by tall rain trees, open skies, and far too many stairs for nine in the morning."
+		},
+		{
+			"type": "line",
+			"cg": "cg_prologue_01_arrival",
+			"characters": {
+				"center": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "aiman",
+			"text": "Alright, {player_name}. Second year, transfer credits approved, clean slate."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I shift the strap of my backpack onto my other shoulder and tighten my grip on the handle of a suitcase that definitely felt lighter back home."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "aiman", "expression": "serious" }
+			},
+			"speaker": "aiman",
+			"text": "Simple plan. Go to lectures, finish my Computer Science degree without tanking my CGPA, avoid unnecessary drama, and graduate in peace."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Looking up at the glass archway catching the morning glare, it seems like an easy enough promise to keep."
+		},
+		{
+			"type": "line",
+			"bg": "dormitory_exterior_morning",
+			"cg": "none",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral", "anim": "slide_in" },
+				"center": { "exit": "fade_out" }
+			},
+			"speaker": "narrator",
+			"text": "Ten minutes later, I reach Block B of the student dormitories. Rows of motorbikes sit neatly under the zinc-roofed shelter while a few early-riser students hurry toward the main walkway."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Third floor, no lift, twenty kilos of clothes and textbooks. Whoever assigned me Room 304 must have a personal grudge."
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_afternoon",
+			"transition": "fade",
+			"ambient": "none",
+			"sfx": "dialogue_advance",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" }
+			},
+			"speaker": "narrator",
+			"text": "I nudge open the wooden door to Room 304. The ceiling fan is already spinning at full speed, and warm Melaka sunlight slants through the louvered glass windows."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The left side of the room is bare and waiting. The right side already looks lived-in—complete with a dual-speaker desktop setup, a mechanical keyboard, and a pile of tangled charging cables."
+		},
+		{
+			"type": "line",
+			"cg": "cg_prologue_02_dorm304",
+			"characters": {
+				"right": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "daniel",
+			"text": "Whoa—finally! You must be the transfer student! {player_name}, right?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "Before I can even park my suitcase, a guy in an olive-green hoodie spins around from the gaming desk, headphones still draped loosely around his neck."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "smiling" }
+			},
+			"speaker": "daniel",
+			"text": "I'm Daniel! Computer Science, Year 2, same batch as you. Welcome to Room 304—officially the most strategically located room in Block B!"
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" }
+			},
+			"speaker": "aiman",
+			"text": "Strategically located how? Close to the stairs?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "serious" }
+			},
+			"speaker": "daniel",
+			"text": "Better. Exactly four minutes from the cafeteria if you walk briskly, and only six minutes from the mamak outside the gate at 2 a.m. Oh, and fair warning—the corridor Wi-Fi drops one bar whenever it rains, so keep your desk angle tilted slightly toward the door."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "happy" }
+			},
+			"speaker": "daniel",
+			"text": "Wait, why are you staring at me like that? Don't tell me I got the silent, mysterious anime protagonist as a roommate."
+		},
+		{
+			"type": "choice",
+			"choice_id": "prologue_daniel_greeting",
+			"prompt": "How do you respond to Daniel?",
+			"choices": [
+				{
+					"id": "sarcastic",
+					"text": "\"If I'm the quiet protagonist, does that make you the comic relief?\"",
+					"set_flags": { "daniel_banter_sarcastic": true },
+					"jump_label": "daniel_reply_sarcastic"
+				},
+				{
+					"id": "honest",
+					"text": "\"I just carried twenty kilos up three flights of stairs. Give my brain a minute.\"",
+					"set_flags": { "daniel_banter_honest": true },
+					"jump_label": "daniel_reply_honest"
+				},
+				{
+					"id": "polite",
+					"text": "\"Nice to meet you, Daniel. As long as your keyboard isn't louder than the ceiling fan, we'll get along.\"",
+					"set_flags": { "daniel_banter_polite": true },
+					"jump_label": "daniel_reply_polite"
+				}
+			]
+		},
+		{
+			"label": "daniel_reply_sarcastic",
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "happy" }
+			},
+			"speaker": "daniel",
+			"text": "Hahaha! Hey, comic relief characters always survive till the finale, bro. Alright, I already like you—you've got bite."
+		},
+		{
+			"type": "jump",
+			"target": "dorm_settle_in"
+		},
+		{
+			"label": "daniel_reply_honest",
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "smiling" }
+			},
+			"speaker": "daniel",
+			"text": "Fair point, Block B stairs should honestly count as a mandatory co-curriculum credit. Here, chuck your bag by the left wardrobe—I left you the shelf with the working lock."
+		},
+		{
+			"type": "jump",
+			"target": "dorm_settle_in"
+		},
+		{
+			"label": "daniel_reply_polite",
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "surprised" }
+			},
+			"speaker": "daniel",
+			"text": "Uh... about that. They're brown switches, not blue switches, okay? Practically library-quiet! Mostly."
+		},
+		{
+			"label": "dorm_settle_in",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "daniel", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Despite his volume, Daniel is surprisingly easy to talk to. Within ten minutes he has already explained the laundry schedule, which power extension cord not to unplug, and which lecturers actually check attendance."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "By the way, transfer orientation doesn't start until tomorrow morning, so today is basically free. Want me to show you around campus now before the afternoon sun turns brutal? Or do you need ten minutes to unpack and collapse first?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "prologue_explore_or_rest",
+			"prompt": "What do you want to do first?",
+			"choices": [
+				{
+					"id": "explore_now",
+					"text": "Head out with Daniel now while the campus is still lively.",
+					"set_flags": { "prologue_explored_early": true },
+					"jump_label": "branch_explore_now"
+				},
+				{
+					"id": "rest_first",
+					"text": "Unpack your laptop and catch your breath for a few minutes first.",
+					"set_flags": { "prologue_rested_first": true },
+					"jump_label": "branch_rest_first"
+				}
+			]
+		},
+		{
+			"label": "branch_explore_now",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "daniel", "expression": "happy" }
+			},
+			"speaker": "aiman",
+			"text": "Let's go now. If I sit on that bed, I'm not getting back up until dinner."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Spoken like a true CS major! Grab your student card—first stop, the main academic block and the sacred cafeteria."
+		},
+		{
+			"type": "jump",
+			"target": "prologue_01_end"
+		},
+		{
+			"label": "branch_rest_first",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "daniel", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Give me ten minutes to set up my desk and wash my face. Otherwise I'm going to look like I walked here from Kuala Lumpur."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Take your time, bro. I'll clear one quick daily quest while you unpack—then we're hitting the cafeteria before the ayam goreng berempah sells out."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Ten minutes later, with my laptop neatly placed on the desk and cold water splashed over my face, I finally feel human again."
+		},
+		{
+			"label": "prologue_01_end",
+			"type": "line",
+			"characters": {
+				"right": { "exit": "slide_out" }
+			},
+			"speaker": "narrator",
+			"text": "Daniel grabs his keys with an easy grin and leads the way out into the sunlit campus."
+		}
+	]
+}

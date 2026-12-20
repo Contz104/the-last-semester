@@ -1,0 +1,232 @@
+{
+	"id": "farah_ch4",
+	"title": "Chapter 4 — The Unedited Version",
+	"route": "farah",
+	"next_chapter": "farah_ch5",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — MEMORIES THAT STAY",
+			"title": "Chapter 4 — The Unedited Version",
+			"subtitle": "Guest Critiques, Quiet Steps & Dropping the Filter",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "auditorium",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "mira", "expression": "worried", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Tuesday afternoon brings the Mass Communication portfolio pre-review inside the University Auditorium. A visiting Kuala Lumpur commercial agency director flips briskly through Farah's 'Melaka After Five' proof binder—taking barely ninety seconds before closing the cover with a polite, dismissive tap."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "'Charming colours, very heartfelt,' he says smoothly into the microphone. 'Cute hobby content for a personal blog. But if you want commercial agency work after graduation, drop the nostalgic kuih stalls and shoot luxury branding or corporate campaigns.'"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "farah",
+			"text": "Haha, noted! Guess my banana-fritter makcik won't be landing a luxury watch sponsorship anytime soon—thanks for the feedback, Encik!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "slide_out" },
+				"center": { "id": "mira", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "A few students chuckle politely at her quick recovery. Yet the moment the session wraps up, Farah slips quietly out the side exit carrying her binder against her chest without waiting for the crowd. Mira catches my sleeve and nods gently toward the door."
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "Go after her, {player_name}. She'll be down by the quiet end of the lake—she always goes there when she doesn't want anyone seeing her eyes red."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Ten minutes later, I find her sitting alone on the quiet wooden steps overlooking the university lake. Her retro mirrorless camera sits turned off on the bench beside her closed proof binder. For once, there isn't a single joke waiting on her lips."
+		},
+		{
+			"type": "line",
+			"cg": "cg_farah_04_emotional",
+			"unlock_memory": "mem_farah_04_unedited",
+			"speaker": "narrator",
+			"text": "Golden twilight reflects dimly across the still water. Remembering Mira's words, I don't try to cheer her up with loud banter—I simply sit quietly beside her on the warm wood until the silence feels safe rather than heavy."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "...You didn't laugh or tell me I'll prove him wrong in a montage. Thank you, {player_name}."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "That critique was lazy, Farah. He spent ninety seconds judging something you poured months of heart into. You're allowed to be mad about it."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "The worst part isn't that he said it—it's that he sounded exactly like the voice already inside my head. My parents keep asking why I can't pick a safe corporate PR track. And sometimes at two in the morning I wonder... what if loving small ordinary moments really is just 'cute hobby stuff'?"
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Do you know why I hate silence so much, {player_name}? Because when everyone is laughing, nobody gets sad, nobody leaves, and everything feels bright and permanent. The second it gets quiet, I remember how fast moments slip away—and how terrified I am that nothing I make will ever be enough to hold onto them."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "farah", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Looking at her now—no bright stage voice, no rapid-fire jokes, just a twenty-year-old girl trying desperately to protect the beauty she sees in everyday life—something shifts irrevocably inside my chest."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "ch3_encouraged_farah" },
+			"speaker": "aiman",
+			"text": "Remember what I told you on Melaka street before mid-terms? Commercial billboards get forgotten in three days. The kinds of photographs you take—people actually keep those for a lifetime."
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_ch4_unedited_response",
+			"prompt": "Farah looks quietly at her folded hands, letting you see the unedited version of herself for the first time.",
+			"choices": [
+				{
+					"id": "confess_real_farah",
+					"text": "Rest your hand gently over hers. \"You never have to perform sunshine for me, Farah. I've fallen for the real you—jokes, doubts, quiet evenings and all.\"",
+					"affection": { "farah": 4 },
+					"set_flags": { "farah_couple_confirmed": true, "farah_confess_tender": true },
+					"jump_label": "ch4_resp_tender"
+				},
+				{
+					"id": "affirm_her_vision",
+					"text": "\"Your photos already changed how I see this whole campus—and being beside you is the best part of every day I've lived here. I'm falling for you, Farah.\"",
+					"affection": { "farah": 4 },
+					"set_flags": { "farah_couple_confirmed": true, "farah_confess_dream": true },
+					"jump_label": "ch4_resp_dream"
+				},
+				{
+					"id": "suggest_playing_safe",
+					"text": "\"Maybe the reviewer has a practical point—you could do commercial ads for money and keep 'Melaka After Five' purely on weekends.\"",
+					"affection": { "farah": -3 },
+					"set_flags": { "farah_ch4_played_safe": true },
+					"jump_label": "ch4_resp_safe"
+				}
+			]
+		},
+		{
+			"label": "ch4_resp_tender",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "Her breath catches softly as my fingers settle gently over hers. A single quiet tear traces her cheek—not from hurt this time, but from sudden, overwhelming relief."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "farah",
+			"text": "...Wait, {player_name}—don't drop a confession like that without a two-second warning! My heart wasn't focused yet! ...I've been falling for you too, you know. Ever since you stopped looking annoyed whenever I pointed a camera at you."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_end"
+		},
+		{
+			"label": "ch4_resp_dream",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "Farah's eyes brighten in the amber dusk. She scoots an inch closer along the wooden step and leans her head warmly against my shoulder, lacing her fingers securely through mine."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "You really believe in what I want to shoot—and you like me even when I'm being quiet and messy? ...I like you so much, {player_name}. More than any photograph could ever fit in one frame."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_end"
+		},
+		{
+			"label": "ch4_resp_safe",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "sad" }
+			},
+			"speaker": "farah",
+			"text": "...Right. Practical. Just like my parents say. I guess I hoped at least one person wouldn't immediately shrink my dream down to a weekend hobby."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "Wait—I phrased that terribly, Farah. I don't think your work is a hobby at all. I'm sorry—I care about you too much to sound like that reviewer."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "She studies my face for a long beat, sees the honest regret in my eyes, and lets out a quiet sigh before resting her hand lightly over mine anyway."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "...Okay. Apology accepted—just don't ever tell me to give up on 'Melaka After Five' again, alright? Because having you in my corner means way too much to me now."
+		},
+		{
+			"label": "ch4_end",
+			"type": "line",
+			"bg": "university_lake_night",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "As the first stars appear above the dark campus trees, Farah picks up her retro camera again—not to hide behind it this time, simply hanging it comfortably at her side while holding my hand all the way back along the lantern-lit boardwalk."
+		}
+	]
+}

@@ -1,0 +1,70 @@
+{
+	"title": "Bab 4 (Bahagian II) — Pastri, Kod & Petunjuk Halus",
+	"entries": {
+		"0": {
+			"text": "Hari Jumaat menghadiahkan kejutan yang jarang berlaku—kelas tutorial petang dibatalkan, meninggalkan dua jam penuh yang lapang sebelum senja. Hampir serentak, telefonku bergetar menerima dua mesej: satu daripada Aisyah pasal kuih yang baru siap dibakar dan taman herba fakultinya, manakala satu lagi daripada Nadia yang mengajak singgah ke arked dan ruang gaming lama di mall berdekatan selepas makmal."
+		},
+		"1": {
+			"prompt": "Macam mana kau nak isi petang yang tiba-tiba lapang ni?",
+			"choices": {
+				"visit_aisyah_garden": "[Acara Pilihan] Jumpa Aisyah di perpustakaan dan taman Fakulti Perubatan untuk rasa hasil bakaran terbarunya.",
+				"visit_nadia_mall": "[Acara Pilihan] Lepak dengan Nadia lepas makmal—sembang coding dan singgah mengejut ke mall.",
+				"skip_ch4b_rest": "Tak nak buat mana-mana — balik bilik asrama dan rehat seorang diri dulu."
+			}
+		},
+		"2": {
+			"text": "Awak betul-betul datang! Kejap—jangan buka bekas ni kat zon senyap, nanti pustakawan jeling kita! Kita habiskan dua bab ni dulu, lepas tu baru kita keluar ke halaman fakulti perubatan."
+		},
+		"3": {
+			"text": "Mengulang kaji di hadapan Aisyah terasa begitu ringan dan selesa. Setiap dua puluh minit dia mendongak dengan senyuman kecil yang menyuntik semangat, saling bertukar highlighter dan nota tanpa perlu bersuara sementara cahaya matahari petang menyimbah meja kayu."
+		},
+		"4": {
+			"text": "Ta-da! Scone butter lemon—percubaan pertama saya guna parutan kulit limau kasturi ganti lemon import. Cuba satu dan bagi komen sejujurnya!"
+		},
+		"5": {
+			"text": "...Okey, parutan limau kasturi ni memang menjadi. Segar, tak terlalu manis—awak jual benda ni depan dewan kuliah, silap hari bulan dah boleh pencen sebelum sempat konvo."
+		},
+		"6": {
+			"text": "Haha, terima kasih! Tengok ni, pasu kecil rosmari kat sini pun akhirnya keluar pucuk baru. Mak saya selalu pesan, berkebun ni melatih kesabaran—walaupun kita tak tahu berapa banyak musim yang pokok tu ada, kita tetap bagi cahaya matahari terbaik hari ni."
+		},
+		"7": {
+			"text": "Untuk sedetik, jari-jemarinya berhenti di birai pasu seramik itu, pandangannya melayang tenang ke arah bumbung kaca—seolah-olah kata-kata tadi membawa erti yang jauh lebih peribadi daripada sekadar sepohon rosmari."
+		},
+		"8": {
+			"text": "Apa-apa pun! Bawa balik dua biji scone lebih ni untuk Daniel sekali—dia selalu nampak lapar lepas habis kuliah!"
+		},
+		"10": {
+			"text": "Kejap—biar saya hadam betul-betul. Pelajar nombor satu Sains Komputer yang garang dan serba teliti ni diam-diam main game rhythm dengan fighting secara kompetitif kat mall?"
+		},
+		"11": {
+			"text": "Perlahankan sikit suara awak tu! Ni bagus untuk kelajuan reaksi dengan pengecaman corak, tahu tak! Dan kalau awak bocorkan kat Daniel, saya sendiri akan reject pull request awak yang seterusnya."
+		},
+		"12": {
+			"text": "Rahsia awak selamat dengan saya. Cuma sekarang saya memang nak cabar awak main best-of-three."
+		},
+		"13": {
+			"text": "Sepanjang empat puluh minit kami berbalas kemenangan dan usikan tajam sambil menghirup air sejuk di ruang legar mall yang terang. Nadia ketawa jauh lebih lepas daripada yang pernah aku lihat di makmal komputer—sehinggalah telefonnya bergetar di atas meja."
+		},
+		"14": {
+			"text": "Sekali imbas nama pemanggil di skrin, ceria di matanya terus padam. Dia menyenyapkan telefon itu lalu meletakkannya tertiarap tanpa menjawab."
+		},
+		"15": {
+			"text": "...Maaf. Hal keluarga. Ayah saya nak laporan setiap hari Jumaat—keputusan, kedudukan, perancangan. Tak ada siapa kat rumah peduli pasal high score game fighting."
+		},
+		"16": {
+			"text": "Sekurang-kurangnya pada saya, awak berhak je nikmati satu petang santai tanpa perlu tukarkan semuanya jadi satu baris dalam resume."
+		},
+		"17": {
+			"text": "...Ya. Mungkin betul juga cakap awak, {player_name}. Jom—satu lagi rematch sebelum kita kejar bas shuttle balik kampus."
+		},
+		"18": {
+			"text": "Ketika petang mula melabuhkan warna senja keemasan, aku melangkah pulang ke kampus dengan rasa tenang—sedar bahawa setiap orang di sekelilingku memendam kisah sendiri yang belum sempat terluah."
+		},
+		"20": {
+			"text": "Aku balas kedua-dua mesej dengan sopan, letak beg galas tepi meja di Bilik 304, lalu baring berehat dua jam dengan tenang di bawah kipas siling yang berpusing."
+		},
+		"21": {
+			"text": "Tak semua petang lapang kena jadi acara besar. Kadang-kadang tak buat apa-apa selama dua jam tu lah keputusan paling bijak sepanjang semester."
+		}
+	}
+}

@@ -1,0 +1,373 @@
+{
+	"id": "nadia_ch2",
+	"title": "Chapter 2 — Debugging Together",
+	"route": "nadia",
+	"next_chapter": "nadia_ch3",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "nadia",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "NADIA ROUTE — THE THINGS WE CANNOT CONTROL",
+			"title": "Chapter 2 — Debugging Together",
+			"subtitle": "Canned Coffee, Race Conditions & Arcade Rematches",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"bgm": "nadia",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "nadia", "expression": "annoyed", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "By Thursday night, 'project-angkasa' has passed forty-two automated tests and is currently losing a bitter, humiliating war against Test #43."
+		},
+		{
+			"type": "line",
+			"cg": "cg_nadia_02_night_coding",
+			"speaker": "nadia",
+			"text": "It passes ten times in a row when I run it with debug logging enabled, and crashes on iteration seven hundred when I turn logging off! I swear this race condition is mocking me personally."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Classic Heisenbug. The logging print statements slow down the worker thread just enough to hide the timing overlap. Here—step back two inches and take a sip of coffee before you glare a hole through the monitor."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I slide a cold canned latte from the campus convenience store across the desk beside her keyboard. The condensation leaves a neat circle on the laminate—just like the night outside the convenience store back in Chapter 2."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "ch2_coffee_nadia" },
+			"speaker": "nadia",
+			"text": "Wait—unsweetened black-roast latte, chilled, exact same brand from the convenience store... you actually remembered which one I drank that night?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Observant programmer. Plus it's the only canned coffee on campus that doesn't taste like melted caramel candy."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She pops the tab with a sharp hiss, takes a long sip, and leans her elbow beside mine so we're both staring at the glowing stack trace in the dimmed lab. Outside the windows, campus streetlights cast long amber streaks across the empty courtyard."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Look at timestamp 19:42:03.118... the shuttle GPS packet arrives while the route cache is mid-eviction. We forgot to pin the read pointer before releasing the bucket lock!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Bingo. Atomic reference count on the snapshot before eviction—five lines of code, zero stalls."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "Five minutes later, the test runner flashes a solid wall of green: 10,000 concurrent iterations, 0 race faults, average response 1.8 milliseconds. Nadia lets out a genuine, unguarded laugh and pumps her fist once before realizing I'm watching."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "nadia",
+			"text": "Ahem. Acceptable throughput. Now push the branch before the lab guard kicks us out at nine-thirty."
+		},
+		{
+			"type": "line",
+			"bg": "campus_convenience_store",
+			"bgm": "campus_day",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Saturday morning arrives surprisingly calm—our core engine is ahead of schedule, leaving a rare six-hour window before Dr. Nadia Rahman's Monday checkpoint. We meet outside the campus convenience store, where Nadia is wearing a casual olive jacket instead of her usual crisp lecture shirt."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Hold on—no laptop backpack? Are you feeling okay, Nadia, or did an imposter hijack your student ID?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "confident" }
+			},
+			"speaker": "nadia",
+			"text": "Even high-performance servers need scheduled maintenance windows, {player_name}. Besides—we have two hours before afternoon rain hits. What's the plan?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_opt_gaming_session",
+			"prompt": "Nadia looks genuinely relaxed for the first time all week.",
+			"choices": [
+				{
+					"id": "arcade_rematch",
+					"text": "[Optional Scene] Challenge her to a proper best-of-three fighting & rhythm game showdown at the local shopping mall arcade.",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_flag_gaming_rematch": true },
+					"jump_label": "ch2_opt_arcade"
+				},
+				{
+					"id": "library_quiet_review",
+					"text": "Grab iced teh tarik and spend a low-key afternoon reviewing our competition slides at the Central Library.",
+					"affection": { "nadia": 1 },
+					"jump_label": "ch2_checkpoint_conflict"
+				}
+			]
+		},
+		{
+			"label": "ch2_opt_arcade",
+			"type": "line",
+			"bg": "shopping_mall",
+			"bgm": "nadia",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "confident" }
+			},
+			"speaker": "narrator",
+			"text": "Thirty minutes later, neon light and synth beats spill out of the top-floor arcade at the local Melaka mall. Nadia rolls up her jacket sleeves with the terrifying focus of an esports finalist, resting two fingers lightly over the arcade buttons."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "opt_nadia_gaming_talk" },
+			"speaker": "nadia",
+			"text": "You asked for a best-of-three back when you caught me here last month—don't say I didn't warn you when I frame-trap your main character!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Talk is cheap, Nadia. Insert token and show me your combo timing."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Round One is a massacre—Nadia chains a twelve-hit counter before I even get my guard up, grinning triumphantly. Round Two, I finally read her aggressive dash pattern and steal the win on a pixel of health."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "surprised" }
+			},
+			"speaker": "nadia",
+			"text": "WAIT—how did you parry that overhead?! Nobody blocks that mix-up on reaction! Oh, you're dead in Round Three!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Round Three turns into pure chaotic laughter—shoulders bumping beside the glowing cabinet, buttons clacking wildly until Nadia lands a razor-thin final strike with two seconds left on the clock."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "happy" }
+			},
+			"speaker": "nadia",
+			"text": "YES!! Two to one! Undisputed champion of Melaka—and you owe me an iced matcha latte from the food court downstairs!"
+		},
+		{
+			"type": "line",
+			"bg": "food_court",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Down in the bright, noisy food court, we split a plate of sizzling chicken claypot and two cold drinks. Watching Nadia laugh freely without glancing at a wristwatch or a grade rubric feels like discovering a version of her nobody on campus ever gets to see."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "...Thanks for dragging me out here, {player_name}. Honestly, half the time I forget I'm allowed to do something just because it's fun, without turning it into a CV bullet point."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Anytime. Though I'm definitely practicing that parry before Round Four."
+		},
+		{
+			"label": "ch2_checkpoint_conflict",
+			"type": "line",
+			"bg": "library_night",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "nadia", "expression": "worried" }
+			},
+			"speaker": "narrator",
+			"text": "Sunday night, ten hours before Dr. Nadia Rahman's checkpoint review, trouble hits. While running a stress simulation on the library mezzanine, I discover a subtle edge-case crash inside Nadia's own 'scheduler_core' parser—whenever a Melaka bus route has a midnight wrap-around timestamp, her date comparator throws an unhandled exception."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Nadia stepped downstairs ten minutes ago to answer a phone call near the stairwell. Looking at her open pull request, I can already see the exact three-line fix—and I know how fiercely proud she is of keeping her own commits spotless."
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_ch2_trust_merge",
+			"prompt": "Nadia returns to the table looking slightly drained from her phone call, unaware of the midnight-timestamp bug.",
+			"choices": [
+				{
+					"id": "debug_together_openly",
+					"text": "Show her the failing test cleanly right away: \"Found a midnight wrap-around crash in scheduler_core—let's patch and re-test it together.\"",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_ch2_open_trust": true },
+					"jump_label": "ch2_merge_open"
+				},
+				{
+					"id": "tease_and_fix",
+					"text": "\"Good news: I finally found a bug in the invincible Nadia's code. Bad news: you owe me teh tarik while we fix it.\"",
+					"affection": { "nadia": 2 },
+					"set_flags": { "nadia_ch2_playful_trust": true },
+					"jump_label": "ch2_merge_tease"
+				},
+				{
+					"id": "silent_hotfix",
+					"text": "Quietly push the hotfix straight onto her branch without mentioning it so she doesn't feel embarrassed.",
+					"affection": { "nadia": -3 },
+					"set_flags": { "nadia_ch2_silent_patch": true },
+					"jump_label": "ch2_merge_silent"
+				}
+			]
+		},
+		{
+			"label": "ch2_merge_open",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "surprised" }
+			},
+			"speaker": "nadia",
+			"text": "Midnight wrap-around on the 23:59 shuttle? Ugh—good catch, {player_name}. If Dr. Nadia Rahman had fed an overnight test log tomorrow, the whole demo would've blown up."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "And... thanks for showing me straight instead of hovering or making a big deal out of it. It's weirdly nice having someone check my blind spots without trying to score points."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_night_end"
+		},
+		{
+			"label": "ch2_merge_tease",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "annoyed" }
+			},
+			"speaker": "nadia",
+			"text": "Excuse me?! Let me see that stack trace—oh, fine, midnight modulo arithmetic! You're way too smug about this, {player_name}. Fine, one teh tarik—less sweet—once the tests turn green."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Despite the sharp comeback, she's smiling as she leans over the keyboard beside me, knocking her shoulder lightly against mine while we verify the patch."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_night_end"
+		},
+		{
+			"label": "ch2_merge_silent",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "angry" }
+			},
+			"speaker": "narrator",
+			"text": "Ten minutes later, Nadia runs 'git pull' and freezes—staring at my unannounced commit modifying her own module."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "You rewrote my comparator and force-merged it without telling me?! Why—did you think I couldn't handle being told I made a mistake?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "embarrassed" }
+			},
+			"speaker": "aiman",
+			"text": "No—you looked stressed after your phone call, so I figured I'd just quietly clean it up for you."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "serious" }
+			},
+			"speaker": "nadia",
+			"text": "Don't manage me behind my back, {player_name}. I already have enough people in my life hiding things 'for my own good.' Next time something's broken, tell me to my face."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The quiet sting in her voice tells me that line wasn't just about git commits. I nod sincerely and apologize, promising never to bypass her again—and after a tense silence, she exhales slowly and lets the argument go."
+		},
+		{
+			"label": "ch2_night_end",
+			"type": "line",
+			"bg": "dormitory_exterior_night",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "nadia", "expression": "neutral" }
+			},
+			"speaker": "narrator",
+			"text": "Walking back toward the dormitories beneath the warm campus lamps, Nadia's phone buzzes twice inside her jacket pocket. She glances down at the glowing caller ID—her jaw tightening instantly—and silences it without answering."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Everything okay back home?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "Just my parents checking if I'm still keeping my GPA spotless. Same script every week. Get some sleep, {player_name}—we've got a checkpoint to crush tomorrow."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her voice is steady, almost rehearsed. Yet watching her slip through the hostel doorway with her phone gripped tightly against her palm, I can't shake the feeling that whatever is ringing on the other end of that line weighs far heavier than a report card."
+		}
+	]
+}

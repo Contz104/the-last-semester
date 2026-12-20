@@ -1,0 +1,80 @@
+{
+	"title": "Bab 2 (Bahagian II) — Debug Tengah Malam & Supper",
+	"entries": {
+		"0": {
+			"text": "Minggu berikutnya, Dr. Nadia Rahman mengeluarkan Bahagian 2 tugasan Sistem & Algoritma: menskalakan prototaip kami daripada seribu entri ujian kepada setengah juta rekod sebelum tengah malam Ahad."
+		},
+		"1": {
+			"text": "Kalau kita tulis semula lapisan carian guna custom balanced tree, masa carian kes terburuk kekal logaritmik tak kira betapa kejam pun hidden test case Dr. Nadia Rahman."
+		},
+		"2": {
+			"text": "Dan nak tulis custom balanced tree tanpa bug dari kosong dalam empat puluh lapan jam ialah cara paling cepat nak terlepas tarikh hantar. Hash index dengan fallback yang kemas boleh selesaikan sembilan puluh sembilan peratus input dalam O(1) dengan separuh jumlah kod je."
+		},
+		"3": {
+			"text": "'Sembilan puluh sembilan peratus' tak cukup kalau skrip pemarkahan sengaja uji perlanggaran kes terburuk! Kenapa awak selalu cari jalan pintas, {player_name}?"
+		},
+		"4": {
+			"text": "Err—korang? Dua-dua bunyi cukup pandai sampai aku naik seram, boleh tak kita pilih mana-mana yang tak crash pukul 11:55 malam Ahad nanti?"
+		},
+		"5": {
+			"prompt": "Nadia enggan mengalah soal kesempurnaan, sementara Daniel asyik menjeling jam yang berdetik.",
+			"choices": {
+				"hybrid_compromise": "\"Kita ambil jalan tengah: hash table untuk carian pantas, tambah bucket fallback balanced tree awak bila berlaku perlanggaran. Laju DAN kalis perlanggaran.\"",
+				"back_nadia": "\"Baiklah—kita bina balanced tree awak tu, Nadia, dengan satu syarat: kita pair-program bahagian rotasi sama-sama supaya tak ada yang tumbang.\"",
+				"keep_simple": "\"Hantar kod ringkas yang berjalan lancar lebih baik daripada sistem gempak yang tak sempat siap. Kita kekalkan reka bentuk mudah untuk ujian Daniel.\""
+			}
+		},
+		"6": {
+			"text": "...Bucket fallback hibrid? Sekejap—itu memang bagi kita kelajuan purata O(1) DAN jaminan had kes terburuk logaritmik. Okey, baiklah. Idea tu menjengkelkan sebab bagus sangat, {player_name}."
+		},
+		"8": {
+			"text": "Pair-programming? Baiklah—cuma jangan merungut kalau saya tegur setiap null check yang tertinggal."
+		},
+		"10": {
+			"text": "Hmm. Praktikal macam biasa. Kalau skrip pemarkahan kena perlanggaran nanti, awak belanja makan malam."
+		},
+		"11": {
+			"text": "Malam Ahad, 11:42 malam. Hujan lebat menderu di luar Blok B—dan tepat seperti ramalan Daniel sejak Hari Pertama, portal serahan universiti mula lembap sebaik stress test terakhir kami mengeluarkan amaran memori."
+		},
+		"12": {
+			"text": "LAPAN BELAS MINIT LAGI SEBELUM TUTUP! Kenapa bar muat naik portal ni sangkut kat 64 peratus?! Dan kenapa test case 19 baru je segfault?!"
+		},
+		"13": {
+			"text": "Jangan panik—bagi saya stack trace tu. {player_name}, semak memory allocator dalam gelung merge; saya buka hotspot telefon supaya kita tak bergantung kat Wi-Fi Blok B!"
+		},
+		"14": {
+			"text": "Selama dua belas minit yang mendebarkan, tiada seorang pun daripada kami bertengkar. Bunyi ketukan keyboard bertingkah serentak—Nadia menjejak pointer baris demi baris sementara aku menampal cleanup buffer dan Daniel menjalankan semula seluruh benchmark suite."
+		},
+		"15": {
+			"text": "SEMUA DUA PULUH UJIAN HIJAU! MUAT NAIK SELESAI PUKUL 11:57 MALAM!! KITA BERJAYA!!"
+		},
+		"16": {
+			"text": "Daniel terus terbaring melentang di atas katilnya sementara Nadia melepaskan tawa kecil yang ikhlas—kali ini langsung tiada nada sindiran."
+		},
+		"17": {
+			"text": "Tak mengecewakan langsung, Kumpulan 4. Jujurnya... bekerja bawah tekanan dengan korang berdua tak adalah seserabut buat seorang diri."
+		},
+		"18": {
+			"text": "Hei, {player_name}—memandangkan portal dah tutup dan adrenalin saya masih tinggi, nak cuba satu teka-teki bonus dari pusingan serantau ICPC kebangsaan tahun lepas? Yang kalah belanja teh tarik kat mamak."
+		},
+		"19": {
+			"prompt": "[Acara Pilihan] Nadia menolak sehelai soalan dynamic programming yang rumit melintasi meja.",
+			"choices": {
+				"accept_puzzle": "Terima cabaran coding tengah malam daripada Nadia.",
+				"skip_puzzle": "Gelak dan cakap otak kau dah memang tutup kedai sampai esok pagi."
+			}
+		},
+		"20": {
+			"text": "Selama dua puluh minit yang tenang kami bertukar lakaran kertas putih dan edge case, sebelum tamat dalam jarak tiga puluh saat antara satu sama lain—keputusan seri yang entah macam mana buat senyuman Nadia lebih lebar daripada menang mutlak."
+		},
+		"21": {
+			"text": "Seri? Serius ke? Okey, budak transfer—awak dah rasmi dapat hormat saya. Kita bahagi bil mamak separuh-separuh lah kalau macam tu."
+		},
+		"22": {
+			"text": "Lewat tengah malam, hujan reda meninggalkan udara nyaman sambil kami bertiga meraikan kejayaan dengan roti canai panas dan teh ais di kedai mamak simpang. Malah Nadia—yang biasanya berjaga-jaga dan tegas—lepak lebih lama menikmati minumannya, tersenyum melayan lawak coding hambar Daniel."
+		},
+		"23": {
+			"text": "Apa yang bermula sebagai assignment kumpulan yang tegang kini perlahan-lahan bertukar menjadi rasa percaya yang sebenar."
+		}
+	}
+}

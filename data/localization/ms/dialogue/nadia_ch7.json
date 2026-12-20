@@ -1,0 +1,95 @@
+{
+	"title": "Bab 7 — Keputusan Terakhir",
+	"entries": {
+		"0": {
+			"overline": "LALUAN NADIA — PERKARA YANG TAK MAMPU KITA KAWAL",
+			"title": "Bab 7 — Keputusan Terakhir",
+			"subtitle": "Baris 412, Pendrive Perak & Malam Sebelum Pusingan Akhir"
+		},
+		"1": {
+			"text": "Petang Jumaat—kurang enam belas jam sebelum pusingan akhir Cabaran Sistem Kebangsaan. Di Makmal 3, Workstation 14 berdengung tenang sementara ujian integrasi kami melepasi 99.6% tanpa sebarang ralat."
+		},
+		"2": {
+			"text": "Hampir siap. Tinggal empat puluh baris cleanup graceful shutdown dekat baris 412 scheduler_core—lepas tu kita kunci release build, pergi makan malam panas-panas betul-betul, dan akhirnya tidur sebelum demo pagi esok."
+		},
+		"3": {
+			"text": "Tengok baris 412 ni—kau betul-betul tinggal komen '// Finish edge-case cleanup tomorrow after coffee with {player_name}'?"
+		},
+		"4": {
+			"text": "Aku padam sebelum juri semak codebase nantilah! Mungkin. Melainkan kalau kau lupa nak beli kopi tu—kalau macam tu aku biar je jadi bukti kekal."
+		},
+		"5": {
+			"text": "Selama dua puluh minit yang tenang itu, badai sepanjang minggu terasa seakan-akan jauh sekali. Dia menyalin backup seluruh repo ke dalam pendrive perak pada rantai kuncinya—'N-01'—lalu menyandar di kerusi makmal sambil mengeliat kecil penuh lega."
+		},
+		"6": {
+			"text": "Kemudian telefonnya bergetar kuat di atas permukaan meja—tiga kali berturut-turut. Nama pemanggil: 'Adam (Adik).' Senyuman Nadia lenyap serta-merta sewaktu dia menyambar telefon itu dan menekapnya ke telinga."
+		},
+		"7": {
+			"text": "Adam? Bertenang dulu—apa jadi? ...Kejap, dekat luar rumah sekarang ni? Ayah dah call pegawai penyiasat ke? Okey—kunci gril depan, jauhkan diri dari tingkap, bawa Mak masuk bilik belakang! Kakak book kereta sekarang—jangan buka pagar untuk sesiapa kecuali polis!"
+		},
+		"8": {
+			"text": "Nadia—apa yang jadi?! Lelaki-lelaki tu pergi rumah keluarga kau ke?"
+		},
+		"9": {
+			"text": "Dua buah kereta berhenti dekat seberang lorong rumah teres mak ayah aku lepas Maghrib tadi—menjerit dekat ayah aku dari luar pagar suruh tarik balik keterangan mahkamah esok. Ayah dah call balai polis daerah dan kereta peronda tengah on the way, tapi Adam dah panik dan tekanan darah mak aku naik mendadak."
+		},
+		"10": {
+			"text": "Tanpa teragak-agak, Nadia mencabut pendrive peraknya dari PC, mencapai jaketnya, lalu menempah teksi terus dari pintu masuk kampus menuju kawasan perumahan keluarganya dua puluh minit jauhnya."
+		},
+		"11": {
+			"text": "Kejap—biar aku ikut sekali! Kau tak patut hadap situasi macam tu seorang diri!"
+		},
+		"12": {
+			"text": "JANGAN, {player_name}! Berhenti! Polis dah pun dalam perjalanan ke sana, dan aku takkan biarkan kau dekat dengan orang yang dah terdesak macam tu! Lagipun—kalau keluarga aku perlukan aku dekat balai malam ni, kena ada seseorang di Auditorium Universiti pukul lapan pagi esok dengan project-angkasa."
+		},
+		"13": {
+			"text": "Di bawah sinaran lampu jingga pintu masuk Universiti Seri Angkasa, guruh sayup berdentum rendah di balik bukit yang gelap. Cahaya lampu hadapan sebuah kereta membelok masuk ke jalan utama dua ratus meter jauhnya—teksinya sudah tiba."
+		},
+		"14": {
+			"text": "Sebelum melangkah ke tepi jalan, Nadia berpaling menghadap aku. Dia meraih tanganku dan meletakkan pendrive perak yang dingin itu—'N-01'—tepat di tapak tanganku, lalu menutup jari-jariku perlahan menggenggamnya."
+		},
+		"15": {
+			"text": "Pegang N-01 ni untuk aku, {player_name}. Semuanya ada dalam tu—setiap build, setiap test, slaid pertandingan kita, sampailah contengan lakaran tengah malam aku yang buruk tu. Kalau aku tersangkut bagi keterangan dekat balai polis sampai subuh, janji dengan aku kau bawa ni ke auditorium dan tunjuk dekat diorang apa yang kita bina."
+		},
+		"16": {
+			"text": "Aku tak kisah pasal trofi sekarang ni, Nadia! Cuma janji dengan aku kau tunggu dekat luar lorong sampai kereta peronda betul-betul sampai—jangan dekat dengan lelaki-lelaki tu seorang diri!"
+		},
+		"17": {
+			"text": "Aku janji aku akan berhati-hati. Kau kenal aku—aku sentiasa semak edge case dulu."
+		},
+		"18": {
+			"text": "Untuk sesaat, senyuman beraninya melembut menjadi sesuatu yang amat tulus—matanya berkilau lembut di bawah sinaran lampu jingga."
+		},
+		"19": {
+			"text": "Hei, {player_name}... aku habiskan empat tahun percaya yang kalau aku usaha cukup keras, dapat markah cukup tinggi, dan sentiasa berjaga-jaga, aku mampu kawal setiap benda buruk yang menunggu di luar sana. Aku silap. Ada perkara yang jauh lebih besar daripada mana-mana kod yang kita tulis."
+		},
+		"20": {
+			"text": "Bertemu dengan kau—membina sesuatu yang jujur bersama-sama, ketawa dekat arked, tak perlu berlakon yang aku kebal—itu perkara luar jadual paling indah yang pernah jadi dalam hidup aku."
+		},
+		"21": {
+			"text": "Bila semua ni selesai pagi esok, belanja aku dua tin kopi tanpa gula dan biar aku habiskan baris 412, okey?"
+		},
+		"22": {
+			"prompt": "Teksi itu memperlahankan laju di tepi jalan pintu masuk, lampu hadapannya membelah udara malam yang lembap.",
+			"choices": {
+				"vow_finish_together": "Menggenggam tangannya erat mengelilingi pendrive perak itu. \"Aku akan jaga N-01 ni macam nyawa aku sendiri—dan aku takkan sentuh baris 412 sampai kau duduk balik sebelah aku dekat Workstation 14.\"",
+				"vow_wait_for_safe": "Menariknya ke dalam pelukan singkat yang erat. \"Mesej aku sebaik kau dah selamat dekat dalam dengan polis ada sekali. Aku akan tunggu tepat dekat makmal untuk kau, Nadia.\""
+			}
+		},
+		"23": {
+			"text": "Haha... setuju. Jangan berani kau biar sesiapa refactor scheduler aku masa aku tak ada, {player_name}."
+		},
+		"25": {
+			"text": "Tangannya merangkul erat bahuku seketika—hanya sedetik yang terasa begitu dekat dan menenangkan di tengah angin malam yang dingin—sebelum dia berundur selangkah dengan riak wajah yang kembali tabah."
+		},
+		"26": {
+			"text": "Aku mesej terus sebaik sahaja kami selamat—aku janji. Terima kasih sebab sentiasa ada untuk aku, {player_name}."
+		},
+		"27": {
+			"text": "Pintu kereta ditutup rapat. Melalui cermin belakang, Nadia mengangkat tangan melambai kecil sementara cahaya merah lampu belakang perlahan-lahan menghilang ke dalam jalan Melaka yang gelap—tepat saat titisan dingin pertama hujan monsun mula gugur membasahi pintu masuk kampus."
+		},
+		"28": {
+			"text": "Berdiri sendirian di bawah kanopi kaca sambil menggenggam erat pendrive peraknya, aku terus merenung jalan raya yang lengang lama selepas kelibat kereta itu menghilang, memanjatkan satu-satunya doa dalam hati: biarlah polis sampai dahulu."
+		}
+	}
+}

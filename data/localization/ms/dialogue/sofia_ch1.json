@@ -1,0 +1,72 @@
+{
+	"title": "Bab 1 — Bangunan Sunyi",
+	"entries": {
+		"0": {
+			"overline": "LALUAN SOFIA — INSAN YANG TIADA SIAPA BENAR-BENAR KENALI",
+			"title": "SOFIA — Gadis di Sebalik Senyuman",
+			"subtitle": "Bab 1 — Bangunan Sunyi"
+		},
+		"1": {
+			"text": "Bagi kebanyakan pelajar Universiti Seri Angkasa, Bangunan Akademik Lama hanyalah jalan pintas antara dewan kuliah baharu dengan tasik. Namun pada petang-petang yang berbahang di Melaka, deretan bangku kayu yang redup serta tingkap kekisinya yang tinggi menyimpan ketenangan yang sukar dicari di sudut lain kampus ini."
+		},
+		"2": {
+			"text": "Di pertengahan koridor kayu yang lengang itu, sinar matahari petang menyelusup di celah dedaun rimbun lalu jatuh tepat ke atas sebuah bangku. Di situ, Sofia duduk bersahaja dengan pembawaan yang tenang — kardigan biru kehijauannya kemas menyarung kolar putih, sebuah jurnal kulit coklat yang agak lusuh tergeletak di riba bersebelahan sebuah novel nipis yang terbuka."
+		},
+		"3": {
+			"text": "Selamat petang, {player_name}. Langkah awak lebih perlahan daripada kebanyakan pelajar Sains Komputer — saya hampir tak perasan awak naik tangga tadi."
+		},
+		"4": {
+			"text": "Tapi kalau difikirkan balik, selepas malam di bawah pokok hujan-hujan tepi tasik tempoh hari, saya patut dah agak yang awak pun gemar mencari sudut kampus yang lebih tenang."
+		},
+		"5": {
+			"text": "Kafeteria utama tadi riuh macam stadium sebelum waktu makan tengah hari. Saya ingat nak tumpang berteduh di sini dua puluh minit sebelum tutorial petang — alang-alang nak pulangkan buku ni."
+		},
+		"6": {
+			"text": "Aku mengeluarkan novel yang dipinjamkannya awal semester lalu — setiap ruang tepi halamannya penuh dengan catatan penselnya yang halus dan kemas — lalu menghulurkannya kepada Sofia."
+		},
+		"7": {
+			"text": "Awak betul-betul habiskan naskhah bercatat saya tu? Kebanyakan orang baru selak tiga muka surat psikologi sastera, lepas tu senyap-senyap pulangkan dengan alasan minggu peperiksaan tak beri ruang bernafas."
+		},
+		"8": {
+			"text": "Beritahu saya dengan jujur, {player_name} — apa pandangan awak tentang pencerita dalam novel ni? Semua orang dalam seminar bacaan saya berkeras kata dia dingin. Saya pula selalu rasa dia cuma terlalu penat berlakon di depan orang yang tak pernah benar-benar memerhati."
+		},
+		"9": {
+			"prompt": "Sofia menyengetkan sedikit kepalanya, ingin tahu sama ada kau menangkap maksud tersirat di sebalik cerita itu.",
+			"choices": {
+				"thoughtful_reading": "\"Dia bukan dingin — dia cuma belajar terlalu awal bahawa diam lebih jarang dihakimi berbanding jujur. Baris-baris yang awak gariskan dalam bab enam betul-betul melekat di fikiran saya.\"",
+				"dry_witty_take": "\"Jujurnya, dia cuma perlukan seorang kawan baik yang tak menyuapnya skrip setiap kali dia melangkah masuk ke bilik. Lagi satu, cara awak menggaris ayat macam penyiasat.\"",
+				"probe_personal_too_fast": "\"Sekejap — awak gariskan bahagian-bahagian sunyi tu sebab ada masalah dengan keluarga awak ke? Awak selalu nampak macam ada sesuatu yang disembunyikan.\""
+			}
+		},
+		"10": {
+			"text": "Untuk seketika yang singkat, ketenangan yang sentiasa terjaga pada wajahnya mengendur menjadi riak terkejut yang tulus. Senyuman kecil yang lembut terukir di hujung bibirnya."
+		},
+		"11": {
+			"text": "...Awak betul-betul perasan bab enam tu. 'Diam lebih jarang dihakimi berbanding jujur.' Mata awak lebih tajam daripada yang awak tunjukkan, {player_name}."
+		},
+		"13": {
+			"text": "Tawa halus yang tulus terlepas dari bibirnya — selembut bunyi helaian kertas diselak. 'Penyiasat dengan pensel 2B. Tuduhan yang adil. Dan mungkin awak betul juga, dia cuma perlukan satu perbualan tanpa skrip.'"
+		},
+		"15": {
+			"text": "Sekelip mata, jarak yang tidak kelihatan seakan-akan terbina di antara kami. Senyumannya kekal sopan, teratur, dan tertutup rapat."
+		},
+		"16": {
+			"text": "Agak jauh juga kesimpulan tu hanya daripada sebuah novel, {player_name}. Dalam Psikologi, kami panggil itu projeksi — menganggap setiap ayat yang digaris sebagai pengakuan peribadi. Saya cuma membaca dengan teliti untuk kajian saya."
+		},
+		"17": {
+			"text": "...Betul juga. Maaf — soalan saya tadi memang terlalu terus terang."
+		},
+		"18": {
+			"text": "Sebenarnya, bacaan sastera berkait rapat dengan tesis tahun akhir Psikologi saya: 'Ketenangan Performatif — Topeng Emosi dalam Kalangan Pelajar Universiti Malaysia.' Tentang bagaimana pelajar yang nampak tenang dan sopan memendam tekanan dalam diam sementara semua orang menyangka mereka baik-baik saja."
+		},
+		"19": {
+			"text": "Bunyinya kena tepat dengan separuh pelajar di kampus ni. Sekejap — awak dah tahun akhir, kan? Menulis tesis penuh tak habiskan semua masa lapang awak ke?"
+		},
+		"20": {
+			"text": "Masih ada ruang secukupnya untuk petang yang tenang di perpustakaan dan secawan teh kamomil yang sedap. Kalau awak sudi bertukar buku lagi — dan berkongsi meja yang sunyi esok — jumpa saya di tingkat dua Perpustakaan Pusat lepas pukul dua."
+		},
+		"21": {
+			"text": "Dia menyelitkan novel lusuh itu dengan kemas di sisi jurnal kulit coklatnya, lalu melangkah tenang menuruni tangga yang disinari mentari petang. Memerhatikannya menghilang di hujung anak tangga, aku merasakan tarikan halus daripada sebuah teka-teki — yang kepingan terpentingnya tersembunyi rapi di sebalik senyuman lembut yang sukar ditafsir itu."
+		}
+	}
+}

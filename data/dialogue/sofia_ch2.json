@@ -1,0 +1,207 @@
+{
+	"id": "sofia_ch2",
+	"title": "Chapter 2 — Between the Pages",
+	"route": "sofia",
+	"next_chapter": "sofia_ch3",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "sofia",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "SOFIA ROUTE — THE PERSON NOBODY TRULY KNEW",
+			"title": "Chapter 2 — Between the Pages",
+			"subtitle": "Sunlit Shelves, Chamomile Tea & Bound Leather",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "library_afternoon",
+			"bgm": "sofia",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "sofia", "expression": "gentle_smile", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "The second floor of the Central Library is hushed save for the gentle hum of air-conditioning and the dry rustle of turning pages. Sunlight filters through tropical palms outside the tall glass panes, warming the oak table where Sofia and I sit side by side."
+		},
+		{
+			"type": "line",
+			"cg": "cg_sofia_02_library",
+			"unlock_journal": "jmem_sofia_02_between_pages",
+			"speaker": "sofia",
+			"text": "You actually brought a physical novel instead of reading PDFs on your laptop. I'm mildly impressed, {player_name}."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Don't tell Daniel—he thinks anything without a dark-mode syntax highlighter is medieval technology. Still, reading across from you makes the afternoon feel strangely slow in a good way."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "That's the secret of good books. The rest of the semester moves at ninety kilometres an hour—deadlines, expectations, noise—while paper waits patiently until you're ready to turn the page."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"bg": "local_cafe",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "When four o'clock rolls around, we walk out to the quiet timber-framed independent café off campus. Sofia orders a small pot of warm chamomile tea while I grab an iced black coffee, and she sets her familiar brown leather journal carefully beside her saucer."
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_opt_library_talk",
+			"prompt": "Sofia sets a second worn paperback from her bag beside your coffee cup.",
+			"choices": [
+				{
+					"id": "trade_margins_optional",
+					"text": "[Optional Scene] Stay an extra unhurried hour comparing your favourite passages and trading pencilled notes inside the café.",
+					"affection": { "sofia": 3 },
+					"set_flags": { "sofia_flag_library_margins": true },
+					"jump_label": "ch2_opt_margins"
+				},
+				{
+					"id": "ask_about_journal",
+					"text": "Skip the extra reading session and ask her directly about the brown leather journal she carries everywhere.",
+					"affection": { "sofia": 1 },
+					"jump_label": "ch2_journal_scene"
+				}
+			]
+		},
+		{
+			"label": "ch2_opt_margins",
+			"type": "line",
+			"cg": "cg_sofia_03_cafe",
+			"unlock_journal": "jmem_sofia_03_annotated_margins",
+			"speaker": "narrator",
+			"text": "Warm afternoon sun slants across the brick café wall as we pass two well-thumbed novels back and forth across the wooden table—comparing sentences we both stopped on and debating why quiet characters always carry the loudest regrets."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Look at this margin note you wrote—'People rarely forget kindness, they just forget to say thank you in time.' Honestly, {player_name}, for someone who hides behind dry Computer Science sarcasm, you notice far more than you admit."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Takes one observer to recognize another, Sofia. Talking with you doesn't feel like small talk—it actually feels real."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "sofia",
+			"text": "...I haven't enjoyed an afternoon this simply in a very long time."
+		},
+		{
+			"label": "ch2_journal_scene",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "thoughtful" }
+			},
+			"speaker": "narrator",
+			"text": "As the café grows quieter toward dusk, Sofia uncorks a slim fountain pen and writes three neat lines inside her brown leather journal—then pauses mid-sentence, resting her fingertips lightly against the open cream paper."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "You're probably wondering why I carry a heavy leather journal everywhere when everyone else uses phone notes. Truthfully... spoken words vanish into air, or get misheard. Paper never interrupts, never asks you to smile politely, and never tries to edit how you actually feel."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The café barista calls out an order at the counter, and Sofia glances over briefly to wave for hot water—leaving the open journal sitting right between us on the wood."
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_ch2_journal_respect",
+			"prompt": "Her neat handwritten pages sit wide open inches from your coffee cup.",
+			"choices": [
+				{
+					"id": "look_away_respectfully",
+					"text": "Keep your eyes cleanly on your coffee cup and window outside—respecting her private pages completely.",
+					"affection": { "sofia": 3 },
+					"set_flags": { "sofia_ch2_respected_privacy": true },
+					"jump_label": "ch2_resp_respect"
+				},
+				{
+					"id": "peek_playfully",
+					"text": "Lean slightly over with a teasing grin to glimpse what she wrote about today's coffee.",
+					"affection": { "sofia": -3 },
+					"set_flags": { "sofia_ch2_peeked_journal": true },
+					"jump_label": "ch2_resp_peek"
+				}
+			]
+		},
+		{
+			"label": "ch2_resp_respect",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "When Sofia turns back, she notices immediately that I haven't glanced down once. A quiet, unmistakable warmth softens her dark eyes as she gently closes the cover and slips the elastic strap back into place."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Thank you, {player_name}. You have no idea how rare it is to sit across from someone who doesn't try to pry open a door you left unlocked by accident. Maybe someday... I'll read you a page myself."
+		},
+		{
+			"type": "jump",
+			"target": "ch2_close"
+		},
+		{
+			"label": "ch2_resp_peek",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "serious" }
+			},
+			"speaker": "narrator",
+			"text": "Before I catch more than a single date in the top margin, Sofia's hand snaps the brown leather cover shut with startling speed—her expression cool and sharply guarded."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Please don't do that, {player_name}. Even as a joke. That journal is the one place in my life that belongs strictly to me."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "I'm sorry, Sofia. That was thoughtless—I won't ever cross that boundary again."
+		},
+		{
+			"label": "ch2_close",
+			"type": "line",
+			"bg": "university_entrance_evening",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "narrator",
+			"text": "We walk back through the university entrance archway as violet twilight settles over Melaka. Watching Sofia hold her leather journal calmly against her chest, I understand how carefully she guards every honest sentence—and how much it would mean to become someone she trusts enough to speak them aloud."
+		}
+	]
+}

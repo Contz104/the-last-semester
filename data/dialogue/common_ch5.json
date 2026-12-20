@@ -1,0 +1,413 @@
+{
+	"id": "common_ch5",
+	"title": "Chapter 5 — Mid-Semester",
+	"route": "common",
+	"next_chapter": "common_ch5_b",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"ambient": "rain",
+			"ambient_fade": 1.5,
+			"characters": {
+				"clear": true
+			},
+			"overline": "COMMON ROUTE",
+			"title": "Chapter 5 — Mid-Semester",
+			"subtitle": "Monsoon Rain, Deadlines & Quiet Pressure",
+			"duration": 2.6
+		},
+		{
+			"type": "line",
+			"bg": "main_academic_building_rain",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "dr_nadia_rahman",
+					"expression": "serious",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "tired",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Week 7 arrives on the back of a stubborn Melaka monsoon. Rain sheets steadily across the covered walkways while mid-term exams, lab evaluations, and project deadlines all pile onto the exact same calendar."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "Remember, your Data Structures mid-term is at 9 a.m. sharp on Thursday, and your lab documentation closes on the portal at midnight tomorrow. Pace yourselves—all-nighters rarely produce clean code."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "sad"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Dr. Nadia Rahman says 'pace yourselves' like I don't have three quizzes, two assignments, and a sudden existential crisis all due in forty-eight hours."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Put down the ranked queue for three nights and you'll survive, Daniel."
+		},
+		{
+			"type": "line",
+			"bg": "library_night",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By 10 p.m., the Central Library is hushed and glowing under warm amber desk lamps. Rain streaks down the tall glass windows while students hunch quietly over glowing screens and highlighted notes."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Even across a single floor, it's easy to see how differently everyone carries mid-semester pressure. At the far table, Aisyah is pouring warm ginger tea for her classmates despite looking noticeably pale. Upstairs in the computing wing, Nadia's workstation light is still burning. Near the lounge, Farah and Mira are racing a Mass Comm video critique deadline. And by the window, Sofia sits alone, turning pages in calm silence."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch5_study_night",
+			"prompt": "You take a fifteen-minute study break to stretch your legs. Who do you check in on?",
+			"choices": [
+				{
+					"id": "check_aisyah",
+					"text": "Walk over to Aisyah's table and insist she takes a real rest for ten minutes.",
+					"affection": {
+						"aisyah": 12
+					},
+					"set_flags": {
+						"ch5_checked_aisyah": true
+					},
+					"jump_label": "ch5_aisyah_scene"
+				},
+				{
+					"id": "check_nadia",
+					"text": "Drop by the Faculty of Computing lab to help Nadia finish her stress-test suite.",
+					"affection": {
+						"nadia": 12
+					},
+					"set_flags": {
+						"ch5_checked_nadia": true
+					},
+					"jump_label": "ch5_nadia_scene"
+				},
+				{
+					"id": "check_farah",
+					"text": "Grab hot Milo from the convenience store for Farah and Mira's late editing sprint.",
+					"affection": {
+						"farah": 12
+					},
+					"set_flags": {
+						"ch5_checked_farah": true
+					},
+					"jump_label": "ch5_farah_scene"
+				},
+				{
+					"id": "check_sofia",
+					"text": "Sit quietly across from Sofia by the rain-streaked library window.",
+					"affection": {
+						"sofia": 12
+					},
+					"set_flags": {
+						"ch5_checked_sofia": true
+					},
+					"jump_label": "ch5_sofia_scene"
+				},
+				{
+					"id": "cram_daniel",
+					"text": "Head back to Room 304 early to rescue Daniel from his pointer nightmares.",
+					"set_flags": {
+						"ch5_crammed_daniel": true
+					},
+					"jump_label": "ch5_daniel_scene"
+				}
+			]
+		},
+		{
+			"label": "ch5_aisyah_scene",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "tired",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Oh—{player_name}! Here, I brought an extra flask of honey ginger tea for the rainy weather. Are you holding up okay with your Computer Science mid-terms?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "serious"
+				}
+			},
+			"speaker": "aiman",
+			"text": "I'm fine. You're the one checking on everyone else while your own hands are freezing. Put the flashcards down for ten minutes and drink your own tea, Aisyah."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "shy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "...Caught red-handed, huh? Alright, ten minutes. Thank you for noticing, {player_name}—sometimes I forget I'm allowed to slow down too."
+		},
+		{
+			"type": "jump",
+			"target": "ch5_exam_morning"
+		},
+		{
+			"label": "ch5_nadia_scene",
+			"type": "line",
+			"bg": "faculty_computing",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "worried",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "nadia",
+			"text": "{player_name}? What are you doing in the lab at ten-thirty? Wait—don't tell me you found another edge case."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "No, I saw the lab lights still on from across the quad. You've been staring at memory leaks for four hours—move over and let a second pair of eyes check the test harness."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "nadia",
+			"text": "...I can handle it myself, you know. Still—fine. Having someone who doesn't panic at red error logs actually helps. Thanks."
+		},
+		{
+			"type": "jump",
+			"target": "ch5_exam_morning"
+		},
+		{
+			"label": "ch5_farah_scene",
+			"type": "line",
+			"bg": "campus_convenience_store",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"center": {
+					"id": "mira",
+					"expression": "tired",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "worried",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "farah",
+			"text": "No way—hot Milo AND curry puffs?! {player_name}, are you secretly an angel sent by the Mass Comm gods? My editing timeline crashed twice and I was about to cry!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "mira",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "mira",
+			"text": "You're a lifesaver. She refused to take a break until the colour grading looked right."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "farah",
+			"text": "Okay, morale restored to 100%! Seriously though—thanks for showing up when the jokes weren't working tonight, {player_name}."
+		},
+		{
+			"type": "jump",
+			"target": "ch5_exam_morning"
+		},
+		{
+			"label": "ch5_sofia_scene",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "thoughtful",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "sofia",
+			"text": "The rain makes this whole library sound like it's underwater. Shouldn't you be memorizing sorting algorithms?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "If I read one more page of binary trees tonight, I'm going to forget my own name. How's your final-year thesis coming along?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "gentle_smile"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Steady. Writing about why people keep things unsaid is strangely peaceful at eleven at night. Stay as long as you like, {player_name}—quiet company is the rarest kind during exam week."
+		},
+		{
+			"type": "jump",
+			"target": "ch5_exam_morning"
+		},
+		{
+			"label": "ch5_daniel_scene",
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "daniel",
+			"text": "BRO! You brought Maggi Kari and actually agreed to walk me through linked lists?! Take my gaming headset—you're officially the greatest roommate in Block B history!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For the next two hours, the ceiling fan hums above packets of instant noodles and scribbled pointer diagrams until Daniel finally stops groaning at compiler warnings."
+		},
+		{
+			"label": "ch5_exam_morning",
+			"type": "line",
+			"bg": "dormitory_exterior_rain",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By Friday afternoon, the final mid-term paper is handed in. The campus breathes a collective sigh of relief even as light drizzle still cools the courtyard."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "WE SURVIVED!! Half my brain cells didn't make it, {player_name}, but we survived! Hakim says the Mid-Semester Campus Evening starts tomorrow at sunset—everyone's going!"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch5_exam_aftermath",
+			"prompt": "How do you wind down after finishing your last mid-term?",
+			"choices": [
+				{
+					"id": "celebrate_group",
+					"text": "Head straight to the cafeteria with Daniel for celebratory teh tarik and fried bananas.",
+					"set_flags": {
+						"ch5_celebrated_group": true
+					},
+					"jump_label": "ch5_wind_group"
+				},
+				{
+					"id": "quiet_rain_walk",
+					"text": "Take a quiet five-minute walk along the covered walkway listening to the rain first.",
+					"set_flags": {
+						"ch5_walked_alone": true
+					},
+					"jump_label": "ch5_wind_quiet"
+				}
+			]
+		},
+		{
+			"label": "ch5_wind_group",
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Pisang goreng panas in the rain—now THAT is peak Malaysian healing!"
+		},
+		{
+			"type": "jump",
+			"target": "ch5_end"
+		},
+		{
+			"label": "ch5_wind_quiet",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Standing under the shelter as cool rain mists across the garden, the pressure of the past week finally lifts—leaving a quiet warmth I didn't expect to feel when I first arrived in Melaka."
+		},
+		{
+			"label": "ch5_end",
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Mid-semester is behind us. Tomorrow night, the whole campus gathers by the lake."
+		}
+	]
+}

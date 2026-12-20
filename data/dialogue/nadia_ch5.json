@@ -1,0 +1,295 @@
+{
+	"id": "nadia_ch5",
+	"title": "Chapter 5 — A Complicated Past",
+	"route": "nadia",
+	"next_chapter": "nadia_ch6",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "NADIA ROUTE — THE THINGS WE CANNOT CONTROL",
+			"title": "Chapter 5 — A Complicated Past",
+			"subtitle": "Strangers at the Gate & Truths in the Rain",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_rain",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.6,
+			"ambient": "rain",
+			"ambient_fade": 1.6,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "nadia", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "On Tuesday evening, heavy grey clouds break over Universiti Seri Angkasa right as Nadia and I walk out toward the main entrance to catch a Grab for dinner. Rain drums loudly against the glass canopy of the guardhouse."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Just beyond the security barrier, parked with its hazard lights blinking slowly in the rain, sits an unmarked dark sedan. Two unfamiliar men in rain-damp jackets stand near the guard booth, speaking firmly to the campus guard while one gestures toward a folded sheet of paper."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "Beside me, Nadia freezes completely. Every drop of colour drains from her face as she catches sight of the older man near the barrier. Before I can ask a single word, her fingers grip my wrist tightly and pull me sharply back behind the covered pillar."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "worried" }
+			},
+			"speaker": "nadia",
+			"text": "Don't walk out there—turn around. Now, {player_name}. Back toward the Old Academic Building."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" }
+			},
+			"speaker": "aiman",
+			"text": "Nadia? Who are those men at the guardhouse? Did the guard turn them away?"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Glancing back over my shoulder, I see the campus security guard shaking his head firmly and waving the visitors back toward their car. The sedan reverses slowly into the rain-slicked avenue and disappears into the Melaka evening traffic."
+		},
+		{
+			"type": "line",
+			"bg": "old_academic_building",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "rain",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "serious", "anim": "fade_in" },
+				"right": { "id": "nadia", "expression": "worried", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Inside the empty, quiet corridor of the Old Academic Building, rain rattles steadily against the high timber shutters. Nadia leans back against the plaster wall, her hands trembling slightly as she checks her phone for messages from home."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Nadia, breathe. We're inside, security turned them away, and the car is gone. Tell me what just happened—you knew one of those men, didn't you?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "For five full seconds, the old Nadia tries to build another wall—her jaw clenching, searching for an excuse about 'distant relatives' or 'bank representatives.' Then she looks up into my eyes, sees that I'm not buying a single word of it, and lets her head drop slowly back against the wall."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "I never wanted you anywhere near this, {player_name}. That's why I only called it a 'business fallout' last week. If I keep lying to you now, it puts you in the dark when you don't deserve to be."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "serious" }
+			},
+			"speaker": "nadia",
+			"text": "Four years ago, my father ran a small coastal freight and logistics brokerage with my late uncle. When shipping margins crashed, my uncle secretly borrowed money from an illegal loan syndicate and let their associates use the company's paperwork to cover unrecorded cargo."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "The moment my father discovered what was hidden inside the ledgers, he refused to sign another manifest. He shut the business down, liquidated everything we owned to pay legitimate creditors, and turned the records over to the police."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" }
+			},
+			"speaker": "aiman",
+			"text": "He did the right thing—and the people behind that syndicate never let it go?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "sad" }
+			},
+			"speaker": "nadia",
+			"text": "For three years the case moved slowly through investigations while we relocated and tried to rebuild quietly. Then last month, prosecutors finally scheduled the main court hearing—and my father is one of the key witnesses."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "That man at the gate—he's one of the debt collectors who used to show up outside our old office. They're not trying to break onto campus in broad daylight; they're sending a message to my father. Showing him they know which university his daughter attends so he'll panic and withdraw his testimony."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The corridor goes cold around us, only the steady drumming of monsoon rain filling the silence. My mind races back through every piece of Nadia I thought I understood—the fierce obsession with control, the sleepless nights, the terrified silence whenever her phone rang from home."
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_opt_family_history",
+			"prompt": "Nadia stands stiffly beside the window, bracing herself while rain pours outside.",
+			"choices": [
+				{
+					"id": "ask_about_father",
+					"text": "[Optional Scene] Sit quietly beside her on the corridor bench until the downpour eases and ask what her family was like before all of this started.",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_flag_family_story": true },
+					"jump_label": "ch5_opt_family"
+				},
+				{
+					"id": "focus_on_safety",
+					"text": "Focus immediately on what you and campus security should do next to keep her and her family safe.",
+					"affection": { "nadia": 1 },
+					"jump_label": "ch5_truth_choice"
+				}
+			]
+		},
+		{
+			"label": "ch5_opt_family",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "nadia", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "I sit down quietly on the wooden hallway bench and wait until she sits beside me. For a minute neither of us speaks—just listening to the storm wash across the courtyard palms."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Before all this, my dad was the guy who bought me my first secondhand desktop computer when I was twelve—spent a whole Sunday helping me install Linux even though he barely knew what a terminal was."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "He used to tell me, 'Nadia, never build anything on crooked foundations. If the foundation is honest, you can sleep at night.' And he lived by it—even when it cost us everything we'd saved."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "sad" }
+			},
+			"speaker": "nadia",
+			"text": "That's why I couldn't stand it when people whispered that our family brought it on ourselves. My dad is the most stubbornly honest man I know. I just hate that honesty doesn't magically protect the people you love."
+		},
+		{
+			"label": "ch5_truth_choice",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "nadia", "expression": "worried" }
+			},
+			"speaker": "nadia",
+			"text": "Look, {player_name}... now you know the whole ugly mess. My parents already filed a police report on the harassment last week, and campus security has my hostel block flagged. Still—this isn't a normal university problem you can debug away."
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_ch5_truth_reaction",
+			"prompt": "Nadia watches your face closely, bracing for either fear or recklessness.",
+			"choices": [
+				{
+					"id": "steady_smart_support",
+					"text": "\"Let's report that sedan's plate to campus security and your father's police officer right now. You're not handling this alone—and I'm not going anywhere.\"",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_ch5_smart_support": true },
+					"jump_label": "ch5_resp_smart"
+				},
+				{
+					"id": "reckless_confrontation",
+					"text": "\"Next time those guys show up near the gate, I'll go out there myself and make sure they leave you alone for good.\"",
+					"affection": { "nadia": -3 },
+					"set_flags": { "nadia_ch5_reckless": true },
+					"jump_label": "ch5_resp_reckless"
+				}
+			]
+		},
+		{
+			"label": "ch5_resp_smart",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "Tension drains slightly from her shoulders as she exhales—relieved that I didn't panic, didn't recoil, and didn't try to play an action hero."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "...You actually remembered to notice the guardhouse camera angle before panicking. Honestly, {player_name}, how are you this infuriatingly steady when I'm shaking?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Somebody on this team has to keep the exception handler running. Come on—let's walk straight to the security office together and call your dad."
+		},
+		{
+			"type": "jump",
+			"target": "ch5_end"
+		},
+		{
+			"label": "ch5_resp_reckless",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "angry" }
+			},
+			"speaker": "nadia",
+			"text": "Are you out of your mind?! This isn't an arcade cabinet, {player_name}! Walking up to syndicate collectors like some movie hero is the fastest way to get yourself hurt—and give them even more leverage over my family!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "...You're right. I just hated seeing you look that scared. I won't do anything stupid—let's report it properly to security and the police instead."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "worried" }
+			},
+			"speaker": "nadia",
+			"text": "Promise me that. If anything happened to you because you tried to play bodyguard for me, I would never forgive myself."
+		},
+		{
+			"label": "ch5_end",
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.6,
+			"ambient": "rain",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "serious", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "After logging the incident with Universiti Seri Angkasa's security desk—who immediately forward the gate CCTV clip to Melaka police—I walk Nadia right to her hostel entrance and return to Room 304 in the pouring rain."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For hours, I stare at the rain-streaked windowpane. In Computer Science, every fault has a deterministic root cause you can isolate and fix. Tonight, for the first time, I understand the quiet dread Nadia has lived with for four years: you can write the cleanest life possible and still collide with things you cannot control."
+		}
+	]
+}

@@ -1,0 +1,339 @@
+{
+	"id": "aisyah_ch7",
+	"title": "Chapter 7 — A Promise to Remember",
+	"route": "aisyah",
+	"next_chapter": "aisyah_ch8",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "AISYAH ROUTE — THE MEANING OF TIME",
+			"title": "Chapter 7 — A Promise to Remember",
+			"subtitle": "Sunlit Windows, Growing Herbs & Golden Dusk",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_morning",
+			"bgm": "aisyah",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "aisyah", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "By the final month of the semester, the frangipani trees along the university entrance have begun shedding white-and-gold petals across the pavement. After her latest cardiology review in Kuala Lumpur, Aisyah's doctors recommended she step back from hostel living and rest quietly at her aunt's terrace house in Melaka while finishing her remaining assignments remotely."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Before her family picks up her hostel luggage tomorrow morning, she texted me last night with one simple request: 'No rushing, no textbooks—just one slow day visiting our favourite corners of campus together.'"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Good morning, {player_name}! Look—not a single lecture note in my tote bag today. Just two thermoses of warm honey-lemon tea and a very official itinerary."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Lead the way, captain. Remember—your pace all day."
+		},
+		{
+			"type": "line",
+			"bg": "library_morning",
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Our first stop needs no explanation. Upstairs in the Central Library, morning sunlight streams through the tall windows onto the third oak table from the left—the exact spot beside the working power outlet."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "prologue_shared_table_aisyah" },
+			"characters": {
+				"right": { "id": "aisyah", "expression": "laughing" }
+			},
+			"speaker": "aisyah",
+			"text": "Do you remember how flustered I was on Orientation Day when I realized I'd accidentally claimed your chair? You looked so sleepy and polite I thought you might just turn around and leave!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Honestly, I almost did. Thank goodness I stayed."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_ch1_honest_trust" },
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "You told me once that sitting across from me at this table was the calmest part of your week. I never told you—it was the brightest part of mine."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We sit across from each other for twenty unhurried minutes with nothing open on the wood between us—just watching dust motes drift through the morning sunbeams while students quietly turn pages two aisles away."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_medicine",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Before the midday sun climbs too high, we walk slowly over to the bright inner courtyard of the Faculty of Medicine. Along the shaded brick ledge, the clay pots of mint, young pandan, and rosemary are thriving—green shoots reaching cleanly toward the skylight."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Look at the rosemary! It's grown almost three inches since we trimmed it—and the mint hasn't wilted once in this heat."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_flag_herb_caretaker" },
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Official co-custody in action. Rosemary likes dry feet, mint drinks like Daniel after futsal—see, I memorized the syllabus."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Aisyah brushes a fingertip gently along a sprig of rosemary, bringing the clean pine scent briefly to her palm before turning to look at me."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "While I'm resting at my aunt's house... will you still drop by once or twice a week to check on them for me? Even after this semester ends?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" }
+			},
+			"speaker": "aiman",
+			"text": "Every single week, Aisyah. And when the rosemary outgrows this pot, I'll move it into a bigger one myself."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Hehe... you remembered. Thank you, {player_name}."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "After resting through the hot afternoon at the café over quiet conversation and chilled drinks, we return to campus one final time as the sky turns molten amber above the university lake."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We stand side by side at the exact section of wooden boardwalk where the lanterns lit our walk at mid-semester. Aisyah pours two steaming paper cups of honey-lemon tea from her thermos, then reaches carefully into her canvas bag."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "shy" }
+			},
+			"speaker": "aisyah",
+			"text": "I brought two things for you to hold onto for me, {player_name}."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "First, she sets a small ribboned biscuit tin on the railing—still faintly warm from her aunt's kitchen earlier that morning."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_cookie_stars" },
+			"characters": {
+				"right": { "id": "aisyah", "expression": "laughing" }
+			},
+			"speaker": "aisyah",
+			"text": "Yes, I shaped three of them into slightly lopsided sleepy starfish on purpose! Don't pretend you aren't impressed."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "aisyah_cookie_classic" },
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "Nenek's classic swirls, with an extra little heart of gula melaka in every single one. Just how you liked them."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Then she places a second object gently into my palm—her palm-sized, cream-bound 'Small Good Things' pocket notebook, its edges softened from years of careful hands."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" }
+			},
+			"speaker": "aiman",
+			"text": "Aisyah... wait—this is your notebook. You write in this every day. I can't take this from you."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Her expression stays calm and steady, though her eyes shine softly in the golden sunset reflection."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Look at the back half, {player_name}. There are still almost forty blank pages left. I've written every good memory I wanted to keep up until today—and the last entry inside is already about this semester with you."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "worried" }
+			},
+			"speaker": "aisyah",
+			"text": "Promise me something, okay? Don't read that last page tonight—wait until a day when you really need to remember me."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "Aisyah... don't talk like tomorrow is the last time I'll see you. I'm coming to visit you at your aunt's house every weekend after finals."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "And I want you to visit! Bring Daniel's terrible stories and complain about Dr. Nadia's exams to me on the veranda. Just... both of us know how unpredictable my heart has been these past two weeks. I don't want to leave anything important unsaid between us."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "If my time runs shorter than either of us wished... I'm not afraid of being forgotten, {player_name}. What scares me is imagining you closing yourself off again—going back to eating alone, walking past the lake with your headphones up, letting the rest of your life turn grey because loving me hurt."
+		},
+		{
+			"type": "line",
+			"cg": "cg_aisyah_06_promise",
+			"speaker": "narrator",
+			"text": "The sunset drops low over the water, bathing the boardwalk in deep copper and rose. Aisyah lifts both hands and presses them warmly around mine over the cream notebook."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "So make me one promise right here by the lake. Whatever happens after this semester... promise me you'll keep living your ordinary days properly—for both of us."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_ch7_promise_words",
+			"prompt": "Her cool fingers tremble slightly against yours as dusk settles across the water.",
+			"choices": [
+				{
+					"id": "promise_live_fully",
+					"text": "\"I promise, Aisyah. I'll finish my degree, keep showing up for our friends, and never let the days you taught me to love go grey.\"",
+					"affection": { "aisyah": 4 },
+					"set_flags": { "aisyah_promise_live_fully": true },
+					"jump_label": "ch7_vow_live"
+				},
+				{
+					"id": "promise_keep_writing",
+					"text": "\"I promise. I'll fill every blank page left in this notebook with new small good things—so your story keeps living inside my life.\"",
+					"affection": { "aisyah": 4 },
+					"set_flags": { "aisyah_promise_keep_writing": true },
+					"jump_label": "ch7_vow_write"
+				}
+			]
+		},
+		{
+			"label": "ch7_vow_live",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "My throat aches so fiercely I can barely get the words out cleanly, yet I meet her eyes without blinking. She deserves a vow made with steadiness, not avoidance."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "...Thank you, {player_name}. Hearing you promise that—it feels like setting down the heaviest weight I've carried all year."
+		},
+		{
+			"type": "jump",
+			"target": "ch7_promise_close"
+		},
+		{
+			"label": "ch7_vow_write",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her eyes widen softly, bright tears spilling over even as the gentlest, most radiant smile blooms across her face."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "You're going to fill the rest of my notebook for me...? Oh, {player_name}—make sure you write down the silly days too, okay? Especially the days you burn Maggi or try baking cookies without me yelling at the oven."
+		},
+		{
+			"label": "ch7_promise_close",
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Sometimes the smallest moments become the memories we treasure the most. Thank you for giving me a semester full of them."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" },
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "We linger by the railing until the first stars pierce the purple dusk and the campus lanterns reflect unbroken gold across the lake. When I hold her close beneath the quiet rain trees, I wish with every fibre of my being that time could stop right here—even knowing that tomorrow is already on its way."
+		}
+	]
+}

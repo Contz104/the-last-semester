@@ -1,0 +1,286 @@
+{
+	"id": "sofia_ch8",
+	"title": "Chapter 8 — The Empty Page",
+	"route": "sofia",
+	"next_chapter": "sofia_epilogue",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "none",
+			"characters": {
+				"clear": true
+			},
+			"overline": "SOFIA ROUTE — THE PERSON NOBODY TRULY KNEW",
+			"title": "Chapter 8 — The Empty Page",
+			"subtitle": "Dawn Rain & What Was Left Behind",
+			"duration": 3.0
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"bgm": "tragedy",
+			"bgm_fade": 1.6,
+			"ambient": "rain",
+			"ambient_fade": 1.5,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "surprised",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Rain wakes me before sunrise—a steady grey downpour drumming across the dormitory corrugated awnings. When I reach blindly for my phone at 6:15 AM, a single message timestamped 4:42 AM glows against the dark glass."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "'Check the wooden bench at the Old Academic Building once the rain slows. Please don't come looking for me at the terminal, {player_name}. I couldn't have left if I had to say goodbye twice.'"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "worried"
+				}
+			},
+			"speaker": "narrator",
+			"text": "My fingers shake as I tap the call button. Instead of ringing, an automated Malaysian carrier voice replies smoothly that the number is no longer in service. I pull on my jacket, grab my umbrella, and sprint out the door before Daniel can even sit up from his bunk."
+		},
+		{
+			"type": "line",
+			"bg": "bus_terminal",
+			"bgm": "tragedy",
+			"bgm_fade": 1.2,
+			"ambient": "rain",
+			"ambient_fade": 1.0,
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "sad",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Even though she told me not to, I still catch the first Grab into town and run straight into Melaka Sentral's departure concourse. Mist blows sideways beneath the high concrete canopy. Platform 4 is already empty—only twin streaks of red tail-lights disappearing into the grey highway spray."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "...I'm too late."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Commuters hurry past with folded umbrellas and warm paper bags of nasi lemak. Nobody slows down; nobody notices a single missing student among a hundred departing coaches. Rain runs down the collar of my shirt as I stand motionless beneath the departure board."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_psychology",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "sad",
+					"anim": "fade_in"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "worried",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "dr_nadia_rahman",
+					"expression": "serious",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By nine o'clock, I'm back on campus soaked to the knees. Daniel finds me outside the Faculty of Psychology office and walks quietly at my shoulder without making a single joke—handing me a dry towel from his backpack just as Dr. Nadia Rahman steps into the corridor."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "{player_name}... I suspected you might come by. Sofia submitted her bound final thesis and academic clearance paperwork to the faculty dropbox before dawn—complete, verified, and officially eligible for degree conferral in absentia."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Dr. Nadia... did she leave any forwarding address? Any way to make sure she's safe?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "dr_nadia_rahman",
+					"expression": "sad"
+				}
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "She signed a formal privacy restriction with the registrar's office. Neither her family nor the university can request her relocation records. In fact, a chauffeur representing her father arrived at administration an hour ago demanding her contact details—and the dean declined under student confidentiality."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "dr_nadia_rahman",
+					"expression": "serious"
+				}
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "She wasn't running blindly, {player_name}. For a young woman who spent years letting others speak for her, it was the most deliberate decision I have ever seen a student make. Even if it hurts everyone she had to leave behind."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"exit": "fade_out"
+				},
+				"center": {
+					"id": "daniel",
+					"expression": "sad"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Hey... {player_name}. You said her message mentioned the Old Academic Building, right? Go check it on your own. I'll wait back at the dorm whenever you're ready to talk—no rush."
+		},
+		{
+			"type": "line",
+			"bg": "old_academic_building",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "rain",
+			"ambient_fade": 1.4,
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "sad",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "The monsoon downpour eases into a thin silver drizzle as I climb the worn stone steps of the Old Academic Building. The corridor is completely silent—just rainwater dripping steadily from the timber eaves onto the courtyard tiles."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "And there, resting squarely in the dry center of the wooden bench where I first saw her during my first week at Universiti Seri Angkasa, lies Sofia's brown leather journal."
+		},
+		{
+			"type": "line",
+			"cg": "cg_sofia_06_empty_page",
+			"characters": {
+				"clear": true
+			},
+			"speaker": "narrator",
+			"text": "It's tucked carefully inside a clear waterproof sleeve, weighted down against the damp wind with a single dried bougainvillea petal pressed beneath the elastic band. My hands tremble slightly as I slide the journal free and open it to the silk ribbon bookmark."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Folded neatly inside is a handwritten letter in Sofia's unmistakable, composed dark-blue ink—except near the bottom edge, where a single pale smudge softens two words as though a drop fell before the ink dried."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "'Dear {player_name}, By the time you find this bench, Nadira and I will already be hours away—starting over somewhere my father's connections cannot draft my future or intercept my mail.'"
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "'I owe you an apology that doesn't fit on paper. For weeks I let myself hope there was a neat, gentle way to keep both my freedom and the quiet afternoons we shared at Universiti Seri Angkasa. After seeing those twenty-one unopened letters, I realized there wasn't.'"
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "'If I had told you where I was going—or stayed within reach of Melaka—my father would have traced every lead back to you and dragged you into a family storm you never deserved. And worse, if I had looked at you in the rain this morning, I wouldn't have had the strength to walk out of that empty room.'"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"flag": "sofia_flag_trusted_freedom",
+				"equals": true
+			},
+			"speaker": "sofia",
+			"text": "'Remember how you told me you stood behind whatever choice belonged to me? That was the first moment I stopped feeling guilty for wanting a life of my own. Thank you for loving me lightly enough to let me breathe.'"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"flag": "sofia_flag_asked_stay",
+				"equals": true
+			},
+			"speaker": "sofia",
+			"text": "'I know you asked me to stay and fight them beside you. Please believe me when I say leaving without you is the hardest thing I have ever done—precisely because staying with you was the only thing that ever felt like home.'"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"flag": "sofia_flag_library_margins",
+				"equals": true
+			},
+			"speaker": "sofia",
+			"text": "'Keep my copy of the annotated novel too—every pencilled line I left in the margins was meant for someone who actually slowed down enough to read them.'"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"flag": "sofia_ch2_peeked_journal",
+				"equals": true
+			},
+			"speaker": "sofia",
+			"text": "'You teased me once about wanting to peek inside these leather covers. Now every page belongs to you—even the quiet ones I used to be afraid to show anyone.'"
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "'I'm leaving my journal with you—every observation from the years I spent hiding behind polite silence. I stopped writing on the second-to-last leaf. Because the person who lived inside those expectations doesn't exist anymore, and wherever I go next has to begin on a page nobody else can edit.'"
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "'Thank you for knowing the person nobody else ever tried to meet. Please don't stop looking closely at the quiet corners of the world. — Sofia.'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I turn past her final neat entry. Facing the inside back cover lies one pristine, cream-colored sheet—completely untouched. Not a date, not a footnote, not a goodbye."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "An empty page."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "sad"
+				}
+			},
+			"speaker": "narrator",
+			"text": "I sit alone on the weathered wooden bench holding the warm leather cover against my chest while the Melaka rain finally clears to pale silver mist. No footsteps come up the stone stairs. No quiet voice corrects my posture or offers a calm footnote from the shadows."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She is finally free—somewhere far beyond the walls that tried to contain her. And here, in the quiet building where she first let her guard down, all that remains is the silence she taught me how to understand."
+		}
+	]
+}

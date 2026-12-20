@@ -1,0 +1,38 @@
+{
+	"the_last_promise": {
+		"id": "the_last_promise",
+		"heroine": "aisyah",
+		"title": "The Last Promise",
+		"theme": "The Meaning of Time",
+		"quote": "Some promises aren't broken—they simply outlive the time we were given."
+	},
+	"the_unfinished_code": {
+		"id": "the_unfinished_code",
+		"heroine": "nadia",
+		"title": "The Unfinished Code",
+		"theme": "The Things We Cannot Control",
+		"quote": "You can debug every line you write, yet still have no control over what waits outside the lab."
+	},
+	"the_last_photograph": {
+		"id": "the_last_photograph",
+		"heroine": "farah",
+		"title": "The Last Photograph",
+		"theme": "Memories That Stay",
+		"quote": "The shutter clicked once, and somehow that single afternoon had to last forever."
+	},
+	"the_empty_page": {
+		"id": "the_empty_page",
+		"heroine": "sofia",
+		"title": "The Empty Page",
+		"theme": "The Person Nobody Truly Knew",
+		"quote": "The hardest pages to read are the ones she never found the courage to write."
+	},
+	"neutral_conclusion": {
+		"id": "neutral_conclusion",
+		"heroine": "neutral",
+		"is_neutral": true,
+		"title": "An Ordinary Semester",
+		"theme": "Common Route — Neutral Conclusion",
+		"quote": "You got the quiet semester you asked for—yet some stories remain waiting for another semester."
+	}
+}

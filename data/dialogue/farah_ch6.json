@@ -1,0 +1,232 @@
+{
+	"id": "farah_ch6",
+	"title": "Chapter 6 — Tomorrow's Photograph",
+	"route": "farah",
+	"next_chapter": "farah_ch7",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "farah",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — MEMORIES THAT STAY",
+			"title": "Chapter 6 — Tomorrow's Photograph",
+			"subtitle": "Shortlisted Dreams, Festival Lanterns & Honest Futures",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "faculty_communication",
+			"bgm": "farah",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "surprised", "anim": "fade_in" },
+				"center": { "id": "mira", "expression": "happy", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "excited", "anim": "slide_in" }
+			},
+			"speaker": "farah",
+			"text": "WE GOT IN!! WE ACTUALLY GOT IN!! {player_name}, MIRA—READ THAT EMAIL BEFORE I FAINT ON THE BEANBAG!!"
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "'Dear Farah, we are delighted to inform you that Melaka After Five has been shortlisted as a featured student documentary showcase for the Regional Youth Visual Arts Exhibition!' OH MY GOODNESS, FARAH!!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Wait—'cute hobby content,' huh? Somebody please forward that acceptance letter to the guest reviewer from Tuesday."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "laughing" }
+			},
+			"speaker": "farah",
+			"text": "Haha, I'm printing it in 48-point bold font and sticking it next to my desk! And the best part—the local community gallery in Melaka town is hosting a preview night next week if I pick up the framed high-gloss proofs from the print shop this Saturday!"
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_opt_campus_festival",
+			"prompt": "Hakim pokes his head in asking if Farah wants to hang four teaser prints at tonight's campus acoustic lantern evening.",
+			"choices": [
+				{
+					"id": "help_hang_teaser_prints",
+					"text": "[Optional Scene] Help Farah, Mira, and Hakim set up a mini lantern preview wall at the Student Activity Centre tonight.",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_flag_festival_proofs": true },
+					"jump_label": "ch6_opt_lanterns"
+				},
+				{
+					"id": "head_straight_mamak",
+					"text": "Skip the setup rush and head straight out to celebrate with Mira at the mamak restaurant.",
+					"affection": { "farah": 1 },
+					"jump_label": "ch6_mamak_dreams"
+				}
+			]
+		},
+		{
+			"label": "ch6_opt_lanterns",
+			"type": "line",
+			"bg": "student_activity_centre",
+			"bgm": "campus_day",
+			"bgm_fade": 1.5,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"center": { "id": "mira", "expression": "smiling" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "Warm string lanterns glow above the Student Activity Centre courtyard as Hakim clips four large test prints of 'Melaka After Five' onto a sunlit timber board. Almost immediately, passing students slow down—pointing fondly at the familiar makcik kuih stall, the rain-slicked bus stop, and the sunlit campus library steps."
+		},
+		{
+			"type": "line",
+			"unlock_memory": "mem_farah_06_mira_lanterns",
+			"sfx": "camera_shutter",
+			"speaker": "farah",
+			"text": "Look at those two first-year girls smiling at the rain-umbrella print, Mira... they don't even know who took it, and it reminded them of home. That's all I ever wanted a camera to do."
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "You earned every single smile on that board, Farah. Don't ever let anyone convince you ordinary stories are small."
+		},
+		{
+			"label": "ch6_mamak_dreams",
+			"type": "line",
+			"bg": "mamak_restaurant",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "smiling", "anim": "fade_in" },
+				"center": { "id": "mira", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "farah", "expression": "happy", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Later that evening, we celebrate at the lively mamak restaurant near campus over crispy roti canai, teh tarik, and cold lime juice. Once the initial excitement settles into warm conversation, Farah glances thoughtfully at Mira and then at me."
+		},
+		{
+			"type": "line",
+			"speaker": "farah",
+			"text": "Actually... I finally called my dad back an hour ago and showed him the exhibition acceptance letter. He was quiet for a bit, then said if I really believe in visual journalism and documentary storytelling, he won't force me into corporate PR."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "mira", "expression": "happy" }
+			},
+			"speaker": "mira",
+			"text": "Wait—really?! Farah, that's massive! Does that mean our crazy late-night graduation idea is officially back on the table?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "farah",
+			"text": "Yes!! {player_name}, hear us out—after we graduate, Mira and I want to start a tiny independent Malaysian storytelling studio: documentary shorts, local craft & food photo essays, small-business visual stories! No soulless templates—just real people."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "worried" }
+			},
+			"speaker": "farah",
+			"text": "I know it sounds scary and unpredictable compared to a safe office salary. Sometimes I still worry what happens if our first year is rough... what do you honestly think, {player_name}?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "farah_ch6_future_promise",
+			"prompt": "Farah looks across the mamak table, genuinely valuing your honest perspective.",
+			"choices": [
+				{
+					"id": "back_indie_studio",
+					"text": "\"With your eye and Mira's organization, that studio is going to make something unforgettable. Go for it—I'll back you every step of the way.\"",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_flag_backed_studio": true },
+					"jump_label": "ch6_resp_back"
+				},
+				{
+					"id": "offer_build_website",
+					"text": "\"Sign me up as your unofficial Computer Science co-founder—I'll build the portfolio site and archive engine for free, payment in coconut shakes.\"",
+					"affection": { "farah": 3 },
+					"set_flags": { "farah_flag_web_dev_deal": true },
+					"jump_label": "ch6_resp_web"
+				},
+				{
+					"id": "voice_cautious_doubt",
+					"text": "\"Independent media is tough financially—maybe work two years at an agency first so you don't burn through your savings.\"",
+					"affection": { "farah": -2 },
+					"set_flags": { "farah_flag_cautious_advice": true },
+					"jump_label": "ch6_resp_caution"
+				}
+			]
+		},
+		{
+			"label": "ch6_resp_back",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "big_smile" }
+			},
+			"speaker": "farah",
+			"text": "Hear that, Mira?! Official endorsement secured! Thank you, {player_name}—seriously, knowing you believe in tomorrow's version of me makes the whole scary leap feel possible!"
+		},
+		{
+			"type": "jump",
+			"target": "ch6_close"
+		},
+		{
+			"label": "ch6_resp_web",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "laughing" }
+			},
+			"speaker": "farah",
+			"text": "SOLD!! Unlimited coconut shakes and lifetime tech-support status! Look at us—we're already planning our life past Universiti Seri Angkasa!"
+		},
+		{
+			"type": "jump",
+			"target": "ch6_close"
+		},
+		{
+			"label": "ch6_resp_caution",
+			"type": "line",
+			"characters": {
+				"right": { "id": "farah", "expression": "serious" }
+			},
+			"speaker": "farah",
+			"text": "Fair enough—I know you're only saying that because you don't want us struggling. Still, Mira and I are budgeting carefully, and if we wait until everything feels 100% safe, we'll keep putting our dreams off until 'someday' never comes."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "...You're right. Don't wait for 'someday'—I'm behind you, Farah."
+		},
+		{
+			"label": "ch6_close",
+			"type": "line",
+			"characters": {
+				"center": { "id": "mira", "expression": "happy" },
+				"right": { "id": "farah", "expression": "happy" }
+			},
+			"speaker": "narrator",
+			"text": "We clink three tall glasses of iced teh tarik beneath the bright fluorescent hum of the mamak—toasting an exhibition, a future studio, and a bright tomorrow none of us realized was already slipping through our fingers."
+		}
+	]
+}

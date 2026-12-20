@@ -1,0 +1,69 @@
+{
+	"title": "Bab 4 — Perasaan Yang Tidak Tertulis",
+	"entries": {
+		"0": {
+			"overline": "LALUAN SOFIA — INSAN YANG TIADA SIAPA BENAR-BENAR KENALI",
+			"title": "Bab 4 — Perasaan Yang Tidak Tertulis",
+			"subtitle": "Wap Teh Kamomil, Dakwat di Kertas & Melangkah Keluar dari Skrip"
+		},
+		"1": {
+			"text": "Lewat petang Ahad, cahaya keemasan yang lembut melimpah masuk menerusi tingkap kayu tinggi kafe kecil di luar kampus. Aku tiba sepuluh minit lebih awal bersama seteko teh kamomil yang masih berasap dari kaunter — lalu berhenti seketika di sisi meja sudut kami."
+		},
+		"2": {
+			"text": "Sofia sudah pun duduk di tepi tingkap yang disinari matahari petang, rambut gelapnya yang panjang jatuh lembut di sisi pipi sambil pen dakwatnya bergerak lancar merentasi helaian krim jurnal kulit coklatnya. Untuk satu detik yang jarang kulihat, wajahnya tidak lagi menyimpan jarak yang sopan mahupun ketenangan yang terlatih — cuma ketenangan yang tulus dan sarat renungan."
+		},
+		"3": {
+			"text": "Oh — {player_name}. Awak ingat teh kamomil tanpa perlu ditanya. Sekejap — awak berdiri di situ memerhatikan saya menulis ke tadi?"
+		},
+		"4": {
+			"text": "Saya tak nak ganggu alur fikiran awak. Awak nampak tenang sangat bila sedang menulis."
+		},
+		"5": {
+			"text": "...Sebenarnya, saya tengah tulis betapa peliknya sebulan kebelakangan ni. Selalunya, setiap kali ada yang cuba mendekati saya, mereka jatuh hati pada imej saya yang tenang dan teratur — tapi sebaik saja saya penat atau mula ragu-ragu, riak kecewa terus terbayang di wajah mereka."
+		},
+		"6": {
+			"text": "Dengan awak, saya tak rasa macam sedang gagal peperiksaan kalau saya berdiam diri selama lima minit. Awak siap ingat cara saya minum teh."
+		},
+		"7": {
+			"text": "Dan awak tak pernah sekali pun cuba mengintai jurnal saya — yang entah kenapa buat saya lebih teringin berkongsi fikiran dengan awak berbanding orang lain."
+		},
+		"8": {
+			"text": "Apabila lampu kafe mula dimalapkan menjelang malam, kami berjalan pulang beriringan di bawah rimbunan pokok hujan-hujan di tepi tasik universiti. Pantulan cahaya jingga beriak lembut di permukaan air gelap ketika senja beransur ke rona nila pekat."
+		},
+		"9": {
+			"text": "Hei, {player_name}... saya selalu berhati-hati dengan kata-kata, sebab sebaik saja sesuatu yang jujur dilafazkan, kita dah tak boleh simpan semula ke dalam buku nota yang tertutup."
+		},
+		"10": {
+			"text": "Walaupun saya tahu saya dah di tahun akhir — walaupun saya tahu hidup saya di luar kampus jauh lebih rumit daripada apa yang sempat saya ceritakan — saya tetap mendapati diri saya mahu habiskan setiap petang yang tenang di sisi awak. Beritahu saya dengan jujur... adakah saya cuma berkhayal tentang apa yang ada antara kita?"
+		},
+		"11": {
+			"prompt": "Sofia berdiri tenang di bawah lampu kuning tepi tasik, menurunkan seluruh benteng hatinya buat pertama kali.",
+			"choices": {
+				"confess_gentle_hand": "Hulurkan tangan dengan lembut dan genggam jemarinya. \"Awak tak berkhayal langsung, Sofia. Saya dah jatuh hati pada awak — bukan pada topeng tenang tu, tapi insan sebenar di sebaliknya.\"",
+				"confess_quiet_honesty": "\"Sejak petang pertama di Bangunan Akademik Lama, awaklah orang yang paling saya nantikan untuk ditemui. Awak tak perlu sembunyikan hati awak daripada saya, Sofia.\"",
+				"hesitate_cautious": "\"Saya betul-betul ambil berat tentang awak, Sofia, cuma kalau hidup awak di luar kampus serumit tu, mungkin kita tak patut terburu-buru meletakkan status lagi.\""
+			}
+		},
+		"12": {
+			"text": "Tangannya sedikit menggeletar di dalam genggamanku untuk setengah degupan jantung — sebelum jemarinya menutup erat membalas peganganku, sementara rona merah jambu yang lembut memercik di pipinya."
+		},
+		"13": {
+			"text": "...Saya dah habiskan dua puluh tiga tahun melatih jawapan paling selamat untuk setiap soalan, {player_name}. Sekarang ni saya langsung tak ada skrip — kecuali hakikat bahawa saya pun dah jatuh hati pada awak."
+		},
+		"15": {
+			"text": "Dia melangkah sedikit lebih dekat di bawah cahaya lampu jingga, menyandarkan dahinya seketika pada bahuku sebelum menyelitkan jemarinya dengan tenang ke dalam genggamanku."
+		},
+		"16": {
+			"text": "Mendengar awak melafazkannya dengan setenang tu... rasanya macam akhirnya dapat menanggalkan kot berat yang dah bertahun-tahun saya pakai di dalam rumah. Saya sangat menyayangi awak, {player_name}."
+		},
+		"18": {
+			"text": "Bayangan redup yang sayu melintas seketika di mata gelapnya sebelum senyuman sopan yang tenang itu kembali terukir perlahan."
+		},
+		"19": {
+			"text": "...Awak mungkin lebih bijak daripada saya kerana berhati-hati. Tapi — terima kasih sebab jujur dengan saya daripada menabur janji yang awak sendiri belum pasti. Saya tetap menghargai setiap langkah kita bersama, {player_name}."
+		},
+		"20": {
+			"text": "Di bawah langit Melaka yang tenang dan berbintang, kami melangkah perlahan meninggalkan tepi tasik — kedua-duanya merasai betapa jarangnya dapat benar-benar difahami, meskipun beban senyap kehidupan keluarganya yang belum terungkap sedang menanti di hadapan."
+		}
+	}
+}

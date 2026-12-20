@@ -1,0 +1,59 @@
+{
+	"title": "Bab 6 — Bilik Kosong",
+	"entries": {
+		"0": {
+			"overline": "LALUAN SOFIA — INSAN YANG TIADA SIAPA BENAR-BENAR KENALI",
+			"title": "Bab 6 — Bilik Kosong",
+			"subtitle": "Tingkap Monsun, Identiti & Keberanian untuk Bernafas"
+		},
+		"1": {
+			"text": "Minggu pembentangan tesis tahun akhir tiba di bawah gumpalan awan ribut petang. Di luar bilik seminar Psikologi, Dr. Nadia Rahman berhenti seketika untuk memberikan pujian yang jarang namun tulus kepada Sofia selepas meneliti lampiran data rentas disiplinnya."
+		},
+		"2": {
+			"text": "Tesis awak tentang topeng emosi ini amat tajam pemerhatiannya, Sofia — jujur tanpa menjadi sinis. Apa jua laluan pengajian lanjutan yang awak pilih selepas Universiti Seri Angkasa, pastikan ia satu laluan yang benar-benar layak untuk suara awak."
+		},
+		"3": {
+			"text": "Sofia mengucapkan terima kasih dengan penuh tertib — namun sebaik sahaja koridor itu lengang, seri sopan itu terus pudar dari matanya. Ketika hujan lebat Melaka mula mencurah membasahi halaman kampus, kami berteduh di koridor kayu berbumbung Bangunan Akademik Lama, tempat segala-galanya bermula."
+		},
+		"4": {
+			"text": "Hujan menghentam bumbung genting dan mengaburkan pepohon palma hijau di luar bingkai kayu. Sofia duduk di bangku kayu yang sudah akrab itu, jurnal kulitnya tertutup rapat di atas lutut, merenung halaman konkrit yang basah."
+		},
+		"5": {
+			"text": "Awak tahu bagaimana rasanya dipuji setiap hari untuk seseorang yang bukan diri awak, {player_name}? Rasanya macam berdiri di dalam sebuah bilik kosong yang dihias indah. Semua orang memuji langsirnya, rak bukunya yang kemas, suasana yang tenang — dan tiada siapa sedar dah tak cukup udara untuk bernafas di dalamnya."
+		},
+		"6": {
+			"text": "Mak ayah saya dah pun muktamadkan tiket penerbangan ke London minggu lepas peperiksaan akhir — siap aturkan majlis makan malam perkenalan dengan anak kenalan keluarga sebaik saja saya mendarat. Sama macam apa yang mereka cuba buat pada Nadira dulu."
+		},
+		"7": {
+			"text": "Buat pertama kali sejak aku mengenalinya, suara Sofia yang sentiasa tenang itu bergetar — setitis air mata yang sunyi gugur di pipinya ketika dia menekup matanya seketika dengan tapak tangan."
+		},
+		"8": {
+			"text": "Selama bertahun-tahun saya fikir saya mampu bertahan dengan cuma berdiam diri dan biar mereka tentukan segalanya. Lepas tu saya jumpa awak di koridor lama ni... dan buat pertama kali dalam dua puluh tiga tahun, saya sedar saya tak mahu lenyap ke dalam pelan hidup orang lain. Saya mahukan hidup saya sendiri — cuma saya tak tahu macam mana nak menuntutnya tanpa menghancurkan tempat saya membesar."
+		},
+		"9": {
+			"text": "Hujan terus mencurah di luar gerbang lama yang dimamah cuaca. Aku duduk di sisinya — cukup rapat sehingga bahu kami bersentuhan — merasai sepenuh beban sebuah keputusan yang tidak mampu digalas oleh sesiapa selain dirinya sendiri."
+		},
+		"10": {
+			"prompt": "Sofia memandang kau tanpa sebarang benteng, hatinya terbuka luas dan rapuh, menanti apa yang sebenarnya kau mahukan daripadanya.",
+			"choices": {
+				"support_her_own_freedom": "\"Apa jua pilihan yang benar-benar milik AWAK — bukan ayah awak, malah bukan kehendak saya sekalipun — saya sokong penuh kebebasan awak, Sofia. Awak berhak untuk bernafas.\"",
+				"ask_her_to_stay_melaka": "\"Janji dengan saya awak akan kekal di Melaka bersama saya lepas konvokesyen — kita cari jalan untuk berdepan dengan mak ayah awak sama-sama.\""
+			}
+		},
+		"11": {
+			"text": "Dia menatap mataku untuk satu detik yang panjang dan hening — seolah-olah sedang menghafal nada suara seseorang yang akhirnya menyayanginya tanpa membina sebuah sangkar baharu."
+		},
+		"12": {
+			"text": "...Terima kasih, {player_name}. Awak satu-satunya orang dalam hidup saya yang pernah tanya apa yang *saya* mahu — dan benar-benar memaksudkannya. Hujung minggu ni saya akan balik ke rumah untuk ambil dokumen zaman kanak-kanak saya dan akhirnya berdepan dengan mak ayah saya secara jujur."
+		},
+		"14": {
+			"text": "Senyuman nipis yang sarat kepedihan terukir di wajahnya ketika dia menyelitkan jemarinya perlahan-lahan ke celah jari-jariku."
+		},
+		"15": {
+			"text": "Sebahagian daripada diri saya tak mahukan apa-apa selain berjanji begitu kepada awak, {player_name}... sungguh. Biar saya balik ke rumah hujung minggu ni dulu dan selesaikan segala yang terpendam antara saya dan keluarga. Lepas tu, saya takkan bersembunyi di sebalik diam lagi."
+		},
+		"16": {
+			"text": "Kami duduk berdua di bangku kayu itu sehingga hujan monsun mereda menjadi titisan perlahan di hujung cucur atap — masing-masing membisu, memeluk erat satu petang yang rapuh sebelum badai yang menanti di rumah keluarganya pecah terbuka."
+		}
+	}
+}

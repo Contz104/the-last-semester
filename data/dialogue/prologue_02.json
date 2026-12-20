@@ -1,0 +1,819 @@
+{
+	"id": "prologue_02",
+	"title": "Prologue — Around Universiti Seri Angkasa",
+	"route": "prologue",
+	"next_chapter": "prologue_03",
+	"entries": [
+		{
+			"type": "line",
+			"bg": "main_academic_building_afternoon",
+			"bgm": "campus_day",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "smiling",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Welcome to the heart of USA—the Main Academic Building. Lecture halls up top, admin offices on the ground floor, and shaded walkways so we don't melt between classes."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Whoever designed covered walkways between every building actually deserves a medal."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "hakim",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "hakim",
+			"text": "Eh, Daniel! Bringing a new face around already? Transfer student?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Yo, Hakim! Yeah, this is {player_name}—my new roommate in 304. {player_name}, this is Hakim, Year 3 Business Admin and unofficial mayor of every student club on campus."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "hakim",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "hakim",
+			"text": "Don't listen to him, I only run two committees. Welcome to Universiti Seri Angkasa, {player_name}! We've got the Campus Cultural & Tech Festival coming up later this semester—stop by our booth if you want to help out!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Thanks, Hakim. I'll keep it in mind."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"exit": "slide_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Hakim waves goodbye and jogs off toward a cluster of seniors carrying banner poles."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "serious"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Friendly warning: if you maintain eye contact with Hakim for more than ten seconds, you magically wake up as secretary of three clubs. Come on, let's grab drinks before we dehydrate."
+		},
+		{
+			"type": "line",
+			"bg": "cafeteria_afternoon",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "narrator",
+			"text": "The open-air cafeteria buzzes beneath rows of whirring ceiling fans. The unmistakable aroma of spiced fried chicken, sambal, and freshly poured teh tarik drifts from the stalls."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "prologue_rested_first"
+			},
+			"speaker": "daniel",
+			"text": "See? Good thing you only took ten minutes—Stall 3 still has fresh ayam goreng berempah left!"
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "prologue_explored_early"
+			},
+			"speaker": "daniel",
+			"text": "Beat the lunch crowd completely! First rule of USA survival: Stall 3 for nasi campur, Stall 5 for teh ais kurang manis."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Okay, I'll admit it—the teh ais here is actually decent."
+		},
+		{
+			"type": "line",
+			"bg": "university_lake_afternoon",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "After finishing our drinks, we cut along the wooden boardwalk bordering the university lake. Sunlight dances across the water beneath the broad canopies of rain trees."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "surprised"
+				}
+			},
+			"sfx": "button_hover",
+			"speaker": "daniel",
+			"text": "Ah—shoot! My lab group just messaged me. Our course registration form needs a signature before 4 p.m. Mind if I dash back to the admin counter?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Go ahead. I want to check out the library and the computing lab anyway before classes start."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"exit": "slide_out"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Awesome! Don't get lost—and if you wander past the Student Activity Centre, grab free stickers for me! Catch you back at 304!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "With Daniel gone, the afternoon slows to a comfortable pace. Having an hour to explore on my own feels more my speed anyway."
+		},
+		{
+			"type": "line",
+			"bg": "library_afternoon",
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "The Central Library is a blessed escape from the Melaka heat—cool air-conditioning, tall wooden shelves, and sunlit study tables overlooking the green courtyard."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I spot an empty window seat with a working power socket, set my notebook down to mark the spot, and step over to the water dispenser for two minutes."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "When I return, a girl in a soft cream tudung and a light white cardigan—a stethoscope tucked neatly over her shoulder—is sitting right at my table, carefully stacking two thick medical textbooks."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "confused"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Uh... excuse me. I think that's my notebook next to your elbow."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "shy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Oh! Wait—was this your seat? I'm so sorry! I only saw a closed notebook here and thought someone left it behind after their morning class!"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She immediately starts gathering her heavy anatomy binders, looking genuinely flustered despite her soft, polite tone."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "I'll move to the next row right away—really, I didn't mean to hijack your table."
+		},
+		{
+			"type": "choice",
+			"choice_id": "prologue_aisyah_seat",
+			"prompt": "How do you respond to Aisyah?",
+			"choices": [
+				{
+					"id": "share_table",
+					"text": "\"Don't pack all that up—the table has two chairs and plenty of sockets. We can share.\"",
+					"affection": {
+						"aisyah": 6
+					},
+					"set_flags": {
+						"prologue_shared_table_aisyah": true
+					},
+					"jump_label": "aisyah_warm"
+				},
+				{
+					"id": "polite_okay",
+					"text": "\"No worries, it happens. Honestly I'm just looking around today anyway.\"",
+					"set_flags": {
+						"prologue_kept_distance_aisyah": true
+					},
+					"jump_label": "aisyah_polite"
+				}
+			]
+		},
+		{
+			"label": "aisyah_warm",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Are you sure? Thank you—these pharmacology books feel like carrying bricks! I'm Aisyah, second-year Medicine. You're new to campus, right?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "That obvious? I'm {player_name}, Computer Science transfer. Just scouting quiet places before classes begin."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Well, you picked the best window in the library—the afternoon light here is lovely. Hopefully I'll see you around when the semester gets busy, {player_name}."
+		},
+		{
+			"type": "jump",
+			"target": "after_aisyah"
+		},
+		{
+			"label": "aisyah_polite",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "You're very kind—thank you for not minding. I'm Aisyah, from Medicine. If you ever need a quiet spot to revise, the second-floor corners are even quieter!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Good to know. I'm {player_name}—thanks for the tip, Aisyah."
+		},
+		{
+			"label": "after_aisyah",
+			"type": "line",
+			"characters": {
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "With a gentle wave and a warm smile, Aisyah returns to her notes. Even after just a few minutes, she leaves the room feeling noticeably calmer."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Next stop: the Faculty of Computing. The air-conditioning here is set to Arctic tundra, and rows of dual-monitor workstations hum quietly."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I log into an open terminal to make sure my transfer student credentials actually work, then quickly test a small sorting utility from last semester's coursework."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "neutral",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Line thirty-four. Your pivot check is going to throw an index error the second someone feeds it a duplicate array."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "narrator",
+			"text": "I blink and glance over my shoulder. A sharp-eyed student in a fitted charcoal-navy blazer stands beside my desk, arms folded, studying my screen like a code reviewer on a deadline."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aiman",
+			"text": "...Okay, fair catch. I wrote that in thirty seconds just to test if the compiler works."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "confident"
+				}
+			},
+			"speaker": "nadia",
+			"text": "You're {player_name}, right? The Computer Science transfer Dr. Nadia Rahman mentioned in the lab notice. I'm Nadia."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "nadia",
+			"text": "If you're joining our algorithm labs this semester, thirty-second habits won't cut it. I like real competition, not easy wins."
+		},
+		{
+			"type": "choice",
+			"choice_id": "prologue_nadia_bug",
+			"prompt": "How do you answer Nadia?",
+			"choices": [
+				{
+					"id": "challenge_back",
+					"text": "\"Don't worry—once I actually try, you might have to work harder to stay on top.\"",
+					"affection": {
+						"nadia": 6
+					},
+					"set_flags": {
+						"prologue_accepted_nadia_rivalry": true
+					},
+					"jump_label": "nadia_banter"
+				},
+				{
+					"id": "stay_chill",
+					"text": "\"Thanks for spotting the bug. Honestly, I'm just trying to pass without pulling all-nighters.\"",
+					"set_flags": {
+						"prologue_avoided_nadia_rivalry": true
+					},
+					"jump_label": "nadia_cool"
+				}
+			]
+		},
+		{
+			"label": "nadia_banter",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Heh. Bold claim for someone who left an off-by-one bug on his first day. Good—I'll hold you to that in next week's lab."
+		},
+		{
+			"type": "jump",
+			"target": "after_nadia"
+		},
+		{
+			"label": "nadia_cool",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "annoyed"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Playing it modest, huh? Fine—we'll see how long 'just passing' lasts once Dr. Nadia Rahman drops the first group assignment."
+		},
+		{
+			"label": "after_nadia",
+			"type": "line",
+			"characters": {
+				"right": {
+					"exit": "slide_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "With a quick tap of her smartwatch, Nadia heads toward the back row of servers. Competitive doesn't even begin to describe her—and somehow, I suspect my quiet semester just got a rival."
+		},
+		{
+			"type": "line",
+			"bg": "student_activity_centre",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Stepping back outside into the sunlight, I cut through the Student Activity Centre plaza. Colorful club canopies line the courtyard as students prep orientation displays."
+		},
+		{
+			"type": "line",
+			"sfx": "camera_shutter",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "surprised"
+				},
+				"right": {
+					"id": "farah",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "farah",
+			"text": "YES! Hold that exact angle—don't blink! Oh, the backlight on the pillars is literally perfection!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Wait—what just happened? Did you just take my photo?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "excited"
+				}
+			},
+			"speaker": "farah",
+			"text": "Of course! You're the 3:30 volunteer model for the Mass Comm Freshmen Spotlight board, right? Love the minimalist 'lost transfer student' expression—super authentic!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": {
+					"id": "mira",
+					"expression": "worried",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "mira",
+			"text": "Farah! Stop ambushing random pedestrians! The 3:30 volunteer texted five minutes ago saying he's stuck at the bus stop!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "farah",
+			"text": "WAIT—seriously?! Oh no, haha! Oops! I'm Farah, Mass Comm—and this lifesaver with the clipboard is Mira. I am SO sorry, I literally just saw someone standing in great lighting and went straight into photographer mode!"
+		},
+		{
+			"type": "choice",
+			"choice_id": "prologue_farah_photo",
+			"prompt": "How do you react to Farah?",
+			"choices": [
+				{
+					"id": "play_along",
+					"text": "\"If my confused face ends up on a campus poster, I'm charging you at least one teh ais.\"",
+					"affection": {
+						"farah": 6
+					},
+					"set_flags": {
+						"prologue_played_along_farah": true
+					},
+					"jump_label": "farah_laugh"
+				},
+				{
+					"id": "ask_delete",
+					"text": "\"No harm done—just promise you won't put my bewildered mugshot on the main board.\"",
+					"set_flags": {
+						"prologue_asked_delete_farah": true
+					},
+					"jump_label": "farah_promise"
+				}
+			]
+		},
+		{
+			"label": "farah_laugh",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "farah",
+			"text": "Deal! One teh ais—no, make it roti tissue at the mamak too! You've actually got a great deadpan face, mister... wait, what's your name?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "{player_name}. Computer Science."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "big_smile"
+				}
+			},
+			"speaker": "farah",
+			"text": "Noted, {player_name}! Next time I actually need a real subject, I know who to hunt down!"
+		},
+		{
+			"type": "jump",
+			"target": "after_farah"
+		},
+		{
+			"label": "farah_promise",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "farah",
+					"expression": "playful"
+				},
+				"center": {
+					"id": "mira",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "farah",
+			"text": "Scout's honor—deleted right in front of your eyes! Still, you owe me zero modeling fees and I owe you an apology snack next time we cross paths!"
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "Sorry again about her energy levels. Welcome to Universiti Seri Angkasa, by the way."
+		},
+		{
+			"label": "after_farah",
+			"type": "line",
+			"characters": {
+				"center": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "slide_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Mira gently steers a still-grinning Farah back toward the photography canopy. Talking to her for two minutes somehow felt like drinking three cups of kopi O."
+		},
+		{
+			"type": "line",
+			"bg": "old_academic_building",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "narrator",
+			"text": "As the late afternoon sun softens into warm gold, I wander past the newer blocks toward an older, quieter wing—weathered cream arches draped in green vines beneath tall rain trees."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Unlike the busy plaza behind me, nobody is rushing here. It feels like a corner of campus that time politely forgot."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Most students take at least a full semester before they discover this courtyard. You found it on your first afternoon."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Standing in the shade of the arched walkway is an older student holding a slim leather-bound journal. Her voice is calm, measured, and effortlessly composed."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Wait—how did you know it's my first day?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "gentle_smile"
+				}
+			},
+			"speaker": "sofia",
+			"text": "You paused at the walkway sign for three seconds, glanced at the empty benches, and exhaled like you'd just survived a crowded room. Final-year Psychology—I'm Sofia. Reading people becomes an automatic habit."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "You seem like someone who watches the world from half a step back, rather than jumping straight into the noise."
+		},
+		{
+			"type": "choice",
+			"choice_id": "prologue_sofia_talk",
+			"prompt": "How do you reply to Sofia?",
+			"choices": [
+				{
+					"id": "honest_reply",
+					"text": "\"Guilty. It's easier to understand a place when you listen before talking.\"",
+					"affection": {
+						"sofia": 6
+					},
+					"set_flags": {
+						"prologue_opened_up_sofia": true
+					},
+					"jump_label": "sofia_thoughtful"
+				},
+				{
+					"id": "dry_deflect",
+					"text": "\"Mostly I'm just trying to save social battery for the rest of the week.\"",
+					"set_flags": {
+						"prologue_deflected_sofia": true
+					},
+					"jump_label": "sofia_amused"
+				}
+			]
+		},
+		{
+			"label": "sofia_thoughtful",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "sofia",
+			"text": "That's a rare quality here. Most people are so busy rehearsing what to say next that they miss what's right in front of them."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I'm {player_name}, by the way. Computer Science transfer."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "gentle_smile"
+				}
+			},
+			"speaker": "sofia",
+			"text": "It's nice to meet you, {player_name}. If the campus ever gets too loud, the shade here is always free."
+		},
+		{
+			"type": "jump",
+			"target": "after_sofia"
+		},
+		{
+			"label": "sofia_amused",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "amused"
+				}
+			},
+			"speaker": "sofia",
+			"text": "A practical answer—and probably a very honest one. I won't drain any more of your battery today, then."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I'm {player_name}. Good talking to you, Sofia."
+		},
+		{
+			"label": "after_sofia",
+			"type": "line",
+			"characters": {
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Sofia offers a quiet nod and disappears smoothly around the colonnade, leaving behind a faint curiosity I can't quite shake—like someone who understands everyone around her while keeping her own pages carefully closed."
+		}
+	]
+}

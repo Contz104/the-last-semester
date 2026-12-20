@@ -1,0 +1,125 @@
+{
+	"title": "Bab 2 — Tugasan Berkumpulan",
+	"entries": {
+		"0": {
+			"overline": "LALUAN UMUM",
+			"title": "Bab 2 — Tugasan Berkumpulan",
+			"subtitle": "Tarikh Akhir, Konflik Merge & Pesaing Degil"
+		},
+		"1": {
+			"text": "Projek Sistem & Algoritma semester ini menyumbang tiga puluh peratus daripada gred akhir anda. Anda akan bekerja dalam kumpulan bertiga mengikut senarai yang ditetapkan fakulti."
+		},
+		"2": {
+			"text": "Keluhan serentak bergema di seluruh makmal pengkomputeran sebaik projektor memaparkan senarai kumpulan."
+		},
+		"3": {
+			"text": "Sekejap—Kumpulan 4: {player_name}, Daniel... dan NADIA?! Bro, sama ada kita dapat A+ ataupun kita tak lepas hidup-hidup masa code review nanti!"
+		},
+		"4": {
+			"text": "Rileks lah, Daniel. Saya tak gigit orang—selagi tak ada sesiapa push kod rosak ke main branch pukul tiga pagi."
+		},
+		"5": {
+			"text": "Sekurang-kurangnya {player_name} memang faham had complexity algoritma dari kuliah hari Isnin. Mungkin kumpulan ni tak adalah sampai jadi bencana."
+		},
+		"6": {
+			"text": "Baguslah nampak keyakinan awak terhadap umat manusia masih tinggi. Jom kita tengok spesifikasi dulu sebelum awak umumkan kita dah terkubur."
+		},
+		"7": {
+			"text": "Dua hari kemudian, cahaya senja menyimbah meja-meja Perpustakaan Pusat. Di antara kami terbentang tiga buah laptop, botol air separuh kosong, dan rajah seni bina yang dah dua kali dilukis semula."
+		},
+		"8": {
+			"text": "Kalau kita susun graph indexer dengan kemas dari awal, kita boleh siapkan enjin teras menjelang Jumaat dan guna hujung minggu untuk optimumkan edge case. Saya tak puas hati setakat B+."
+		},
+		"9": {
+			"text": "Sekejap, Jumaat?! Nadia, aku ada dua lab sheet Pangkalan Data lagi dengan kuiz hari Khamis—kalau aku kena tulis parser DENGAN test suite sebelum Jumaat, silap hari bulan aku mimpi segmentation fault malam ni!"
+		},
+		"10": {
+			"text": "Kalau macam tu saya ambil parser sekali lah. Lagi cepat kalau saya urus laluan kritikal tu sendiri pun."
+		},
+		"11": {
+			"text": "Bahunya menegang sedikit—bukan sebab bongkak, aku mula sedar, tapi macam seseorang yang dah terbiasa pikul semuanya seorang diri sebab minta tolong terasa macam mengaku kalah."
+		},
+		"12": {
+			"prompt": "Macam mana kau nak urus pembahagian kerja kumpulan ni?",
+			"choices": {
+				"challenge_split": "\"Tunggu dulu—awak tak boleh pikul projek tiga orang seorang diri. Bahagi enjin teras dengan saya, dan biar Daniel urus UI serta integration test.\"",
+				"cover_daniel": "\"Saya ambil separuh kerja parser Daniel supaya tak ada sesiapa yang terlampau penat sebelum Jumaat.\"",
+				"strict_module": "\"Kita kunci antara muka modul masing-masing dan buat bahagian sendiri je.\""
+			}
+		},
+		"13": {
+			"text": "...Awak serius suruh saya serahkan separuh daripada enjin teras?"
+		},
+		"14": {
+			"text": "Ya. Dan kalau benchmark modul saya lebih perlahan daripada awak, saya belanja awak kopi seminggu. Setuju?"
+		},
+		"15": {
+			"text": "Heh... Baiklah. Saya terima cabaran tu, {player_name}. Baik awak mula simpan bajet untuk espreso."
+		},
+		"17": {
+			"text": "{player_name}, kau memang legenda sejati! Aku hutang kau nasi lemak sebulan!"
+		},
+		"18": {
+			"text": "...Baiklah. Selagi kontrak antara muka dipatuhi, saya okey je."
+		},
+		"20": {
+			"text": "Sempadan kerja yang jelas. Okey—cuma jangan terlepas masa merge hari Khamis."
+		},
+		"21": {
+			"text": "Malam Khamis, 9:30 malam. Daniel balik ke Blok B sekejap untuk ambil charger sementara aku singgah di kedai serbaneka kampus beli snek dan air sejuk."
+		},
+		"22": {
+			"text": "Di luar dinding kaca kedai, Nadia berdiri dengan telefon rapat di telinga. Dari sebalik kaca pun, aku nampak rahangnya diketap rapat."
+		},
+		"23": {
+			"text": "...Ya, saya dengar. CGPA saya masih atas 3.9, dan saya ketuai makmal sistem semester ni. Saya tak perlu diingatkan pasal apa jadi kalau saya tersilap langkah. Selamat malam."
+		},
+		"24": {
+			"text": "Dia menamatkan panggilan dan melepaskan keluhan perlahan yang terasa jauh lebih berat daripada sekadar assignment pelajar. Sebaik melangkah masuk dan menyedari kehadiran aku, riak tajam dan tenangnya serta-merta terpasang semula."
+		},
+		"25": {
+			"text": "{player_name}? Apa awak buat kat luar lagi malam-malam ni?"
+		},
+		"26": {
+			"prompt": "Nadia jelas tak mahu sesiapa menyibuk pasal panggilan telefonnya tadi.",
+			"choices": {
+				"offer_coffee": "Hulurkan kopi tin sejuk tanpa bertanya pasal panggilan tadi. \"Tengok gaya awak macam perlukan kafein.\"",
+				"keep_business": "Angguk sopan dan beritahu kau baru selesai push commit makmal terkini."
+			}
+		},
+		"27": {
+			"text": "...Sekejap. Awak tak tanya siapa dalam telefon tadi."
+		},
+		"28": {
+			"text": "Bukan urusan saya. Lagipun, lepas panggilan macam tu, orang biasanya cuma nak air sejuk dengan lima minit ketenangan."
+		},
+		"29": {
+			"text": "Buat seketika, riak dingin dan berjaga-jaganya itu luruh sepenuhnya. Dia membuka penutup tin dengan bunyi klik yang perlahan."
+		},
+		"30": {
+			"text": "...Terima kasih, {player_name}. Awak ni kadang-kadang terlalu peka sampai rasa menyampah pula."
+		},
+		"32": {
+			"text": "Bagus. Saya semak pull request tu bila dah balik bilik nanti. Jangan berjaga lewat sangat."
+		},
+		"33": {
+			"text": "Petang Jumaat tiba—dan bila kami jalankan demo secara langsung di hadapan Dr. Nadia Rahman, setiap satu benchmark lulus pada cubaan pertama."
+		},
+		"34": {
+			"prompt": "Dr. Nadia Rahman memberikan markah tertinggi kepada Kumpulan 4 dalam sesi makmal itu.",
+			"choices": {
+				"credit_team": "\"Kerja berpasukan yang mantap—tak mungkin dapat latency serendah tu tanpa profiler Nadia dan test case Daniel.\"",
+				"celebrate_food": "\"Mantap. Sekarang jangan sesiapa sebut perkataan 'algoritma' sampai hari Isnin.\""
+			}
+		},
+		"35": {
+			"text": "Hmm. Baiklah... saya akui ada ahli kumpulan yang boleh diharap tak adalah seteruk mana pun."
+		},
+		"37": {
+			"text": "Sokong penuh! Usul diluluskan sebulat suara!"
+		},
+		"38": {
+			"text": "Namun begitu, sambil mengemas laptop masing-masing, aku masih tak dapat melupakan riak letih di wajah Nadia di luar kedai serbaneka malam tadi—dan betapa beratnya beban yang tersimpan senyap di balik tekadnya untuk tidak pernah kalah."
+		}
+	}
+}

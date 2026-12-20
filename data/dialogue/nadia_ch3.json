@@ -1,0 +1,346 @@
+{
+	"id": "nadia_ch3",
+	"title": "Chapter 3 — Behind the Perfect Score",
+	"route": "nadia",
+	"next_chapter": "nadia_ch4",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "NADIA ROUTE — THE THINGS WE CANNOT CONTROL",
+			"title": "Chapter 3 — Behind the Perfect Score",
+			"subtitle": "Ninety-Four Percent & Unanswered Calls",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "main_academic_building_afternoon",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "daniel", "expression": "happy", "anim": "slide_in" },
+				"right": { "id": "nadia", "expression": "serious", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Wednesday afternoon, Dr. Nadia Rahman posts the Operating Systems mid-semester evaluation sheets on the glass board outside the Main Academic Building. Around us, Computer Science students crowd in, cheering or groaning over percentages."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "SEVENTY-EIGHT PERCENT!! Let's go!! That's a solid B+ with zero all-nighters! Wait—let me check yours, {player_name}... eighty-nine! Nice! And Nadia... ninety-four! Highest in the entire cohort again, no surprise there!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "exit": "slide_out" },
+				"right": { "id": "nadia", "expression": "worried" }
+			},
+			"speaker": "narrator",
+			"text": "Daniel bounds off happily toward the cafeteria to celebrate, leaving the corridor quieter. Yet Nadia hasn't moved an inch from the glass notice board. Her fingers are curled tightly around her folder edge, staring at the number '94%' as if it were a failing grade."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "confused" }
+			},
+			"speaker": "aiman",
+			"text": "Nadia? You literally topped a hundred-and-twenty students. Why do you look like you just crashed a production database?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "annoyed" }
+			},
+			"speaker": "nadia",
+			"text": "I dropped six marks on the memory-paging proof because I misread one sub-clause. Ninety-four isn't ninety-eight. If my cumulative GPA slips by even zero-point-zero-four this semester, my tuition scholarship tier comes up for review."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" }
+			},
+			"speaker": "aiman",
+			"text": "A 94% is still a flat 4.00, Nadia. Your scholarship isn't going anywhere—you know that."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "angry" }
+			},
+			"speaker": "nadia",
+			"text": "Easy for you to say when nobody's waiting for one slip to prove you can't hold everything together! Forget it—I need to re-read the marking rubric before I lose more careless points."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "slide_out" }
+			},
+			"speaker": "narrator",
+			"text": "Before I can answer, she turns sharply and walks down the corridor toward the stairs. It isn't ordinary academic pride—there's a brittle, cornered edge in her voice that makes my chest tighten."
+		},
+		{
+			"type": "line",
+			"bg": "dormitory_exterior_evening",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "nadia", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Two hours later, dusk settles in cool lavender and amber over the dormitory courtyard. Walking back from the convenience store with two canned coffees out of pure habit, I spot Nadia sitting alone on the low concrete steps beside the bicycle shed—her phone held loosely against her knee after an ended call."
+		},
+		{
+			"type": "line",
+			"cg": "cg_nadia_03_family_open",
+			"speaker": "narrator",
+			"text": "For once, there is no competitive smirk, no sharp comeback, no armour at all. Her shoulders are slightly hunched, her eyes fixed quietly on the dark pavement while evening insects hum beneath the hibiscus shrubs."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Peace offering. Unsweetened black roast—and I promise not to mention paging proofs or GPAs for at least twenty minutes."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She glances up, startled for half a second, then accepts the cool aluminum can with both hands and lets out a long, quiet sigh."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "...I snapped at you outside the academic building earlier. Sorry, {player_name}. You didn't deserve that."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Forget it. You looked like you were carrying a lot more than a six-mark deduction. Want to tell me what's actually going on?"
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "You always ask questions straight, don't you? Fine... my mum just called from home. My dad's old logistics company went through a terrible fallout with a former business partner a few years ago—legal mess, debts, people watching our family like vultures."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "My parents spent everything they had left just keeping the house and my younger brother in school. Getting a full scholarship to Universiti Seri Angkasa was the one clean thing nobody could take away from us—the one guarantee that if I graduate at the top and land a strong engineering job, my family finally gets to breathe again."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "So yeah... when I drop six silly marks, I don't just see a 94. I hear every relative who whispered that our family was finished. I feel like if I loosen my grip for one single week, everything collapses."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "nadia", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Everything snaps sharply into focus—why she refuses to let teammates carry her modules, why she treats every benchmark like survival, why losing control terrifies her more than failure itself. And I can still tell from the tight way she chose the phrase 'business fallout' that she's leaving out the darkest piece."
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_ch3_pressure_response",
+			"prompt": "Nadia rests her chin near her knees, waiting half-defensively for your reaction.",
+			"choices": [
+				{
+					"id": "validate_and_ground",
+					"text": "\"That's an impossible weight to carry alone, Nadia. You're already brilliant—you don't have to be flawless every second just to prove you deserve to be here.\"",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_ch3_grounded_support": true },
+					"jump_label": "ch3_resp_ground"
+				},
+				{
+					"id": "offer_steady_shoulder",
+					"text": "\"No wonder you're obsessed with deterministic code—at least algorithms play fair. Lean on me a little when it gets loud, okay?\"",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_ch3_lean_on_me": true },
+					"jump_label": "ch3_resp_lean"
+				},
+				{
+					"id": "tell_ignore_family",
+					"text": "\"Honestly, your parents shouldn't put their business mistakes on you. You should stop answering their calls and just live for yourself.\"",
+					"affection": { "nadia": -2 },
+					"set_flags": { "nadia_ch3_pushed_family": true },
+					"jump_label": "ch3_resp_push"
+				}
+			]
+		},
+		{
+			"label": "ch3_resp_ground",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "surprised" }
+			},
+			"speaker": "nadia",
+			"text": "...Nobody's ever told me I don't have to be flawless. Usually people either praise the perfectionism or get annoyed by it."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "Thanks, {player_name}. Really. I might still obsess over test cases—old habits die hard—but hearing you say that actually helps."
+		},
+		{
+			"type": "jump",
+			"target": "ch3_opt_prompt"
+		},
+		{
+			"label": "ch3_resp_lean",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "nadia",
+			"text": "Haha... okay, you didn't have to psychoanalyse my entire personality in one sentence. Code doesn't lie, though—if a function breaks, you trace the stack and fix it. Real life isn't that clean."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "Still... maybe leaning on one stubborn transfer student once in a while isn't the worst idea."
+		},
+		{
+			"type": "jump",
+			"target": "ch3_opt_prompt"
+		},
+		{
+			"label": "ch3_resp_push",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "angry" }
+			},
+			"speaker": "nadia",
+			"text": "Don't talk about my parents like that, {player_name}. My dad didn't make a careless mistake—he refused to do something dishonest, and our family paid the price for it. I'm not cutting them off just to make my own life easier."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "aiman",
+			"text": "...I crossed a line, Nadia. I didn't know the whole story, and I shouldn't have judged your family. I'm sorry."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "sad" }
+			},
+			"speaker": "nadia",
+			"text": "...Forget it. You couldn't have known. Let's just finish our coffee before it goes warm."
+		},
+		{
+			"label": "ch3_opt_prompt",
+			"type": "line",
+			"bg": "university_lake_evening",
+			"bgm": "nadia",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "nadia", "expression": "neutral" }
+			},
+			"speaker": "narrator",
+			"text": "As the evening breeze cools down, we walk slowly along the footpath bordering the university lake. Amber reflections ripple quietly across the dark water."
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_opt_ambitions_talk",
+			"prompt": "The lakeside walkway is peaceful and uncrowded before nightfall.",
+			"choices": [
+				{
+					"id": "ask_her_own_dream",
+					"text": "[Optional Scene] Walk another loop by the lake and ask what Nadia wants to build purely for herself—outside grades or family duty.",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_flag_ambitions_shared": true },
+					"jump_label": "ch3_opt_dreams"
+				},
+				{
+					"id": "walk_back_quietly",
+					"text": "Keep the conversation light and walk her back toward the hostel gate before it gets late.",
+					"affection": { "nadia": 1 },
+					"jump_label": "ch3_close"
+				}
+			]
+		},
+		{
+			"label": "ch3_opt_dreams",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "surprised" }
+			},
+			"speaker": "nadia",
+			"text": "What I want purely for myself? Huh... nobody asks me that. Everyone just asks which multinational bank or tech giant I'm applying to after graduation."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "Honestly? I love developer tools—clean open-source engines, lightweight compilers, transit schedulers like 'project-angkasa' that regular Malaysians can actually use without paying subscription fees. Stuff that lasts because it's built right, not because it has a flashy logo."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Look at you—your whole face just lit up talking about open-source tooling. That's the Nadia I like seeing."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "nadia",
+			"text": "S-shut up! Don't look at me like that—I'm just explaining my career roadmap! ...Though maybe after the National Systems Challenge, we really should publish project-angkasa openly under both our names."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Deal. Right after we win first place."
+		},
+		{
+			"label": "ch3_close",
+			"type": "line",
+			"bg": "university_lake_night",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Beneath the warm lakeside lamps, Nadia crushes her empty coffee can neatly into the recycling bin and pauses before turning toward the dorm pathway."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Hey, {player_name}... thanks for not running away when the 'perfect top student' act cracked a little tonight. See you in Lab 3 tomorrow."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Watching her walk beneath the glowing streetlights, I realize the rivalry that brought us together has quietly become something far deeper—and far more fragile than I yet understand."
+		}
+	]
+}

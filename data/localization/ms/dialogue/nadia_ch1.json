@@ -1,0 +1,154 @@
+{
+	"title": "Bab 1 — Rakan Sepasukan Yang Tak Diingini",
+	"entries": {
+		"0": {
+			"overline": "LALUAN NADIA — PERKARA YANG TAK MAMPU KITA KAWAL",
+			"title": "NADIA — Pesaing Yang Mustahil",
+			"subtitle": "Bab 1 — Rakan Sepasukan Yang Tak Diingini"
+		},
+		"1": {
+			"text": "Pagi Isnin di Makmal 3 Fakulti Pengkomputeran dipenuhi dengungan empat puluh kipas PC dan ketukan laju keyboard mekanikal. Di luar tingkap kaca, deretan pokok palma melambai tenang di bawah langit Melaka yang cerah tak berawan."
+		},
+		"2": {
+			"text": "Sebelum saya tamatkan seminar hari ini, ada satu pengumuman penting. Universiti Seri Angkasa telah dijemput menghantar sepasukan dua orang pelajar kejuruteraan perisian ke Cabaran Sistem Kebangsaan bulan depan—untuk membina sistem pengoptimum transit awam dan aksesibiliti kampus secara masa nyata."
+		},
+		"3": {
+			"text": "Fuh—Cabaran Sistem Kebangsaan?! Yang ada ekspo teknologi besar dekat KL siap geran biasiswa tu, kan? Eh, dua orang je dari setiap universiti?"
+		},
+		"4": {
+			"text": "Betul. Berdasarkan benchmark makmal pertengahan semester dan tugasan Sistem & Algoritma awak semua, jawatankuasa fakulti telah memilih Nadia... dan {player_name}."
+		},
+		"5": {
+			"text": "Maaf mencelah, Dr. Nadia Rahman—dengan segala hormatnya, saya memang hargai peluang ni. Betul. Cuma nak pastikan... Dr. memang nak saya kongsi akses root commit dengan lelaki yang namakan variable sementara dia 'temp_thing_final_2'?"
+		},
+		"6": {
+			"text": "Itu SATU je skrip prototaip pukul dua pagi, Nadia. Dan untuk rekod, 'temp_thing_final_2' tu lagi laju dua belas milisaat daripada draf pertama kau."
+		},
+		"7": {
+			"text": "Untuk setengah saat, air mukanya yang tajam dan tenang itu sedikit goyah—mungkin teringat yang tak sampai empat puluh lapan jam lepas di astaka tepi tasik, dia sendiri mengaku tak pernah lupa orang yang ada saat dia perlukan. Sesaat kemudian, senyuman sinisnya kembali terukir di bibir."
+		},
+		"8": {
+			"text": "Dua belas milisaat atas dataset yang tak ada seed! Okey, fine. Kalau fakulti dah berkeras nak gandingkan kita, kita buat betul-betul—jangan harap ada kod spageti, unit test kena ketat, dan kita cop Workstation 14 dekat sudut belakang lepas lunch."
+		},
+		"9": {
+			"text": "Tengok tu—dah siap cop tempat duduk lagi. Jangan risau, aku bawa linter aku sendiri nanti."
+		},
+		"10": {
+			"text": "Menjelang pukul dua petang, makmal mula lengang kecuali di sudut belakang. Cahaya matahari petang menyorot papan putih di belakang Workstation 14 yang sudah penuh dengan lakaran seni bina dakwat biru Nadia—kotak modul, struktur queue, dan bajet latensi yang digaris lurus tepat ke milimeter."
+		},
+		"11": {
+			"text": "Aku dah buka repo: 'project-angkasa.' Ni struktur teras dia—route ingestion, ramalan kelewatan bas kampus secara masa nyata, dan modul penghantaran utama yang aku namakan 'scheduler_core.' Setiap baris kod kena tahan sepuluh ribu request serentak untuk kampus dan bas Melaka tanpa satu frame pun sangkut."
+		},
+		"12": {
+			"text": "Susunan yang kemas. Satu je soalan—kenapa kau letak pendrive perak tu betul-betul sebelah monitor macam kunci pelancar roket?"
+		},
+		"13": {
+			"text": "Dah jadi tabiat. Arkib peribadi aku—'N-01.' Wi-Fi kampus ni asal guruh berdentum sikit kat Melaka terus putus, dan aku takkan bergantung pada cloud sync semata-mata bila deadline dah dekat. Backup tu maknanya kita pegang kawalan."
+		},
+		"14": {
+			"text": "Dan sebelum kau sempat membebel pasal aku suka over-engineer—ya, aku dah masukkan idea bucket hibrid hash campur balanced-tree kau dalam indeks penghantaran tu. Jangan nak kembang hidung sangat."
+		},
+		"15": {
+			"text": "Dah terlambat, aku dah nak frame pujian tu. Sekarang biar aku tengok concurrency lock kau dekat baris 84—kalau dua bas kampus hantar kemas kini serentak waktu puncak masa hujan, queue kau akan sekat keseluruhan reader thread."
+		},
+		"16": {
+			"text": "Kejap—tak, mutex tu cuma balut state swap... oh. Oh, betul juga cakap kau, kalau telemetri dari upstream sangkut dalam blok tu, seluruh read buffer akan hang. Macam mana kau sempat nampak benda tu dalam tiga puluh saat?!"
+		},
+		"17": {
+			"text": "Pernah habis enam jam terseksa debug deadlock sebiji macam ni tahun lepas. Anggap jelah trauma budak transfer ni akhirnya berbaloi juga."
+		},
+		"18": {
+			"text": "Nadia mengetuk pen marker dua kali ke tapak tangannya, merenung rajah itu tiga saat sebelum mengeluh lalu memadam anak panah yang bermasalah. Biarpun mukanya jelas geram, terpancar juga sedikit rasa hormat di matanya."
+		},
+		"19": {
+			"text": "Okey. Satu mata untuk kau. Tapi kita tetap kena ada workflow yang jelas sebelum mula tulis modul production—aku dah biasa buat semua keputusan seni bina sendiri, dan aku memang susah nak mengalah bila aku rasa aku betul. Jadi macam mana kita nak gerak sebagai satu pasukan?"
+		},
+		"20": {
+			"prompt": "Nadia memeluk tubuh, menguji sama ada kau akan mengalah atau berdepan dengannya secara setara.",
+			"choices": {
+				"equal_rivals": "\"Code review ketat dua hala—kau tegur jalan pintas aku, aku cabar sikap perfeksionis kau. Benchmark terbaik menang.\"",
+				"trust_partnership": "\"Kita bahagi tanggungjawab dengan jelas dan betul-betul percaya modul masing-masing. Kau tak perlu pikul seluruh scoreboard seorang diri.\"",
+				"let_her_lead": "\"Kau kan pelajar terbaik kohort ni—tulis je spesifikasi penuh dan bagi aku task kecil-kecil.\""
+			}
+		},
+		"21": {
+			"text": "Ha, ITU baru aku hormat. Benchmark terbaik menang—tak ada ego tercalar, tak ada cakap berlapik. Amaran awal, {player_name}: aku tak mudah kalah dalam benchmark."
+		},
+		"22": {
+			"text": "Bagus. Menang pun tak seronok kalau kau bagi muka kat aku."
+		},
+		"24": {
+			"text": "Dia terkebil seketika, sedikit tergamam mendengar nada suaraku yang langsung tak menyindir, sebelum cepat-cepat mengalih pandangan ke monitor untuk menyembunyikan riak matanya yang sempat melembut."
+		},
+		"25": {
+			"text": "...Tiba-tiba je bunyi matang semacam. Okey—kau ambil bahagian telemetry ingestion, aku pegang scheduler_core, dan kita review interface sama-sama setiap petang. Jangan buat aku menyesal percayakan unit test kau."
+		},
+		"27": {
+			"text": "Tak. Jangan harap. Kalau aku nak pak turut yang duduk diam tunggu task kecil-kecil, dari awal lagi aku dah minta Dr. Nadia Rahman biar aku masuk solo."
+		},
+		"28": {
+			"text": "Rilekslah—aku cuma nak elak kita bertekak dekat setiap baris kod."
+		},
+		"29": {
+			"text": "Bertekak tu memang tujuan sebenar ada rakan sepasukan yang boleh berfikir! Kau nampak bug concurrency dalam tiga puluh saat—berhenti berlakon macam kau dekat sini semata-mata nak jadi tukang pegang kopi aku. Galas bahagian kau betul-betul, {player_name}."
+		},
+		"30": {
+			"text": "Dua jam berikutnya berlalu dengan kami menyiapkan rangka asas sistem—saling berbalas komen pendek, berdebat tentang struktur data masing-masing, dan entah bagaimana menghasilkan kod yang jauh lebih bersih daripada apa yang mampu kami tulis bersendirian. Sekitar pukul lima petang, bunyi perut Nadia yang berkeroncong nyaring tiba-tiba memecah suasana makmal yang sunyi."
+		},
+		"31": {
+			"text": "...Itu bunyi power supply workstation berdengung. Jangan cakap apa-apa."
+		},
+		"32": {
+			"text": "Yalah tu. Power supply yang lapar betul. Kau tak lunch lagi, kan?"
+		},
+		"33": {
+			"text": "Aku dah minum kopi O dengan separuh roti krim pukul sepuluh tadi! Itu dah kira makan berat kalau musim pertandingan."
+		},
+		"34": {
+			"prompt": "Nadia berdegil mahu terus menaip walaupun jelas tenaganya sudah hampir habis.",
+			"choices": {
+				"drag_to_cafeteria": "[Babak Pilihan] Heret dia turun ke Kafeteria Pelajar untuk makan betul-betul sebelum Daniel dan Hakim sapu bersih gerai nasi goreng.",
+				"grab_quick_snacks": "Beli sandwic ringkas dekat kedai serbaneka kampus dan habiskan sesi petang ini awal sedikit."
+			}
+		},
+		"35": {
+			"text": "Sepuluh minit kemudian, dua pinggan nasi goreng kampung yang masih berasap bersama teh o limau ais terhidang di meja kafeteria. Daniel hampir tersedak keropok lekor melihat Nadia masuk bersama aku tanpa laptop di tangan."
+		},
+		"36": {
+			"text": "Weh—panggil wartawan kampus sekarang! {player_name} betul-betul berjaya heret Nadia keluar dari Makmal 3 sebelum maghrib! Kejap—korang dah siap spec pertandingan ke, atau akhirnya dah berdamai?"
+		},
+		"37": {
+			"text": "Haha, biarlah diorang, Daniel! Jujurnya, tengok korang berdua bergabung untuk Cabaran Sistem Kebangsaan memang kena sangat—ingat tak macam mana korang selamatkan demo Sistem & Algoritma pukul 11:57 malam dulu?"
+		},
+		"38": {
+			"text": "Itu pun sebab {player_name} sempat bertenang dan kesan memory leak tu betul-betul—tak macam sesetengah roommate yang habis dua puluh minit bersorak dekat progress bar."
+		},
+		"39": {
+			"text": "Eh! Sokongan moral tu cabang penting dalam kejuruteraan perisian tau! Lagipun—kejap, Nadia baru je puji skill debug {player_name} depan orang ramai ke?!"
+		},
+		"40": {
+			"text": "Aku cuma cakap fakta yang objektif! Makan keropok kau tu sebelum aku lucutkan jawatan beta tester kau."
+		},
+		"41": {
+			"text": "Daniel dan Hakim melangkah menuju kompleks sukan sambil ketawa, meninggalkan kami berdua menghabiskan makanan di bawah pusingan kipas siling. Buat pertama kalinya sepanjang petang, kerutan tegang di antara kening Nadia hilang sepenuhnya."
+		},
+		"42": {
+			"text": "...Okey, fine. Makanan panas memang jauh lagi sedap daripada separuh roti krim. Tapi jangan harap aku nak mengaku kau betul dua kali dalam satu hari."
+		},
+		"43": {
+			"text": "Cahaya senja keemasan memanjang di laluan berjubin di luar Bangunan Akademik Utama sewaktu kami berjalan keluar bersama. Nadia mengerling jam tangannya—seutas jam besi ringkas yang praktikal—lalu menjeling aku di sebelah."
+		},
+		"44": {
+			"text": "Tempat yang sama petang esok lepas kelas pukul empat? Aku nak benchmark enjin routing masa nyata tu sebelum Dr. Nadia Rahman minta semakan kemajuan pertama kita."
+		},
+		"45": {
+			"text": "Okey, aku turun. Tapi janji dulu kau betul-betul lunch sebelum muncul dekat makmal."
+		},
+		"46": {
+			"text": "Tak janji—aku budak Sains Komputer, bukan pakar pemakanan. Selamat malam, {player_name}."
+		},
+		"47": {
+			"text": "Dia melangkah menuju blok asrama dengan rentak yang pantas dan yakin. Memandang kelibatnya yang kian menjauh, aku sedar pesaing bermulut tajam yang aku temui pada Hari Pertama itu tidak lagi terasa seperti penghalang—sebaliknya seseorang yang benar-benar membuat aku mahu melangkah seiring dengannya."
+		}
+	}
+}

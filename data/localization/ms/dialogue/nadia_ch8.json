@@ -1,0 +1,67 @@
+{
+	"title": "Bab 8 — Kod Yang Belum Selesai",
+	"entries": {
+		"0": {
+			"overline": "LALUAN NADIA — KEMUNCAK",
+			"title": "Bab 8 — Kod Yang Belum Selesai",
+			"subtitle": "Mesej Tak Berjawab & Workstation Yang Kosong"
+		},
+		"1": {
+			"text": "10:14 malam. Hujan menghentam bertalu-talu tingkap nako kaca Bilik 304. Telefonku terlentang di atas meja, betul-betul di sebelah pendrive perak milik Nadia."
+		},
+		"2": {
+			"text": "Pada pukul 9:35 malam, satu mesej ringkas masuk daripadanya: 'Hampir sampai lorong rumah. Hujan lebat, peronda polis cakap lima minit lagi.' Sejak itu—tiada lagi balasan. Semua mesejku cuma tergantung pada dua tanda tick kelabu yang enggan bertukar biru."
+		},
+		"3": {
+			"text": "11:40 malam. Aku mendail nombornya sekali. Dua kali. Terus masuk ke peti suara. Cuba menyedapkan hati sendiri bahawa baterinya habis atau dia sedang memberi keterangan di balai, aku mundar-mandir di dalam bilik yang gelap sementara guruh terus berdentum di langit Melaka."
+		},
+		"4": {
+			"text": "Pada pukul 1:18 pagi, telefonku akhirnya berdering—bukan nama Nadia, tetapi nombor pejabat Dr. Nadia Rahman."
+		},
+		"5": {
+			"text": "Menjelang subuh, hujan reda menjadi gerimis dingin di pintu masuk universiti. Aku langsung tak ingat bagaimana aku menuruni tangga dari Blok B. Yang masih terngiang di telingaku hanyalah suara Dr. Nadia Rahman—suara yang selama ini tenang dan tegas, sedikit bergetar sewaktu menuturkan berita yang tak pernah terlintas akan didengar mana-mana pelajar."
+		},
+		"6": {
+			"text": "Pihak polis memaklumkan pejabat dekan sejam yang lalu, {player_name}. Beberapa orang lelaki yang terlibat dalam siasatan jenayah tersebut telah datang mengganggu keluarga Nadia di luar pagar rumah mereka sebelum unit peronda sempat menyekat laluan jalan itu."
+		},
+		"7": {
+			"text": "Apabila siren polis semakin menghampiri, mereka panik dan memecut melarikan diri menyusuri lorong sempit itu. Nadia meluru ke hadapan untuk menarik adik lelakinya keluar dari laluan kereta di depan pagar... pasukan paramedik tiba beberapa minit kemudian, {player_name}. Ayah dan adiknya selamat. Cuma Nadia... dia tidak dapat diselamatkan malam tadi."
+		},
+		"8": {
+			"text": "Ayat itu tergantung di udara pagi yang lembap—terlalu ringkas, terlalu muktamad. Otakku cuba memprosesnya seperti satu exception yang tak masuk akal, terdesak mencari rollback, retry handler, atau satu commit terdahulu di mana aku berdiri di hadapan pintu teksi itu dan enggan melepaskannya pergi."
+		},
+		"9": {
+			"text": "...{player_name}. Duduk dekat bangku ni dulu, bro. Aku ada kat sini."
+		},
+		"10": {
+			"text": "Pihak polis sudah menahan individu-individu yang terlibat—keterangan ayahnya dan rakaman CCTV pintu pagar kampus memastikan mereka takkan terlepas. Tentang Cabaran Sistem Kebangsaan pula... pihak universiti telah menarik diri secara rasmi untuk slot kita hari ini. Tiada siapa mengharapkan apa-apa daripada awak sekarang."
+		},
+		"11": {
+			"text": "Lewat petang itu, sewaktu seluruh fakulti hening dan lengang, langkahku tanpa sedar membawa aku naik ke Makmal 3—terus menuju Workstation 14 di sudut belakang."
+		},
+		"12": {
+			"text": "Tiada satu pun yang berubah sejak semalam. Lakaran rajah dakwat birunya yang kemas masih memenuhi papan putih di belakang monitor. Kesan lingkaran samar daripada tin latte sejuk semalam masih terlihat di sudut meja, betul-betul di sebelah mousepadnya."
+		},
+		"13": {
+			"text": "Dengan jari yang sedikit menggigil, aku mencucuk pendrive perak itu—'N-01'—ke port hadapan PC lalu membuka 'project-angkasa.' Skrin terminal menyala lembut di dalam makmal yang malap, terbuka tepat pada fail 'scheduler_core.py.'"
+		},
+		"14": {
+			"text": "Di baris 412, kursor berkelip tenang di hujung teks putih pada skrin gelap itu:"
+		},
+		"15": {
+			"text": "'// TODO: Finish edge-case cleanup tomorrow after coffee with {player_name}.'"
+		},
+		"16": {
+			"text": "'Aku takkan sentuh baris 412 sampai kau duduk balik sebelah aku dekat Workstation 14.' Janji yang aku lafazkan di bawah lampu pintu masuk semalam kembali terngiang perit di dalam makmal yang sunyi."
+		},
+		"17": {
+			"text": "'Aku akan tunggu tepat dekat makmal untuk kau, Nadia.' Aku sudah tunaikan janjiku—aku kembali tepat ke makmal ini. Namun kerusi di sebelahku tidak akan pernah terisi lagi."
+		},
+		"18": {
+			"text": "Aku menyandarkan dahi perlahan ke tepi meja yang dingin saat air mata yang aku tahan sejak subuh akhirnya gugur juga. Dia melakukan segalanya dengan betul—berusaha lebih keras daripada sesiapa pun, membina sesuatu yang jujur, berdiri melindungi keluarga yang disayanginya pada saat paling genting—namun dunia tetap enggan berlaku adil."
+		},
+		"19": {
+			"text": "Kau boleh debug setiap baris kod yang kau tulis, mengoptimumkan setiap laluan, dan menyimpan setiap backup kemas di dalam pendrive perak—namun kau tetap tidak punya kuasa untuk mengawal apa yang menanti di luar makmal."
+		}
+	}
+}

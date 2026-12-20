@@ -1,0 +1,193 @@
+{
+	"id": "sofia_ch1",
+	"title": "Chapter 1 — The Quiet Building",
+	"route": "sofia",
+	"next_chapter": "sofia_ch2",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "sofia",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "SOFIA ROUTE — THE PERSON NOBODY TRULY KNEW",
+			"title": "SOFIA — The Girl Behind the Smile",
+			"subtitle": "Chapter 1 — The Quiet Building",
+			"duration": 3.2
+		},
+		{
+			"type": "line",
+			"bg": "old_academic_building",
+			"bgm": "sofia",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Most students at Universiti Seri Angkasa treat the Old Academic Building as a shortcut between the newer lecture halls and the lake. On warm Melaka afternoons, however, its shaded wooden benches and tall louvred windows hold a stillness you can't find anywhere else on campus."
+		},
+		{
+			"type": "line",
+			"cg": "cg_sofia_01_old_building",
+			"unlock_journal": "jmem_sofia_01_quiet_building",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Halfway down the quiet timber colonnade, afternoon sun filters through tropical leaves onto a single occupied bench. Sofia sits with her posture effortlessly composed—slate-teal cardigan neat over a white collar, a worn brown leather journal resting in her lap beside an open paperback."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Afternoon, {player_name}. You walk softer than most Computer Science students—I almost didn't hear you come up the steps."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "ch6_evening_sofia" },
+			"speaker": "sofia",
+			"text": "Then again, after the other night beneath the rain trees by the lake, I shouldn't be surprised you wander toward the quieter corners of campus too."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "The main cafeteria sounded like a stadium before lunch. Figured I'd hide out here for twenty minutes before my afternoon tutorial—and return this."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "I pull out the paperback novel she lent me earlier in the semester—every margin lined with her neat, pencilled notes—and hold it out toward her."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "opt_sofia_book_recommend" },
+			"speaker": "sofia",
+			"text": "You actually finished my annotated copy? Most people read three pages of literary psychology and quietly return it claiming exam week ate their schedule."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Tell me honestly, {player_name}—what did you make of the narrator? Everyone in my reading seminar insisted he was simply cold. I always thought he was just exhausted from performing for people who never noticed."
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_ch1_book_return",
+			"prompt": "Sofia tilts her head slightly, genuinely curious whether you read between the lines.",
+			"choices": [
+				{
+					"id": "thoughtful_reading",
+					"text": "\"He wasn't cold—he just learned early that silence gets judged less harshly than honesty. Your underlined lines on chapter six really stood out.\"",
+					"affection": { "sofia": 3 },
+					"set_flags": { "sofia_ch1_read_deeply": true },
+					"jump_label": "ch1_resp_deep"
+				},
+				{
+					"id": "dry_witty_take",
+					"text": "\"Honestly, he needed one good friend who didn't hand him a script every time he walked into a room. Also, you underline sentences like a detective.\"",
+					"affection": { "sofia": 2 },
+					"set_flags": { "sofia_ch1_witty_bond": true },
+					"jump_label": "ch1_resp_wit"
+				},
+				{
+					"id": "probe_personal_too_fast",
+					"text": "\"Wait—did you underline those lonely passages because something's wrong with your family? You always seem like you're hiding something.\"",
+					"affection": { "sofia": -2 },
+					"set_flags": { "sofia_ch1_probed_fast": true },
+					"jump_label": "ch1_resp_probe"
+				}
+			]
+		},
+		{
+			"label": "ch1_resp_deep",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "For a brief, unguarded moment, her poised composure softens into genuine surprise. A small, warm smile touches the corner of her lips."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "smiling" }
+			},
+			"speaker": "sofia",
+			"text": "...You actually noticed chapter six. 'Silence gets judged less harshly than honesty.' You have sharper eyes than you let on, {player_name}."
+		},
+		{
+			"type": "jump",
+			"target": "ch1_thesis_intro"
+		},
+		{
+			"label": "ch1_resp_wit",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "amused" }
+			},
+			"speaker": "sofia",
+			"text": "A soft, genuine laugh escapes her—quiet as turning pages. 'A detective with a 2B pencil. Fair accusation. And perhaps you're right about him needing one unscripted conversation.'"
+		},
+		{
+			"type": "jump",
+			"target": "ch1_thesis_intro"
+		},
+		{
+			"label": "ch1_resp_probe",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "serious" }
+			},
+			"speaker": "narrator",
+			"text": "Instantly, an invisible glass pane slides cleanly between us. Her smile stays polite, immaculate, and completely closed."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "That's quite a leap from a paperback novel, {player_name}. In Psychology we call that projection—assuming every underlined sentence is a confession. I simply read carefully for my research."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "embarrassed" }
+			},
+			"speaker": "aiman",
+			"text": "...Fair point. Sorry—that was blunt even for me."
+		},
+		{
+			"label": "ch1_thesis_intro",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "sofia", "expression": "thoughtful" }
+			},
+			"speaker": "sofia",
+			"text": "Actually, reading literature ties directly into my final-year Psychology thesis: 'Performative Calm—Emotional Masking Among Malaysian University Students.' How polite, composed students quietly carry stress while everyone assumes they're fine."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Sounds painfully accurate for half this campus. Wait—you're in your final year, right? Doesn't writing a full thesis leave zero free time?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "sofia",
+			"text": "It leaves exactly enough time for quiet library afternoons and one decent cup of chamomile tea. If you'd like to trade another book—and share a quiet table tomorrow—meet me on the second floor of the Central Library after two."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She tucks the worn paperback neatly beside her brown leather journal and walks calmly down the sunlit steps. Watching her go, I feel the unmistakable pull of a puzzle whose most important piece sits silently behind that gentle, unreadable smile."
+		}
+	]
+}

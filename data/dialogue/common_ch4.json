@@ -1,0 +1,472 @@
+{
+	"id": "common_ch4",
+	"title": "Chapter 4 — Small Conversations",
+	"route": "common",
+	"next_chapter": "common_ch4_b",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "none",
+			"characters": {
+				"clear": true
+			},
+			"overline": "COMMON ROUTE",
+			"title": "Chapter 4 — Small Conversations",
+			"subtitle": "Quiet Corners, Pandan Cookies & Unread Margins",
+			"duration": 2.6
+		},
+		{
+			"type": "line",
+			"bg": "library_morning",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Wednesday morning brings a rare two-hour gap between lectures. Naturally, I end up at the Central Library window tables—where Aisyah is already quietly highlighting medical flashcards."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "prologue_shared_table_aisyah"
+			},
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Good morning, {player_name}! I saved the chair with the working power outlet for you this time—consider it repayment for Orientation Day!"
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Oh, before I forget—I brought a little container of pandan butter cookies I baked yesterday evening. Would you like a couple while you code?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Between anatomy classes, clinical labs, and baking, do you actually sleep?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch4_aisyah_baking",
+			"prompt": "Aisyah laughs softly, setting the cookie tin between your notebooks.",
+			"choices": [
+				{
+					"id": "ask_passion",
+					"text": "\"Tell me about your baking and gardening—you always seem happiest when you're taking care of things.\"",
+					"affection": {
+						"aisyah": 12
+					},
+					"set_flags": {
+						"ch4_aisyah_baking_talk": true
+					},
+					"jump_label": "ch4_aisyah_deep"
+				},
+				{
+					"id": "compliment_cookie",
+					"text": "\"These are genuinely bakery-level. Let's get some studying done before Daniel finds out you have snacks.\"",
+					"affection": {
+						"aisyah": 5
+					},
+					"set_flags": {
+						"ch4_aisyah_light": true
+					},
+					"jump_label": "ch4_aisyah_casual"
+				}
+			]
+		},
+		{
+			"label": "ch4_aisyah_deep",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Haha, maybe it's because plants and dough are honest? If you give them patience and warmth every day, they grow into something that makes other people smile."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "I like making ordinary days feel worth remembering, you know? Even small ones like a Wednesday morning in the library."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_medicine_walk"
+		},
+		{
+			"label": "ch4_aisyah_casual",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Deal! Though tell Daniel I'll bring extra next time so he doesn't feel left out!"
+		},
+		{
+			"label": "ch4_medicine_walk",
+			"type": "line",
+			"bg": "faculty_medicine",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "When our free period ends, I walk Aisyah across to the bright white courtyard of the Faculty of Medicine so she can water the small potted herbs tucked near the atrium."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "tired"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Halfway up the short flight of steps, however, Aisyah stops abruptly—one hand bracing lightly against the glass railing, her breath catching for just a second."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Hey—Aisyah? Are you alright?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Ah—yes! Totally fine! Haha, I just stood up too fast after sitting in the air-con, and maybe stayed up a bit too late revising. Please don't look so worried, {player_name}!"
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch4_aisyah_stairs",
+			"prompt": "Her smile returns instantly, almost too quickly.",
+			"choices": [
+				{
+					"id": "carry_books",
+					"text": "Quietly take the heavy medical binder from her arms. \"No fuss—I'm walking to the lift anyway.\"",
+					"affection": {
+						"aisyah": 12
+					},
+					"set_flags": {
+						"ch4_noticed_aisyah_tired": true
+					},
+					"jump_label": "ch4_aisyah_grateful"
+				},
+				{
+					"id": "respect_smile",
+					"text": "\"Alright—just make sure you actually eat lunch and drink water today, doctor.\"",
+					"affection": {
+						"aisyah": 5
+					},
+					"set_flags": {
+						"ch4_reminded_aisyah_rest": true
+					},
+					"jump_label": "ch4_aisyah_nod"
+				}
+			]
+		},
+		{
+			"label": "ch4_aisyah_grateful",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "shy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "...Thank you, {player_name}. You didn't treat me like I'm fragile—you just helped. That means a lot more than you think."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_cafe_sofia"
+		},
+		{
+			"label": "ch4_aisyah_nod",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Promise! See you around campus, {player_name}!"
+		},
+		{
+			"label": "ch4_cafe_sofia",
+			"type": "line",
+			"bg": "local_cafe",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "sofia",
+					"expression": "gentle_smile",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Later that afternoon, I stop by a quiet independent café just off campus for an iced latte—and spot Sofia seated near the brick wall, a paperback novel open beside her leather journal."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Second time we've crossed paths in a quiet place, {player_name}. Either Melaka is very small, or we share the same taste in hiding spots."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "prologue_opened_up_sofia"
+			},
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Care to join me? You didn't waste words last time—I appreciate good company that doesn't feel forced."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "What are you reading? Looks heavier than a normal psychology textbook."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "thoughtful"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Essays on social masks and human memory. The author argues that people rarely lie because they're cruel—most of the time, they just build a version of themselves that makes everyone around them comfortable."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch4_sofia_book",
+			"prompt": "Sofia rests her chin lightly against her hand, curious to hear your take.",
+			"choices": [
+				{
+					"id": "discuss_masks",
+					"text": "\"Makes sense. Even in university, everyone plays a role—the cheerful one, the top scorer, the quiet guy—so nobody asks harder questions.\"",
+					"affection": {
+						"sofia": 15
+					},
+					"set_flags": {
+						"ch4_sofia_book_deep": true
+					},
+					"jump_label": "ch4_sofia_intrigued"
+				},
+				{
+					"id": "cs_humor",
+					"text": "\"Sounds complicated. In Computer Science, if a system hides its state, we just call it a bug.\"",
+					"affection": {
+						"sofia": 6
+					},
+					"set_flags": {
+						"ch4_sofia_book_light": true
+					},
+					"jump_label": "ch4_sofia_chuckle"
+				}
+			]
+		},
+		{
+			"label": "ch4_sofia_intrigued",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Exactly. And the longer you wear a mask that works well, the harder it gets to take it off—even when you want someone to see underneath."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_psych_wing"
+		},
+		{
+			"label": "ch4_sofia_chuckle",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "amused"
+				}
+			},
+			"speaker": "sofia",
+			"text": "A very Computer Science diagnosis. If only human beings came with clean error logs."
+		},
+		{
+			"label": "ch4_psych_wing",
+			"type": "line",
+			"bg": "faculty_psychology",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "sofia",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Walking back together through the warm timber corridor of the Psychology wing, a folded cream envelope slips partway out of Sofia's journal—a crisp family crest stamped lightly on the corner. She tucks it back inside without breaking stride."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "serious"
+				}
+			},
+			"speaker": "sofia",
+			"text": "Final year is strange, {player_name}. Everyone around you—lecturers, family, even friends—already has a neat script written for who you're supposed to become next."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch4_sofia_expectations",
+			"prompt": "Her voice stays calm, yet something distant flickers behind her eyes.",
+			"choices": [
+				{
+					"id": "ask_gently",
+					"text": "\"And what about you, Sofia? Do you ever get tired of always being the calm, composed one?\"",
+					"affection": {
+						"sofia": 15
+					},
+					"set_flags": {
+						"ch4_sofia_masks_talk": true
+					},
+					"jump_label": "ch4_sofia_honest"
+				},
+				{
+					"id": "keep_warm",
+					"text": "\"Well, you don't have to follow a script when we're just talking about books.\"",
+					"affection": {
+						"sofia": 6
+					},
+					"set_flags": {
+						"ch4_sofia_relaxed": true
+					},
+					"jump_label": "ch4_sofia_smile"
+				}
+			]
+		},
+		{
+			"label": "ch4_sofia_honest",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "narrator",
+			"text": "For a fraction of a second, Sofia looks genuinely caught off guard—then her expression softens into something far more real than her polite smile."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "gentle_smile"
+				}
+			},
+			"speaker": "sofia",
+			"text": "You ask surprisingly direct questions for someone who claims to keep to himself. Maybe I'll tell you the real answer someday... when I figure it out myself."
+		},
+		{
+			"type": "jump",
+			"target": "ch4_end"
+		},
+		{
+			"label": "ch4_sofia_smile",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "sofia",
+					"expression": "gentle_smile"
+				}
+			},
+			"speaker": "sofia",
+			"text": "I'll hold you to that, {player_name}. Thank you for the coffee and the quiet afternoon."
+		},
+		{
+			"label": "ch4_end",
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Small conversations, quiet pauses—somehow, the people at Universiti Seri Angkasa are starting to feel much deeper than the lighthearted first impression they gave."
+		}
+	]
+}

@@ -1,0 +1,277 @@
+{
+	"id": "common_ch4_b",
+	"title": "Chapter 4 (Part II) — Baking, Code & Quiet Hints",
+	"route": "common",
+	"next_chapter": "common_ch4_c",
+	"entries": [
+		{
+			"type": "line",
+			"bg": "main_academic_building_afternoon",
+			"bgm": "campus_day",
+			"bgm_fade": 1.3,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Friday brings a rare cancelled afternoon tutorial—two wide-open hours before evening. Two messages buzz on my phone at almost the exact same time: one from Aisyah about a fresh batch of kueh and her faculty herb garden, and another from Nadia about an old arcade/gaming lounge at the local mall after lab."
+		},
+		{
+			"type": "choice",
+			"choice_id": "ch4b_afternoon_optional",
+			"prompt": "How do you spend your unexpected free afternoon?",
+			"choices": [
+				{
+					"id": "visit_aisyah_garden",
+					"text": "[Optional Event] Meet Aisyah at the library and Faculty of Medicine garden to try her latest baking.",
+					"affection": {
+						"aisyah": 11
+					},
+					"set_flags": {
+						"opt_aisyah_baking_invite": true
+					},
+					"jump_label": "ch4b_aisyah_path"
+				},
+				{
+					"id": "visit_nadia_mall",
+					"text": "[Optional Event] Catch up with Nadia after lab—programming banter and a surprise detour to the shopping mall.",
+					"affection": {
+						"nadia": 10
+					},
+					"set_flags": {
+						"opt_nadia_gaming_talk": true
+					},
+					"jump_label": "ch4b_nadia_path"
+				},
+				{
+					"id": "skip_ch4b_rest",
+					"text": "Skip both — head back to the dorm and catch up on some rest alone.",
+					"set_flags": {
+						"opt_ch4b_skipped": true
+					},
+					"jump_label": "ch4b_skip_rest"
+				}
+			]
+		},
+		{
+			"label": "ch4b_aisyah_path",
+			"type": "line",
+			"bg": "library_afternoon",
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "happy",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "You actually came! Wait—don't open the tin inside the quiet zone or the librarian will glare at us! Let's finish these two chapters first, then step outside to the medicine courtyard."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Studying across from Aisyah feels strangely effortless. Every twenty minutes she glances up with a small encouraging smile, quietly trading highlighter pens and notes while afternoon sun paints the wooden tables."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_medicine",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Ta-da! Lemon-butter scones—my first attempt with Malaysian calamansi zest instead of imported lemons. Try one and be brutally honest!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "...Okay, the calamansi zest actually works. Bright, not too sweet—you could sell these outside the auditorium and retire before graduation."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Haha, thank you! Look, this little rosemary pot over here finally sprouted new leaves too. My mum taught me that tending a garden teaches patience—even when you don't know how many seasons a plant will get, you still give it good sunlight today."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "tired"
+				}
+			},
+			"speaker": "narrator",
+			"text": "For just a heartbeat, her fingers linger on the ceramic pot rim, her gaze drifting quietly toward the glass roof—as if that sentence meant something far more personal than rosemary."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Anyway! Take the extra two scones back for Daniel too—he always looks hungry after lectures!"
+		},
+		{
+			"type": "jump",
+			"target": "ch4b_end"
+		},
+		{
+			"label": "ch4b_nadia_path",
+			"type": "line",
+			"bg": "shopping_mall",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "surprised"
+				},
+				"right": {
+					"id": "nadia",
+					"expression": "confident",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Wait—let me get this straight. The terrifying top-ranked Computer Science perfectionist secretly plays competitive rhythm and fighting games at the mall?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "embarrassed"
+				}
+			},
+			"speaker": "nadia",
+			"text": "Keep your voice down! It's good for reaction speed and pattern recognition! And if you tell Daniel, I will personally fail your next pull request."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Your secret's safe with me. Though now I definitely want a best-of-three match."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For forty minutes we trade wins and sharp banter over cold drinks in the bright mall atrium—Nadia laughing harder than I've ever seen her in the computing lab. Then her phone buzzes on the table."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "worried"
+				}
+			},
+			"speaker": "narrator",
+			"text": "One glance at the caller name on her screen drains the warmth right out of her eyes. She silences it face-down without answering."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "serious"
+				}
+			},
+			"speaker": "nadia",
+			"text": "...Sorry. Family stuff. My father expects updates every Friday—results, rankings, plans. Nobody back home cares about high scores in fighting games."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "For what it's worth, I think you're allowed to enjoy an afternoon without turning it into a CV bullet point."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "nadia",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "nadia",
+			"text": "...Yeah. Maybe you're right, {player_name}. Come on—one last rematch before we catch the shuttle back."
+		},
+		{
+			"label": "ch4b_end",
+			"type": "line",
+			"characters": {
+				"left": {
+					"exit": "fade_out"
+				},
+				"right": {
+					"exit": "fade_out"
+				}
+			},
+			"speaker": "narrator",
+			"text": "As the afternoon stretches toward golden hour, I head back toward campus with the quiet feeling that everyone around me carries stories they haven't spoken aloud yet."
+		},
+		{
+			"type": "jump",
+			"chapter": "common_ch4_c"
+		},
+		{
+			"label": "ch4b_skip_rest",
+			"type": "line",
+			"bg": "dorm_room_304_afternoon",
+			"ambient": "dormitory",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "narrator",
+			"text": "I send polite replies to both messages, drop my backpack beside the desk in Room 304, and spend a quiet couple of hours catching up on sleep beneath the humming ceiling fan."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Not every free afternoon has to be an event. Sometimes doing nothing for two hours is the smartest decision of the semester."
+		}
+	]
+}

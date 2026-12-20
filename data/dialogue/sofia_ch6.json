@@ -1,0 +1,160 @@
+{
+	"id": "sofia_ch6",
+	"title": "Chapter 6 — The Empty Room",
+	"route": "sofia",
+	"next_chapter": "sofia_ch7",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "SOFIA ROUTE — THE PERSON NOBODY TRULY KNEW",
+			"title": "Chapter 6 — The Empty Room",
+			"subtitle": "Monsoon Shutters, Identity & The Courage to Breathe",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "faculty_psychology",
+			"bgm": "sofia",
+			"bgm_fade": 1.5,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "dr_nadia_rahman", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "sofia", "expression": "gentle_smile", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "The week of final-year thesis presentations arrives beneath rolling afternoon thunderclouds. Outside the Psychology seminar room, Dr. Nadia Rahman pauses to offer Sofia a rare, warm word of praise after reviewing her cross-disciplinary data appendix."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "Your thesis on emotional masking is remarkably perceptive, Sofia—honest without being cynical. Whatever graduate path you choose after Universiti Seri Angkasa, make sure it's one that deserves your voice."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "exit": "fade_out" },
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Sofia thanks her graciously—yet the second the hallway clears, the polite warmth fades from her eyes. When heavy Melaka rain breaks across the campus courtyard, we step into the sheltered wooden corridor of the Old Academic Building where everything began."
+		},
+		{
+			"type": "line",
+			"bg": "old_academic_building",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "rain",
+			"ambient_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "serious", "anim": "fade_in" },
+				"right": { "id": "sofia", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Rain hammers against the roof tiles and blurs the green palms outside the timber frames. Sofia sits on the familiar wooden bench, her leather journal closed tightly on her knee, staring at the wet concrete courtyard."
+		},
+		{
+			"type": "line",
+			"cg": "cg_sofia_05_emotional",
+			"unlock_journal": "jmem_sofia_07_empty_room",
+			"speaker": "sofia",
+			"text": "Do you know what it feels like to be praised every single day for a person you aren't, {player_name}? It feels like standing inside a beautifully furnished empty room. Everyone admires the curtains, the neat bookshelves, the quiet polish—and nobody notices there isn't enough air left to breathe."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "My parents already finalized the London flight for the week after final exams—and arranged dinner introductions with a family friend's son the moment I land. Just like they tried to do to Nadira."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For the first time since I met her, Sofia's calm voice trembles—a single quiet tear slipping down her cheek as she presses her palm briefly over her eyes."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "All these years I thought I could survive by staying quiet and letting them decide everything. Then I met you in this old hallway... and for the first time in twenty-three years, I realized I don't want to disappear into someone else's blueprint. I want my own life—and I don't know how to claim it without breaking everything I grew up with."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" },
+				"right": { "id": "sofia", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "Rain continues falling steadily outside the weathered arches. I sit beside her—close enough that our shoulders touch—feeling the full weight of a decision no one else can make for her."
+		},
+		{
+			"type": "choice",
+			"choice_id": "sofia_ch6_freedom_talk",
+			"prompt": "Sofia looks at you with raw, unmasked vulnerability, waiting to hear what you truly want from her.",
+			"choices": [
+				{
+					"id": "support_her_own_freedom",
+					"text": "\"Whatever choice truly belongs to YOU—not your father, not even my wishes—I stand behind your freedom, Sofia. You deserve to breathe.\"",
+					"affection": { "sofia": 4 },
+					"set_flags": { "sofia_flag_trusted_freedom": true },
+					"jump_label": "ch6_resp_free"
+				},
+				{
+					"id": "ask_her_to_stay_melaka",
+					"text": "\"Promise me you'll stay here in Melaka with me after graduation—we'll figure out a way to stand up to your parents together.\"",
+					"affection": { "sofia": 1 },
+					"set_flags": { "sofia_flag_asked_stay": true },
+					"jump_label": "ch6_resp_stay"
+				}
+			]
+		},
+		{
+			"label": "ch6_resp_free",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "She looks into my eyes for a long, silent beat—as if memorizing the sound of someone finally loving her without handing her another cage."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "gentle_smile" }
+			},
+			"speaker": "sofia",
+			"text": "...Thank you, {player_name}. You're the only person in my life who ever asked what *I* wanted—and meant it. This weekend I'm going home to collect my childhood documents and finally face my parents honestly."
+		},
+		{
+			"type": "jump",
+			"target": "ch6_end"
+		},
+		{
+			"label": "ch6_resp_stay",
+			"type": "line",
+			"characters": {
+				"right": { "id": "sofia", "expression": "worried" }
+			},
+			"speaker": "narrator",
+			"text": "A tender, aching smile crosses her face as she gently laces her fingers through mine."
+		},
+		{
+			"type": "line",
+			"speaker": "sofia",
+			"text": "Part of me wants nothing more than to promise you that, {player_name}... truly. Let me go home this weekend first and settle what's been left unspoken between my family and me. After that, I won't hide behind silence anymore."
+		},
+		{
+			"label": "ch6_end",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We sit together on the wooden bench until the monsoon slows to a gentle drip along the eaves—both of us quiet, holding tightly onto one fragile afternoon before the storm waiting back at her family home breaks open."
+		}
+	]
+}

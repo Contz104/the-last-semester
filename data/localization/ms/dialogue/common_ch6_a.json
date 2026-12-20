@@ -1,0 +1,57 @@
+{
+	"title": "Bab 6 (Bahagian I) — Makan Bersama & Renungan Senja",
+	"entries": {
+		"0": {
+			"text": "Petang Sabtu bersinar cerah tanpa secalit awan—hujung minggu pertama yang kering selepas seminggu ditimpa hujan monsun. Deretan banner acara berkibar di sepanjang laluan utama kampus menjelang Malam Kampus Pertengahan Semester malam ini."
+		},
+		"1": {
+			"text": "Sebelum orang ramai mula sesakkan pelantar tasik, peraturan nombor satu AJK: semua orang makan sama-sama dulu! Air aku belanja—jom gerak ke medan selera sebelum gerai bakar beratur panjang sampai dua puluh minit!"
+		},
+		"2": {
+			"text": "Dua buah meja yang dirapatkan di medan selera terbuka itu pantas penuh dengan pinggan sate, nasi lemak, char kuey teow, serta gelas tinggi teh tarik ais dan sirap bandung yang berpeluh sejuk."
+		},
+		"3": {
+			"text": "Kejap—angkat gelas semua! Kita raikan kejayaan lepas minggu midterm, lepas insiden banner Daniel, dan secara rasminya melantik {player_name} jadi ahli tetap keluarga Universiti Seri Angkasa!"
+		},
+		"4": {
+			"text": "Hati-hati sikit, Farah—kalau puji lebih-lebih sangat, nanti kembang semangkuk pula dia sebelum kelas makmal minggu depan."
+		},
+		"5": {
+			"text": "Seronok tengok suasana macam ni, kan? Semua orang duduk semeja tanpa satu pun laptop atau buku teks yang terbuka."
+		},
+		"6": {
+			"text": "Betul sangat. Makan cepat sebelum persembahan akustik mula kat tepi tasik!"
+		},
+		"7": {
+			"prompt": "Gelak tawa memenuhi meja ketika deretan lampu hiasan mula menyala kekuningan di atas kepala.",
+			"choices": {
+				"toast_friends": "Angkat gelas. \"Sejujurnya—terima kasih sebab buat budak transfer macam saya rasa selesa dan diterima kat sini.\"",
+				"toast_food": "Angkat gelas dengan sengihan nakal. \"Untuk kejayaan bertahan dalam kuliah pukul 8 pagi Dr. Nadia Rahman dan semoga sate tak pernah putus.\""
+			}
+		},
+		"8": {
+			"text": "Kami betul-betul gembira awak transfer ke sini, {player_name}. Sungguh."
+		},
+		"10": {
+			"text": "AMIN!! Ucapan paling padu sepanjang semester ni!!"
+		},
+		"11": {
+			"text": "Sementara yang lain berjalan lebih awal menuju ke gerai-gerai bercahaya berhampiran Pusat Aktiviti Pelajar, Daniel memperlahankan langkah di sisiku menyusuri pagar kayu tepi tasik."
+		},
+		"12": {
+			"text": "Gila cepat masa berlalu, kan? Rasa macam baru semalam je kau tercegat dalam Bilik 304 dengan muka menyesal sebab terpaksa panjat tangga tiga tingkat."
+		},
+		"13": {
+			"text": "Aku masih sikit menyesal pasal tingkat tiga tu bila hari hujan. Tapi bab yang lain... semuanya jadi jauh lebih baik daripada apa yang aku jangkakan."
+		},
+		"14": {
+			"text": "Baguslah. Sebab aku cakap ni sebagai kawan paling rapat kau kat sini, {player_name}—kau sebenarnya jauh lebih pandai ambil berat pasal orang daripada apa yang kau sendiri sedar. Memang kau jenis tak banyak cakap, tapi kau betul-betul peka."
+		},
+		"15": {
+			"text": "Jadi malam ni, tak payah fikir banyak sangat. Pergi sembang dengan siapa saja yang selalu bermain dalam kepala kau—Hakim dengan gerai makanan tu biar aku uruskan!"
+		},
+		"16": {
+			"text": "Daniel menepuk bahuku lalu berlari anak menuju ke dataran yang bermandikan cahaya tanglung, meninggalkan bayu senja yang nyaman bertiup tenang merentasi tasik."
+		}
+	}
+}

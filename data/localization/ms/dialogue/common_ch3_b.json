@@ -1,0 +1,70 @@
+{
+	"title": "Bab 3 (Bahagian II) — Hari Pameran & Kecoh Kampus",
+	"entries": {
+		"0": {
+			"text": "Pagi Sabtu—Hari Pameran yang sebenar. Dataran Pusat Aktiviti Pelajar sesak dengan khemah kelab berwarna-warni, speaker akustik yang sedang diuji, dan pelajar bertukar-tukar minuman sejuk di bawah terik matahari Melaka."
+		},
+		"1": {
+			"text": "{player_name}! Penyelamat—dengar ni, krew AV utama kita sangkut dalam jem dekat Melaka Sentral, dan paparan fotografi Mira pula kurang tiga keping gambar berbingkai dari kedai cetak. Masalah mana yang awak nak tolong selamatkan dulu?"
+		},
+		"2": {
+			"text": "Tolonglah, {player_name}—kalau Farah perasan gambar terakhir belum digantung sebelum dekan lalu, silap hari bulan dia pecut rentas kampus pakai kasut platform tu."
+		},
+		"3": {
+			"prompt": "[Acara Pilihan] Kedua-dua Hakim dan Mira perlukan bantuan yang boleh diharap sebelum ucapan perasmian.",
+			"choices": {
+				"help_mira_prints": "Tolong Mira ambil dan pasang gambar fotografi yang belum siap.",
+				"help_hakim_stage": "Tolong Hakim sambungkan mixer pentas akustik dan buat soundcheck."
+			}
+		},
+		"4": {
+			"text": "Dapat pun! Kemasan berkilat tajam, langsung tak comot. Awak tahu tak, {player_name}, saya sangat hargai cara tenang awak hadap keadaan kelam-kabut. Semua orang jangka budak Mass Comm mesti ekstrovert, jadi ada seseorang yang tenang macam ni buat kerja urus acara sepuluh kali lebih senang."
+		},
+		"5": {
+			"text": "Bunyinya macam awak lah gam yang menyatukan separuh daripada projek Farah."
+		},
+		"6": {
+			"text": "Haha, jangan beritahu dia—dia rasa dia lah yang paling teratur sebab dia susun tali kamera ikut warna. Terima kasih sekali lagi sebab selamatkan pagi saya!"
+		},
+		"8": {
+			"text": "Mic check satu-dua—isyarat bersih! Tajam pendengaran awak, {player_name}. Memandangkan awak pelajar transfer, nah sedikit nasihat senior yang tak pernah ditulis dalam buku panduan."
+		},
+		"9": {
+			"text": "Gred memang penting—tapi semester berlalu jauh lebih pantas daripada yang kita sangka. Lima tahun lagi awak takkan ingat berapa markah Kuiz 3 awak. Awak akan ingat malam-malam hujan, lawak merapu, dan orang-orang yang berdiri di sebelah awak di bawah khemah ni."
+		},
+		"10": {
+			"text": "Hati-hati, Hakim—cakap macam ni lagi nanti saya betul-betul masuk salah satu jawatankuasa awak."
+		},
+		"11": {
+			"text": "Tepat ketika dekan menghampiri laman, bunyi dentuman kuat bergema dari arah booth Kelab Pengkomputeran—di mana Daniel entah macam mana terbelit dari kepala sampai kaki dalam banner vinil yang tumbang sambil masih memegang tegak dua cawan Milo ais."
+		},
+		"12": {
+			"text": "JANGAN GELAK! Tolong keluarkan aku sebelum angin gulung aku jadi popia gergasi! Sekurang-kurangnya Milo ni tak tumpah!!"
+		},
+		"13": {
+			"text": "BWAHAHAHA! Jangan BERGERAK, Daniel, ni memang layak masuk muka depan buletin pelajar! Tunggu aku cetak gambar ni!"
+		},
+		"14": {
+			"text": "Okey, bagi aku air tu dulu sebelum kau hilang imbangan. Jujurnya, aku kagum juga dua-dua cawan tu masih rata."
+		},
+		"15": {
+			"text": "Hei, {player_name}—rehat petang dah nak mula dan saya masih perlukan tiga gambar candid sekitar tasik kampus dengan pintu pagar utama untuk video rangkuman festival. Nak ikut sesi buruan foto mini keliling kampus?"
+		},
+		"16": {
+			"prompt": "[Acara Pilihan] Farah menghulurkan beg lensa tambahan sambil tersengih penuh semangat.",
+			"choices": {
+				"join_photo_hunt": "Sertai jelajah fotografi Farah di sekitar tasik dan pintu pagar utama.",
+				"stay_booth_daniel": "Tolong Daniel selamatkan banner Kelab Pengkomputeran dan jaga meja snek."
+			}
+		},
+		"17": {
+			"text": "Selama setengah jam kami menyusuri laluan papan kayu dan jalan masuk utama yang disinari mentari sambil Farah mengajar aku mencari garis panduan komposisi, bayang pokok, dan tawa spontan—semangatnya menukarkan laluan kampus yang biasa menjadi seolah-olah babak filem."
+		},
+		"18": {
+			"text": "Tengok tu? Bila awak tengok melalui lensa, hari Sabtu biasa kat Universiti Seri Angkasa pun nampak macam poster filem! Terima kasih sebab ikut saya, {player_name}—semuanya selalu rasa lebih seronok bila ada orang berjalan di sebelah."
+		},
+		"19": {
+			"text": "Menjelang senja bila semua khemah mula dilipat, kaki aku terasa lenguh—namun buat pertama kalinya sejak berpindah ke Melaka, aku betul-betul rasa aku sebahagian daripada tempat ini."
+		}
+	}
+}

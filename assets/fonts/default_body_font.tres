@@ -1,0 +1,6 @@
+[gd_resource type="SystemFont" format=3]
+
+[resource]
+font_names = PackedStringArray("Segoe UI", "Roboto", "Noto Sans", "Arial", "Sans-Serif")
+antialiasing = 1
+subpixel_positioning = 1

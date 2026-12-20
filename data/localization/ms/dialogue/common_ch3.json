@@ -1,0 +1,104 @@
+{
+	"title": "Bab 3 — Aktiviti Kampus",
+	"entries": {
+		"0": {
+			"overline": "LALUAN UMUM",
+			"title": "Bab 3 — Aktiviti Kampus",
+			"subtitle": "Khemah, Klik Kamera & Makanan Jalanan"
+		},
+		"1": {
+			"text": "Selamat pagi, geng! Terima kasih sebab betul-betul muncul—separuh sukarelawan tahun satu kita terlajak tidur lepas kejohanan futsal malam tadi!"
+		},
+		"2": {
+			"text": "Daniel cakap kat aku kita 'singgah sekejap nak ambil Milo ais percuma'. Kenapa sekarang aku tengah pegang segulung masking tape?"
+		},
+		"3": {
+			"text": "Sebab Milo ais tu ada kat meja jawatankuasa lah, bro! Alah, ni kan Pameran Media & Kelab Kampus—takkan kau nak berkurung dalam makmal komputer sepanjang semester!"
+		},
+		"4": {
+			"text": "AHA! Rezeki, tenaga tambahan! {player_name}, Mira, tengok—alam semesta baru hantar seorang yang cukup tinggi untuk gantung baris atas cetakan foto tanpa perlu panjat kerusi pusing yang goyang!"
+		},
+		"5": {
+			"text": "Farah, tolong berhenti paksa orang tolong macam kita tengah culik sukarelawan. Hai {player_name}—maaf ya, pameran kami buka dalam dua jam dan kami kurang dua orang pembantu."
+		},
+		"6": {
+			"text": "Jangan lupa—saya masih hutang awak teh ais dari Hari Orientasi dulu! Tolong kami siapkan pameran ni, saya naik taraf jadi jelajah makanan jalanan Melaka terus!"
+		},
+		"7": {
+			"prompt": "Di bahagian mana kau nak hulurkan bantuan untuk Pameran Kampus ni?",
+			"choices": {
+				"assist_farah": "Tolong Farah uji sudut pencahayaan dan gantung paparan fotografi utama.",
+				"assist_mira": "Tolong Mira susun label gambar pameran dan jadual booth.",
+				"assist_hakim": "Keluar semula dengan Daniel dan Hakim untuk susun kerusi bawah khemah."
+			}
+		},
+		"8": {
+			"text": "Pegang reflector tu dua inci ke kiri—ha, ngam! Tengok betapa hidupnya warna pada gambar tasik kampus tu! Awak secara rasminya dinaikkan pangkat jadi Penolong Pengarah Pencahayaan!"
+		},
+		"9": {
+			"text": "Jawatan tu datang sekali dengan gaji ke, atau sekadar kena pegang lebih banyak reflector kadbod?"
+		},
+		"10": {
+			"text": "Dibayar eksklusif dengan cendol dan lawak fotografi yang hambar!"
+		},
+		"12": {
+			"text": "Syukurlah—akhirnya ada orang yang baca checklist ikut urutan nombor. Farah memang ada naluri kreatif yang hebat, betul, tapi kalau saya terleka sekejap habis empat puluh gambar dia gantung senget kononnya demi 'ketegangan artistik'."
+		},
+		"13": {
+			"text": "Bunyinya macam korang berdua saling melengkapi dengan baik."
+		},
+		"14": {
+			"text": "Dia kawan paling rapat saya sejak Semester 1. Di sebalik semua keriuhan dia tu, dia kerja dua kali ganda lebih keras daripada apa yang orang nampak—dia cuma tak pernah nak tunjuk dia tertekan depan orang."
+		},
+		"16": {
+			"text": "Ha, macam ni lah baru semangat! Tak ada apa yang eratkan hubungan budak uni lebih cepat daripada angkat tiga puluh kerusi plastik rentas kompleks sukan dalam panas 33 darjah!"
+		},
+		"17": {
+			"text": "Hakim, tolong cakap ada air-cond sejuk kat mana-mana dalam item checklist seterusnya."
+		},
+		"18": {
+			"text": "Menjelang awal petang, pameran kampus selesai dengan sambutan yang cukup meriah. Penat dan kelaparan, seluruh jawatankuasa bergerak ke medan selera berdekatan yang diterangi deretan lampu rentang kuning keemasan."
+		},
+		"19": {
+			"text": "Char kuey teow, satay ayam, dengan ABC kacang! Tengok tu, cahaya golden hour kat lorong bandar Melaka sekarang lawa gila—{player_name}, jom jalan sepuluh minit dengan saya supaya saya sempat ambil tiga gambar senja sebelum gelap!"
+		},
+		"20": {
+			"prompt": "Farah melambai-lambaikan kamera mirrorless vintajnya dengan penuh teruja.",
+			"choices": {
+				"join_photowalk": "Jalan menyusuri lorong bandar Melaka bersama Farah untuk merakam cahaya senja.",
+				"stay_foodcourt": "Duduk di medan selera bersama Daniel, Mira, dan Hakim habiskan hidangan satay."
+			}
+		},
+		"21": {
+			"text": "Deretan rumah kedai Peranakan yang berwarna-warni bersinar jingga disimbah matahari petang Melaka. Buat pertama kalinya sepanjang petang, Farah berhenti bergurau—hanya merakam kaki lima yang sunyi melalui viewfinder kameranya."
+		},
+		"22": {
+			"text": "Kelakar, kan? Semua orang ingat saya cuma suka ambil selfie kampus yang mengarut untuk media sosial. Hakikatnya... saya nak rakam tempat sebenar dan orang sebenar di seluruh Malaysia suatu hari nanti—sebelum semuanya berubah dan orang lupa macam mana rasanya satu petang yang biasa."
+		},
+		"23": {
+			"text": "Saya tak suka bilik yang sunyi, {player_name}. Bila semuanya senyap, rasa macam masa berlari terlalu cepat. Ambil gambar ialah cara saya tahan sesuatu detik tu supaya kekal lama sikit."
+		},
+		"24": {
+			"prompt": "Farah memandang langit senja dengan riak yang luar biasa ikhlas.",
+			"choices": {
+				"encourage_farah": "\"Gambar yang awak ambil hari ni betul-betul buat orang berhenti dan tersenyum. Jangan pandang rendah impian tu, Farah.\"",
+				"light_tease": "\"Cuma ingat simpan kerusi barisan depan bila galeri awak buka nanti—dan jangan serang hendap tetamu pula.\""
+			}
+		},
+		"25": {
+			"text": "...Wah. Hati-hati sikit cakap benda macam tu dengan muka serius, {player_name}—nanti merah pula muka saya! Terima kasih... betul-betul terima kasih."
+		},
+		"27": {
+			"text": "Tiket VIP ditempah khas! Tapi saya tak janji langsung takkan ambil gambar candid awak!"
+		},
+		"29": {
+			"text": "Pilihan bijak—tinggalkan satay panas tanpa pengawasan dekat Hakim memang satu kesilapan besar!"
+		},
+		"30": {
+			"text": "Terima kasih sekali lagi sebab tolong hari ni, korang berdua. Farah memang berseri-seri bila orang ambil serius hasil kerja fotografinya."
+		},
+		"31": {
+			"text": "Sambil deretan lampu bergoyang ditiup angin malam, aku mula sedar betapa dalamnya sisi di sebalik tenaga ceria Farah yang seolah-olah tak pernah habis itu."
+		}
+	}
+}

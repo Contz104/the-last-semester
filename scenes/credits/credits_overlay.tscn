@@ -1,0 +1,274 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scenes/credits/credits_overlay.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/ui/logos/logo_compact.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/ui/panels/panel_divider.png" id="3"]
+
+[node name="CreditsOverlay" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.06, 0.11, 0.88)
+
+[node name="Margin" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 140
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 140
+theme_override_constants/margin_bottom = 48
+
+[node name="MainPanel" type="PanelContainer" parent="Margin"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 2
+
+[node name="RootVBox" type="VBoxContainer" parent="Margin/MainPanel"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Header" type="HBoxContainer" parent="Margin/MainPanel/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="Margin/MainPanel/RootVBox/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 36
+text = "CREDITS"
+
+[node name="BackButton" type="Button" parent="Margin/MainPanel/RootVBox/Header"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 56)
+layout_mode = 2
+text = "Back to Menu"
+
+[node name="TopDivider" type="HSeparator" parent="Margin/MainPanel/RootVBox"]
+layout_mode = 2
+
+[node name="CreditsScroll" type="ScrollContainer" parent="Margin/MainPanel/RootVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ContentMargin" type="MarginContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 36
+
+[node name="ContentVBox" type="VBoxContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 22
+
+[node name="HeroHeader" type="VBoxContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="CompactLogo" type="TextureRect" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/HeroHeader"]
+unique_name_in_owner = true
+texture_filter = 1
+custom_minimum_size = Vector2(460, 120)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TaglineLabel" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/HeroHeader"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.953, 0.914, 0.824, 0.95)
+theme_override_font_sizes/font_size = 24
+text = "\"Some stories are meant to be remembered, not continued.\""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="HeroDivider" type="TextureRect" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/HeroHeader"]
+texture_filter = 1
+custom_minimum_size = Vector2(420, 21)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CreatedByCard" type="PanelContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/CreatedByCard"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="CreatedByHeader" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/CreatedByCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "CREATED BY"
+horizontal_alignment = 1
+
+[node name="CreatorNameLabel" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/CreatedByCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Contz"
+horizontal_alignment = 1
+
+[node name="StudioNameLabel" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/CreatedByCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.51, 0.612, 0.722, 1)
+theme_override_font_sizes/font_size = 22
+text = "Starless Studio"
+horizontal_alignment = 1
+
+[node name="PersonalNoteCard" type="PanelContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/PersonalNoteCard"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PersonalNoteHeader" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/PersonalNoteCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "A PERSONAL NOTE FROM THE CREATOR"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PersonalNoteBody" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/PersonalNoteCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.953, 0.914, 0.824, 1)
+theme_override_font_sizes/font_size = 22
+text = ""
+autowrap_mode = 3
+
+[node name="DevCard" type="PanelContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/DevCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="DevHeader" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/DevCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "DEVELOPMENT"
+horizontal_alignment = 1
+
+[node name="DevBody" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/DevCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.953, 0.914, 0.824, 1)
+theme_override_font_sizes/font_size = 21
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="AiToolsCard" type="PanelContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/AiToolsCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="AiHeader" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/AiToolsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "AI-ASSISTED ARTWORK & TOOLS"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="AiBody" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/AiToolsCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.953, 0.914, 0.824, 0.96)
+theme_override_font_sizes/font_size = 21
+text = ""
+autowrap_mode = 3
+
+[node name="ThanksCard" type="PanelContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/ThanksCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ThanksHeader" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/ThanksCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "SPECIAL THANKS"
+horizontal_alignment = 1
+
+[node name="ThanksBody" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/ThanksCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.953, 0.914, 0.824, 0.96)
+theme_override_font_sizes/font_size = 21
+text = ""
+autowrap_mode = 3
+
+[node name="FinalCard" type="PanelContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/FinalCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="FinalHeader" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/FinalCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "FINAL MESSAGE"
+horizontal_alignment = 1
+
+[node name="FinalBody" type="Label" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox/FinalCard/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.953, 0.914, 0.824, 1)
+theme_override_font_sizes/font_size = 23
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="BottomSpacer" type="Control" parent="Margin/MainPanel/RootVBox/CreditsScroll/ContentMargin/ContentVBox"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+mouse_filter = 2

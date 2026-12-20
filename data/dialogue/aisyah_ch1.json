@@ -1,0 +1,762 @@
+{
+	"id": "aisyah_ch1",
+	"title": "Chapter 1 — A Little Closer",
+	"route": "aisyah",
+	"next_chapter": "aisyah_ch2",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "aisyah",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": {
+				"clear": true
+			},
+			"overline": "AISYAH ROUTE — THE MEANING OF TIME",
+			"title": "AISYAH — The Childhood Dream",
+			"subtitle": "Chapter 1 — A Little Closer",
+			"duration": 3.2
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_morning",
+			"bgm": "campus_day",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "The Monday after the Mid-Semester Campus Evening arrives with the kind of crisp Melaka sunlight that tricks you into thinking the humidity might behave today. Spoiler: by nine in the morning, the paved walkway past the main archway is already shimmering."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "ch6_evening_aisyah"
+			},
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Still, I find myself walking a little lighter than usual. Every time my eyes catch the wooden boardwalk curving around the university lake in the distance, I remember the warmth of a paper cup of tea and the quiet ease of walking beside Aisyah under the lanterns."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"forbid_flag": "ch6_evening_aisyah"
+			},
+			"speaker": "narrator",
+			"text": "The festival banners are already coming down along the main courtyard, leaving Universiti Seri Angkasa back in its familiar weekday rhythm. Yet somehow, the second half of the semester feels different from the day I first dragged my suitcase through those gates."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "daniel",
+					"expression": "happy",
+					"anim": "slide_in"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Hold everything, stop the press. Look at your watch, {player_name}. It is eleven-fifty-eight, and you are already packing your charger like the lab is on fire."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "annoyed"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Dr. Nadia finished the lecture three minutes early, Daniel. Packing up after class ends is called basic human behaviour."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Normally you sit here for fifteen extra minutes debating whether nasi campur is worth walking down two flights of stairs. Today you're practically sprinting toward the Central Library. Don't tell me—window seat, third table from the left, working power socket?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "embarrassed"
+				}
+			},
+			"speaker": "aiman",
+			"text": "The air-conditioning there is actually calibrated properly. Unlike Lab 2, which alternates between Antarctica and a car parked at Dataran Pahlawan."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "daniel",
+					"expression": "happy"
+				}
+			},
+			"speaker": "daniel",
+			"text": "Uh-huh. Sure, bro. Tell Aisyah I said hi—and if she brought pandan cookies again, remember who carried your laundry basket up the stairs on Day One."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "You didn't carry it. You watched me carry it while giving motivational commentary. See you at dorm later."
+		},
+		{
+			"type": "line",
+			"bg": "library_afternoon",
+			"bgm": "aisyah",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "neutral",
+					"anim": "fade_in"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "When I push open the heavy glass doors of the Central Library, the cool hush of paper and quiet keyboards wraps around me immediately. Sure enough, by the tall sunlit windows overlooking the rain trees, Aisyah is already seated—two thick medical textbooks stacked neatly beside an empty chair."
+		},
+		{
+			"type": "line",
+			"cg": "cg_aisyah_01_library",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Afternoon, {player_name}! You're right on time—I just finished laying out my notes before the lunchtime rush stole all the good outlets."
+		},
+		{
+			"type": "line",
+			"condition": {
+				"require_flag": "prologue_shared_table_aisyah"
+			},
+			"speaker": "aisyah",
+			"text": "Funny to think this exact table started with me accidentally stealing your spot on Orientation Day. Look how official our territory has become now."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "At this point the librarians probably think we pay rent for this corner. What's on the torture menu for Medicine today?"
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Cardiovascular pharmacology and autonomic receptors. Basically, fifty drug names that all end in '-olol' or '-pril', and if you mix up two vowels you accidentally describe a completely different mechanism."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Sounds suspiciously like debugging C++ pointers at two in the morning. One missing asterisk and suddenly your memory belongs to the void."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Haha! At least when your code crashes, you don't have to explain to a mock patient why you prescribed a blood pressure tablet for a mild cough. Wait—let me see what you're working on."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She leans slightly across the warm oak table, peering at the neat grid of colored graphs and terminal logs on my laptop screen. Afternoon sunlight catches the soft edge of her cardigan sleeve as she tilts her head in genuine curiosity."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Graph shortest-path algorithms? So if I gave you every shortcut between the Faculty of Medicine, the cafeteria, and the bus stop—avoiding the uncovered parts when it rains—your programme could calculate the driest route?"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Technically yes, though we'd need to add a penalty weight for getting trapped behind slow tour groups outside the main foyer."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Oh, definitely add a double penalty for the cafeteria queue at twelve-thirty. Even Dijkstra himself would just surrender and walk to the convenience store for a tuna bun."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I can't help laughing under my breath—earning a polite shush from an older student two tables away, which immediately makes Aisyah cover her mouth with both hands, her shoulders shaking with silent laughter."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For the next hour, we fall into an easy, unforced rhythm. She flips quietly through handwritten pastel flashcards while I trace edge weights on scratch paper. Now and then she pushes a sticky note across the wood with a terrible medical pun written in neat cursive, waiting to see how long I can keep a straight face."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Hey, {player_name}... can I ask something slightly honest? Before you started sitting here with me, did you prefer studying completely alone?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Usually, yeah. Most study groups turn into forty minutes of deciding what to order on GrabFood and ten minutes of panicking."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "shy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "I just wanted to make sure I wasn't disrupting your focus by always grabbing this table with you. I know Computer Science labs can get really intense."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_ch1_study_pace",
+			"prompt": "Aisyah looks at you warmly, waiting for an honest answer.",
+			"choices": [
+				{
+					"id": "honest_comfort",
+					"text": "\"Honestly? Studying across from you is the calmest part of my week. I look forward to it.\"",
+					"affection": {
+						"aisyah": 3
+					},
+					"set_flags": {
+						"aisyah_ch1_honest_trust": true
+					},
+					"jump_label": "ch1_resp_honest"
+				},
+				{
+					"id": "playful_tease",
+					"text": "\"Your terrible medical puns are statistically improving my debugging accuracy, so I can't afford to quit now.\"",
+					"affection": {
+						"aisyah": 2
+					},
+					"set_flags": {
+						"aisyah_ch1_playful_bond": true
+					},
+					"jump_label": "ch1_resp_playful"
+				},
+				{
+					"id": "practical_answer",
+					"text": "\"We both get more done here than in our dorms. It's a solid system—let's keep it going.\"",
+					"affection": {
+						"aisyah": 1
+					},
+					"set_flags": {
+						"aisyah_ch1_practical": true
+					},
+					"jump_label": "ch1_resp_practical"
+				}
+			]
+		},
+		{
+			"label": "ch1_resp_honest",
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "shy"
+				}
+			},
+			"speaker": "narrator",
+			"text": "A soft blush rises faintly along Aisyah's cheeks. She taps the edge of her pen against her notebook once, twice, then meets my eyes with a gentle steadiness."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Thank you for saying that so plainly, {player_name}. People in university are always rushing to the next deadline—it's rare to find someone who makes simply sitting in the same room feel peaceful."
+		},
+		{
+			"type": "jump",
+			"target": "ch1_mid_break"
+		},
+		{
+			"label": "ch1_resp_playful",
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Hey! 'Never trust an atom, they make up everything' is a classic—okay fine, that one was chemistry, not medicine. Give me five minutes and I'll find a better anatomy joke!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Please finish your cardiology chapter first. My survival instincts are begging."
+		},
+		{
+			"type": "jump",
+			"target": "ch1_mid_break"
+		},
+		{
+			"label": "ch1_resp_practical",
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Haha, spoken like a true Computer Science student. 'A solid system.' Alright then—I promise to keep our library uptime at ninety-nine point nine percent."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Now you're stealing my vocabulary. That's copyright infringement."
+		},
+		{
+			"label": "ch1_mid_break",
+			"type": "line",
+			"bg": "cafeteria_afternoon",
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Around three o'clock, our eyes start glazing over from diagrams and textbooks, so we step down to the Student Cafeteria for a short break. The lunchtime crowd has thinned into a low afternoon hum—ceiling fans turning lazily while the makcik at the drink stall pours two glasses of teh o ais limau."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Ooh, she put extra calamansi today! Try yours—it's the only thing that actually wakes my brain up at three in the afternoon."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Sharp enough to reboot a frozen laptop. Wait—didn't you say you have a lab demonstration at five? We've still got an hour and a half."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Actually, my clinical skills tutor just messaged our group—the five o'clock demo was moved to Thursday morning. So my afternoon suddenly opened up."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_opt_extra_library",
+			"prompt": "Both of you have an unexpected free hour before evening.",
+			"choices": [
+				{
+					"id": "stay_extra_library",
+					"text": "[Optional Scene] Head back upstairs to the quiet wing and quiz each other—and ask what inspired her to study Medicine.",
+					"affection": {
+						"aisyah": 2
+					},
+					"set_flags": {
+						"aisyah_flag_extra_library": true
+					},
+					"jump_label": "ch1_opt_library_start"
+				},
+				{
+					"id": "walk_campus_early",
+					"text": "Take a relaxed stroll past the main courtyard before the evening clouds roll in.",
+					"affection": {
+						"aisyah": 1
+					},
+					"jump_label": "ch1_evening_walk"
+				}
+			]
+		},
+		{
+			"label": "ch1_opt_library_start",
+			"type": "line",
+			"bg": "library_evening",
+			"bgm": "aisyah",
+			"bgm_fade": 1.2,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "We return to our window table just as the afternoon sun begins tipping toward warm amber. With the pressure of a ticking clock gone, the library feels quieter—almost like a little glass island suspended above the campus trees."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Alright, hand over the flashcards. Give me five minutes and I'll quiz you like the strictest medical examiner in Melaka."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "You have to pronounce the drug names out loud without stuttering, though! If you mispronounce one, you owe me a curry puff tomorrow."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "confused"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Okay... 'Hydro-chloro-thia-zide.' Wait—did I survive that?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "Suspiciously accurate! A thiazide diuretic—reduces fluid load and blood pressure. Alright, try the next one, Professor {player_name}."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We go through twenty cards in a row. She gets nineteen effortlessly and laughs at herself on the twentieth, tapping her forehead with her pencil. Watching how bright and steady her focus becomes when she explains how a human heart compensates under stress, I find myself genuinely curious."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Can I ask why you chose Medicine, Aisyah? It's five brutal years of memorising half a dictionary, plus housemanship after. Most people I know pick it because their parents insist, but you actually light up when you talk about it."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Aisyah lowers her pencil and looks out the tall window for a beat, her expression softening into something older and quieter than her usual bright grin."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "When I was ten, I spent a lot of afternoons in clinic waiting rooms back in Muar. Everything smelled like disinfectant, and the fluorescent lights always hummed too loudly. Kids hate waiting rooms—everything feels enormous and cold."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "There was a junior doctor there—Dr. Salma—who never spoke over my head to the adults like I wasn't in the chair. She always drew little diagrams on prescription scraps to explain what a heartbeat sounded like, and she kept lemon sweets in her coat pocket."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "I remember thinking: medicine isn't only about fixing bodies. Sometimes it's about making someone feel less frightened for twenty minutes. That felt like the kindest job in the world."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "aiman",
+			"text": "You're already pretty good at that part, you know. Making people feel less overwhelmed just by being around."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "shy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "You say things like that so casually, {player_name}... it's completely unfair when I'm supposed to be studying."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She tucks the flashcards neatly back into her pencil pouch, though a faint pause lingers at the corner of my mind—why had a ten-year-old spent so many afternoons in clinic waiting rooms? Before I can decide whether it's polite to ask, she stands up with a bright stretch."
+		},
+		{
+			"label": "ch1_evening_walk",
+			"type": "line",
+			"bg": "main_academic_building_evening",
+			"bgm": "main_menu",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "neutral"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "smiling"
+				}
+			},
+			"speaker": "narrator",
+			"text": "By the time we step out of the library, the sky above Universiti Seri Angkasa has melted into ribbons of apricot and violet. Swallows dart over the covered walkways, and the evening breeze carries the faint earthy scent of rain building somewhere over the Melaka hills."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Look at the clouds turning gold above the old wing. My favourite part of living on campus is this exact twenty-minute window before sunset—when the heat finally gives up."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Are you heading back to the female dorms or taking the shuttle out to your rental house?"
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Back to the hostel block—I only stay at my aunt's place in town on some weekends. Oh, wait! That reminds me..."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "There's a small community café near town whose owner lets culinary and club students rent the back baking counter on Saturday mornings. I'm testing a new pandan-and-gula-melaka cookie recipe this weekend. Would you... maybe want to come help?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "surprised"
+				}
+			},
+			"speaker": "aiman",
+			"text": "Me? Aisyah, my peak culinary achievement so far is not burning Maggi goreng."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": {
+					"id": "aisyah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "That's already higher than half the first-years in Block B! Come on—I promise to handle the oven temperatures if you handle taste-testing and keeping me company."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_ch1_walk_home",
+			"prompt": "The pathway splits between Block B and Aisyah's hostel wing.",
+			"choices": [
+				{
+					"id": "walk_all_the_way",
+					"text": "\"Deal—Saturday morning it is. Let me walk you all the way to your hostel gate first; it's getting dark.\"",
+					"affection": {
+						"aisyah": 2
+					},
+					"set_flags": {
+						"aisyah_ch1_walked_gate": true
+					},
+					"jump_label": "ch1_end_walk"
+				},
+				{
+					"id": "accept_with_joke",
+					"text": "\"Deal, on condition you don't laugh if my cookies come out looking like syntax errors. See you Saturday!\"",
+					"affection": {
+						"aisyah": 1
+					},
+					"jump_label": "ch1_end_joke"
+				}
+			]
+		},
+		{
+			"label": "ch1_end_walk",
+			"type": "line",
+			"bg": "dormitory_exterior_evening",
+			"transition": "fade",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "happy"
+				}
+			},
+			"speaker": "narrator",
+			"text": "We take the longer shaded path past the hibiscus hedges to the entrance of her hostel wing. Neither of us rushes. The streetlights flicker on one by one along the tiled roof eaves, casting warm pools of amber across the concrete."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Thank you for walking me back, {player_name}. And thank you for today—really. Goodnight!"
+		},
+		{
+			"type": "jump",
+			"target": "ch1_close"
+		},
+		{
+			"label": "ch1_end_joke",
+			"type": "line",
+			"characters": {
+				"left": {
+					"id": "aiman",
+					"expression": "smiling"
+				},
+				"right": {
+					"id": "aisyah",
+					"expression": "laughing"
+				}
+			},
+			"speaker": "aisyah",
+			"text": "I promise I will only laugh gently! Rest well tonight, {player_name}—don't stay up debugging until three again!"
+		},
+		{
+			"label": "ch1_close",
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": {
+					"id": "aiman",
+					"expression": "smiling",
+					"anim": "fade_in"
+				}
+			},
+			"speaker": "narrator",
+			"text": "Back in Room 304, I set my backpack by my desk and notice a single yellow sticky note still clinging to the corner of my laptop lid—left there before we packed up."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "In Aisyah's neat, rounded handwriting, next to a tiny hand-drawn smiley face, it reads: 'Don't forget to drink water while coding! — Saturday 9:30 a.m. :)'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I stick the little yellow square carefully onto the corner of my desk lamp. For the first time since transferring to Melaka, I find myself genuinely counting down the days until the weekend."
+		}
+	]
+}

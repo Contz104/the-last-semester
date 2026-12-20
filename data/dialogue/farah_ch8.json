@@ -1,0 +1,144 @@
+{
+	"id": "farah_ch8",
+	"title": "Chapter 8 — The Last Photograph",
+	"route": "farah",
+	"next_chapter": "farah_epilogue",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "FARAH ROUTE — FINALE",
+			"title": "Chapter 8 — The Last Photograph",
+			"subtitle": "Noon in the Rain & A Quiet Viewfinder",
+			"duration": 3.2
+		},
+		{
+			"type": "line",
+			"bg": "student_activity_centre",
+			"bgm": "tragedy",
+			"bgm_fade": 2.0,
+			"ambient": "rain",
+			"ambient_fade": 1.8,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Saturday morning breaks under a sudden, relentless monsoon downpour. By twelve-fifteen, rain sheets across the glass doors of the Student Activity Centre while I wait beside the steps with two folding umbrellas."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Her last text came at 10:42 a.m.: 'Prints look AMAZING!! Leaving Melaka town now—traffic is super wet so might be fifteen mins late, save my coconut shake!!' Twelve-thirty passes. Twelve-forty-five. My calls ring out into silence."
+		},
+		{
+			"type": "line",
+			"bg": "university_entrance_rain",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" },
+				"right": { "id": "mira", "expression": "worried", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "At one o'clock, Mira hurries down the covered walkway toward me—her face completely drained of colour, her hands trembling so badly she can barely hold her phone."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" }
+			},
+			"speaker": "aiman",
+			"text": "Mira—what happened?! Did Farah call you?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "mira", "expression": "sad" }
+			},
+			"speaker": "mira",
+			"text": "{player_name}... it was Farah's older sister. On the coastal highway coming back from the print shop in the heavy rain... a commercial lorry lost traction on the slick road and hit the commuter car Farah was riding in."
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "Emergency services reached them right away and took her to Hospital Melaka... {player_name}, her sister just called back from the hospital. Farah—she didn't survive."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" }
+			},
+			"speaker": "narrator",
+			"text": "The drumming of the Melaka rain vanishes into a hollow, ringing silence. I stare at my phone screen—at the exclamation marks still glowing brightly in her 10:42 message—unable to make sense of a world where someone that full of light can be gone in the span of a single rainy drive."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "There was no warning. No countdown. Not even two seconds."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_communication",
+			"bgm": "tragedy",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "sad", "anim": "fade_in" },
+				"right": { "id": "mira", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Five days later, after the quiet funeral prayers and after the whole Faculty of Communication fell unbearably still, Farah's parents visit campus to pack her studio locker. Before leaving, her father hands Mira and me a small padded canvas pouch—her retro silver-and-black mirrorless camera, safely cushioned inside her backpack during the storm, its scratched lens cap still clicked snugly in place."
+		},
+		{
+			"type": "line",
+			"speaker": "mira",
+			"text": "Her parents said she talked about you every single week on the phone, {player_name}. They wanted you to keep her camera—and they asked if we'd still help hang 'Melaka After Five' once we're ready. The print shop still has all her exhibition files backed up."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "exit": "fade_out" }
+			},
+			"speaker": "narrator",
+			"text": "Mira squeezes my shoulder gently and steps outside to give me a quiet minute alone in the sunlit lounge. Sitting on the beanbag where she first spread her contact sheets, I lift the familiar worn camera from its pouch and flick the power switch."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The little LCD screen brightens softly in my hands. Loaded directly from her 'SEMESTER — KEEP' memory card is the very last image she ever captured—yesterday's golden-hour self-timer frame beside the university lake."
+		},
+		{
+			"type": "line",
+			"cg": "cg_farah_06_last_photo",
+			"speaker": "narrator",
+			"text": "Amber sunset spills across the water behind us. Both of us are smiling completely unguarded into the lens."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "farah_vow_i_love_you" },
+			"speaker": "narrator",
+			"text": "I can still see the faint, radiant blush on her cheeks from the whisper I timed two seconds before the shutter clicked—and I thank God with every broken piece of my heart that I didn't wait for tomorrow to tell her I loved her."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "farah_vow_stay_present" },
+			"speaker": "narrator",
+			"text": "Neither of us was looking at a clock or worrying about next week—just completely present in one bright golden afternoon. She was right all along: you never know which ordinary day will become the one you treasure forever."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"bgm": "none",
+			"bgm_fade": 2.4,
+			"speaker": "narrator",
+			"text": "I lower my head over the cool silver camera body, letting the tears fall silently onto the worn leather strap. The shutter clicked once—and somehow, that single golden afternoon now has to last forever."
+		}
+	]
+}

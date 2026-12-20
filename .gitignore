@@ -1,0 +1,37 @@
+# Godot 4 cache & temporary files
+.godot/
+.nomedia
+*.tmp
+*.bak
+*~
+
+# Exported builds & release packages (large binaries belong on Releases / itch.io)
+exports/
+release/
+
+# Local export credentials & signing keys
+export_credentials.cfg
+*.keystore
+*.jks
+*.p12
+
+# Compiled / platform artifacts
+android/
+*.apk
+*.aab
+*.exe
+*.pck
+*.zip
+
+# Godot mono / C# (unused, included for safety)
+.mono/
+data_*/
+mono_crash.*.json
+
+# System & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+__pycache__/
+*.pyc

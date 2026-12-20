@@ -1,0 +1,419 @@
+{
+	"id": "nadia_ch1",
+	"title": "Chapter 1 — An Unwanted Teammate",
+	"route": "nadia",
+	"next_chapter": "nadia_ch2",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "nadia",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "NADIA ROUTE — THE THINGS WE CANNOT CONTROL",
+			"title": "NADIA — The Impossible Rival",
+			"subtitle": "Chapter 1 — An Unwanted Teammate",
+			"duration": 3.2
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"bgm": "campus_day",
+			"bgm_fade": 1.6,
+			"ambient": "none",
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"center": { "id": "dr_nadia_rahman", "expression": "smiling", "anim": "fade_in" },
+				"right": { "id": "daniel", "expression": "neutral", "anim": "slide_in" }
+			},
+			"speaker": "narrator",
+			"text": "Monday morning inside Lab 3 of the Faculty of Computing hums with the steady whirr of forty workstation fans and the quiet click of mechanical keyboards. Outside the glass windows, tropical palms sway beneath a cloudless Melaka sky."
+		},
+		{
+			"type": "line",
+			"speaker": "dr_nadia_rahman",
+			"text": "Before I dismiss today's seminar, one important announcement. Universiti Seri Angkasa has been invited to send a two-person software engineering team to the National Systems Challenge next month—building a real-time public transit and campus accessibility optimizer."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "surprised" }
+			},
+			"speaker": "daniel",
+			"text": "Whoa—the National Systems Challenge? That's the one with the big Kuala Lumpur tech showcase and the scholarship grant! Wait, only two people per university?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "dr_nadia_rahman", "expression": "smiling" }
+			},
+			"speaker": "dr_nadia_rahman",
+			"text": "Correct. Based on mid-semester lab benchmarks and your Systems & Algorithms submission, the faculty committee has nominated Nadia... and {player_name}."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" },
+				"center": { "exit": "fade_out" },
+				"right": { "id": "nadia", "expression": "surprised", "anim": "slide_in" }
+			},
+			"speaker": "nadia",
+			"text": "Excuse me—Dr. Nadia Rahman, with full respect, I'm honoured by the nomination. Really. Just to confirm... you want me sharing root commit access with the guy who names temporary variables 'temp_thing_final_2'?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "annoyed" }
+			},
+			"speaker": "aiman",
+			"text": "That was ONE prototype script at two in the morning, Nadia. And for the record, 'temp_thing_final_2' outperformed your first draft by twelve milliseconds."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "ch6_evening_nadia" },
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "narrator",
+			"text": "For half a second, her sharp composure flickers—probably remembering that barely forty-eight hours ago by the lakeside pavilion she admitted she didn't forget people who showed up. Then her competitive smirk snaps right back into place."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "confident" }
+			},
+			"speaker": "nadia",
+			"text": "Twelve milliseconds on an unseeded dataset! Fine. If the faculty insists on pairing us, we do this properly—zero spaghetti code, strict unit tests, and we claim Workstation 14 in the back corner after lunch."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Look at that—already delegating desk assignments. Don't worry, I'll bring my own linter."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_computing",
+			"bgm": "nadia",
+			"bgm_fade": 1.6,
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "nadia", "expression": "serious", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "By two in the afternoon, the lab has cleared out except for the back corner. Sunlight slants across the whiteboard behind Workstation 14, already covered in Nadia's crisp blue-ink architecture diagrams—boxes, queues, and latency budgets neatly aligned to the millimetre."
+		},
+		{
+			"type": "line",
+			"cg": "cg_nadia_01_lab",
+			"speaker": "nadia",
+			"text": "I created the repository: 'project-angkasa.' Here's the core layout—route ingestion, live shuttle delay prediction, and the main dispatch module I'm calling 'scheduler_core.' Every line has to survive ten thousand concurrent campus and Melaka bus queries without dropping a frame."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Clean layout. One question—why are you storing the silver USB drive right next to the monitor like it's a launch key?"
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Habit. My personal archive—'N-01.' Campus Wi-Fi dies every time a Melaka thunderstorm sneezes, and I don't trust cloud sync alone when a deadline's on the line. Backups are control."
+		},
+		{
+			"type": "line",
+			"condition": { "require_flag": "ch2b_hybrid_design" },
+			"speaker": "nadia",
+			"text": "And before you start lecturing me about over-engineering—yes, I already put your hybrid hash-plus-balanced-tree bucket idea into the dispatch index. Don't let it go to your head."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Too late, I'm framing that compliment. Now let me look at your concurrency lock on line 84—if two campus shuttles update simultaneously during peak rain hours, your queue blocks the whole reader thread."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Wait—no, the mutex only wraps the state swap... oh. Oh, you're right, if the upstream telemetry stalls inside that block, the entire read buffer freezes. How did you catch that in thirty seconds?!"
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Spent six painful hours debugging the exact same deadlock last year. Consider it transfer-student trauma paying dividends."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"right": { "id": "nadia", "expression": "annoyed" }
+			},
+			"speaker": "narrator",
+			"text": "Nadia taps the dry-erase marker twice against her palm, glaring at the diagram for three full seconds before sighing and erasing the offending arrow. Even annoyed, she can't hide the tiny spark of respect in her eyes."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "confident" }
+			},
+			"speaker": "nadia",
+			"text": "Fine. One point to you. Still, we need a clear workflow before we start writing production modules—I'm used to calling every architectural shot myself, and I'm not great at compromising when I think I'm right. How are we running this team?"
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_ch1_lead_style",
+			"prompt": "Nadia crosses her arms, testing whether you'll back down or meet her head-on.",
+			"choices": [
+				{
+					"id": "equal_rivals",
+					"text": "\"Strict code reviews both ways—you challenge my shortcuts, I challenge your perfectionism. Best benchmark wins.\"",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_ch1_equal_rivals": true },
+					"jump_label": "ch1_style_rivals"
+				},
+				{
+					"id": "trust_partnership",
+					"text": "\"We split ownership cleanly and actually trust each other's modules. You don't have to carry the whole scoreboard alone.\"",
+					"affection": { "nadia": 3 },
+					"set_flags": { "nadia_ch1_trust_partner": true },
+					"jump_label": "ch1_style_partner"
+				},
+				{
+					"id": "let_her_lead",
+					"text": "\"You're top of the cohort anyway—just write the full spec and assign me the smaller helper tickets.\"",
+					"affection": { "nadia": -2 },
+					"set_flags": { "nadia_ch1_deferred": true },
+					"jump_label": "ch1_style_defer"
+				}
+			]
+		},
+		{
+			"label": "ch1_style_rivals",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "Now THAT I can respect. Best benchmark wins—no bruised egos, no sugar-coating. Fair warning, {player_name}: I don't lose benchmarks easily."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Good. Winning wouldn't be fun if you went easy on me."
+		},
+		{
+			"type": "jump",
+			"target": "ch1_mid_break"
+		},
+		{
+			"label": "ch1_style_partner",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "She blinks once, caught faintly off guard by the lack of sarcasm in my voice, then glances back at the monitor to hide the brief softening around her eyes."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "nadia",
+			"text": "...Look at you sounding weirdly mature. Fine—you take the telemetry ingestion layer, I'll own scheduler_core, and we review interfaces together every evening. Don't make me regret trusting your tests."
+		},
+		{
+			"type": "jump",
+			"target": "ch1_mid_break"
+		},
+		{
+			"label": "ch1_style_defer",
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "angry" }
+			},
+			"speaker": "nadia",
+			"text": "No. Absolutely not. If I wanted a quiet yes-man waiting around for tiny tickets, I'd have told Dr. Nadia Rahman to let me enter solo."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "confused" }
+			},
+			"speaker": "aiman",
+			"text": "Easy—I was trying to keep us from clashing over every line."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "serious" }
+			},
+			"speaker": "nadia",
+			"text": "Clashing is the whole point of having a partner who actually thinks! You caught a concurrency bug in thirty seconds—stop pretending you're just here to hold my coffee. Pull your weight properly, {player_name}."
+		},
+		{
+			"label": "ch1_mid_break",
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We spend the next two hours building the base scaffolding—trading terse comments, refuting each other's data structures, and somehow producing cleaner code than either of us wrote alone. Around five o'clock, Nadia's stomach lets out a distinct, traitorous rumble right as the lab goes quiet."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "nadia",
+			"text": "...That was the workstation power supply humming. Don't say a word."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Sure. Very hungry power supply. Did you skip lunch again?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "annoyed" }
+			},
+			"speaker": "nadia",
+			"text": "I had a black coffee and half a cream bun at ten! That counts as a meal during competition month."
+		},
+		{
+			"type": "choice",
+			"choice_id": "nadia_opt_cafeteria_banter",
+			"prompt": "Nadia is stubbornly trying to keep typing despite clearly running on fumes.",
+			"choices": [
+				{
+					"id": "drag_to_cafeteria",
+					"text": "[Optional Scene] Drag her downstairs to the Student Cafeteria for proper food before Daniel and Hakim clean out the nasi goreng stall.",
+					"affection": { "nadia": 2 },
+					"set_flags": { "nadia_flag_cafeteria_banter": true },
+					"jump_label": "ch1_opt_cafe"
+				},
+				{
+					"id": "grab_quick_snacks",
+					"text": "Grab quick sandwiches from the campus convenience store and wrap up early for the evening.",
+					"affection": { "nadia": 1 },
+					"jump_label": "ch1_evening_close"
+				}
+			]
+		},
+		{
+			"label": "ch1_opt_cafe",
+			"type": "line",
+			"bg": "cafeteria_afternoon",
+			"bgm": "campus_day",
+			"bgm_fade": 1.4,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" },
+				"center": { "id": "daniel", "expression": "happy", "anim": "slide_in" },
+				"right": { "id": "nadia", "expression": "annoyed" }
+			},
+			"speaker": "narrator",
+			"text": "Ten minutes later, two steaming plates of nasi goreng kampung and iced teh o limau sit on a cafeteria table while Daniel practically chokes on his keropok lekor watching Nadia walk in beside me without a laptop open."
+		},
+		{
+			"type": "line",
+			"speaker": "daniel",
+			"text": "Whoa—alert the campus newspaper! {player_name} actually pried Nadia away from Lab 3 before sunset! Wait—did you guys finish the competition spec already, or did you finally call a truce?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "hakim", "expression": "smiling", "anim": "fade_in" }
+			},
+			"speaker": "hakim",
+			"text": "Haha, leave them alone, Daniel! Honestly, seeing you two teamed up for the National Systems Challenge makes total sense—remember how you saved that Systems & Algorithms demo at 11:57 p.m.?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "confident" }
+			},
+			"speaker": "nadia",
+			"text": "Only because {player_name} stopped panicking long enough to trace the memory leak properly—unlike certain roommates who spent twenty minutes chanting at the upload progress bar."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "id": "daniel", "expression": "surprised" }
+			},
+			"speaker": "daniel",
+			"text": "Hey! Moral support is an essential software engineering discipline! Besides—wait a second, did Nadia just compliment {player_name}'s debugging in public?!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "embarrassed" }
+			},
+			"speaker": "nadia",
+			"text": "I stated an objective historical fact! Eat your keropok before I revoke your beta-tester privileges."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"center": { "exit": "fade_out" },
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Daniel and Hakim head back toward the sports complex laughing, leaving the two of us finishing our plates beneath the whirring ceiling fans. For the first time all afternoon, the tight line between Nadia's brows completely smooths out."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "...Okay, fine. Hot food actually does beat half a cream bun. Don't expect me to admit you were right twice in one day, though."
+		},
+		{
+			"label": "ch1_evening_close",
+			"type": "line",
+			"bg": "main_academic_building_evening",
+			"bgm": "nadia",
+			"bgm_fade": 1.6,
+			"ambient": "campus",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "nadia", "expression": "smiling" }
+			},
+			"speaker": "narrator",
+			"text": "Warm golden sunset stretches across the tiled walkway outside the Main Academic Building as we walk out together. Nadia checks her wristwatch—a sleek, practical stainless-steel piece—and glances sideways at me."
+		},
+		{
+			"type": "line",
+			"speaker": "nadia",
+			"text": "Same corner tomorrow evening after our four o'clock lecture? I want to benchmark the live routing engine before Dr. Nadia Rahman asks for our first progress check."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "I'll be there. Just promise you'll actually eat lunch before showing up."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "nadia", "expression": "confident" }
+			},
+			"speaker": "nadia",
+			"text": "No promises—I'm a Computer Science major, not a nutritionist. Goodnight, {player_name}."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She heads toward the hostel block with brisk, determined strides. Watching her go, I realize the sharp-tongued rival I met on Day One is starting to feel less like an obstacle—and far more like someone I genuinely want to keep up with."
+		}
+	]
+}

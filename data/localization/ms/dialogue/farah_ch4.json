@@ -1,0 +1,84 @@
+{
+	"title": "Bab 4 — Versi Tanpa Suntingan",
+	"entries": {
+		"0": {
+			"overline": "LALUAN FARAH — KENANGAN YANG KEKAL",
+			"title": "Bab 4 — Versi Tanpa Suntingan",
+			"subtitle": "Kritikan Tetamu, Tangga Sunyi & Menanggalkan Topeng"
+		},
+		"1": {
+			"text": "Petang Selasa tiba dengan sesi pra-semakan portfolio Mass Comm di Auditorium Universiti. Seorang pengarah agensi komersial jemputan dari Kuala Lumpur menyelak laju fail cetakan 'Melaka After Five' milik Farah — tak sampai sembilan puluh saat pun sebelum dia menutup kulit fail dengan ketukan sopan yang terasa merendahkan."
+		},
+		"2": {
+			"text": "'Warna yang menawan, sangat ikhlas,' katanya lancar di mikrofon. 'Projek hobi yang comel untuk blog peribadi. Tapi kalau awak nak kerja agensi komersial lepas habis belajar, tinggalkan gerai kuih penuh nostalgia ni dan rakam penjenamaan mewah atau kempen korporat.'"
+		},
+		"3": {
+			"text": "Haha, baiklah! Nampaknya makcik pisang goreng saya takkan dapat sponsor jam tangan mewah dalam masa terdekat — terima kasih atas teguran, Encik!"
+		},
+		"4": {
+			"text": "Beberapa orang pelajar ketawa sopan melihat jawapan pantasnya. Tapi sebaik saja sesi tamat, Farah menyelinap keluar senyap-senyap ikut pintu sisi sambil memeluk failnya erat ke dada tanpa menunggu sesiapa. Mira menarik lengan bajuku dan mengangguk kecil ke arah pintu."
+		},
+		"5": {
+			"text": "Pergilah kejar dia, {player_name}. Dia mesti ada dekat hujung tasik yang sunyi tu — situ memang tempat dia pergi setiap kali dia tak nak orang nampak mata dia merah."
+		},
+		"6": {
+			"text": "Sepuluh minit kemudian, aku jumpa dia duduk seorang diri di atas tangga kayu yang sunyi menghadap tasik universiti. Kamera mirrorless retronya terpadam di atas bangku sebelah fail cetakannya yang tertutup rapat. Buat pertama kalinya, tak ada satu pun gurauan menanti di bibirnya."
+		},
+		"7": {
+			"text": "Cahaya senja keemasan memantul redup di permukaan air yang tenang. Teringat pesan Mira, aku tak cuba ceriakan dia dengan lawak bising — aku cuma duduk diam di sisinya di atas anak tangga kayu yang masih suam, membiarkan kesunyian itu terasa selamat, bukannya menekan."
+		},
+		"8": {
+			"text": "...Awak tak gelak atau cakap saya akan buktikan dia salah macam dalam filem. Terima kasih, {player_name}."
+		},
+		"9": {
+			"text": "Kritikan macam tu malas, Farah. Dia cuma ambil sembilan puluh saat nak hukum benda yang awak curahkan sepenuh jiwa selama berbulan-bulan. Awak memang berhak rasa marah."
+		},
+		"10": {
+			"text": "Yang paling pedih bukan sebab dia cakap macam tu — tapi sebab suara dia kedengaran sebiji macam suara yang dah lama ada dalam kepala saya sendiri. Mak ayah asyik tanya kenapa saya tak ikut laluan PR korporat yang terjamin. Dan kadang-kadang pukul dua pagi saya sendiri tertanya... macam mana kalau menyayangi detik-detik kecil ni memang sekadar 'hobi comel' saja?"
+		},
+		"11": {
+			"text": "Awak tahu kenapa saya benci sangat suasana sunyi, {player_name}? Sebab bila semua orang ketawa, tak ada siapa yang sedih, tak ada siapa yang pergi, dan semuanya terasa cerah macam akan kekal selama-lamanya. Bila suasana bertukar senyap, saya terus teringat betapa cepatnya masa berlalu — dan saya takut sangat kalau semua yang saya buat takkan pernah cukup untuk menahannya."
+		},
+		"12": {
+			"text": "Memandangnya sekarang — tiada lagi gaya ceria macam di atas pentas, tiada lagi gurauan bertalu-talu, cuma seorang gadis dua puluh tahun yang berusaha sehabis daya melindungi keindahan yang dilihatnya dalam kehidupan seharian — sesuatu dalam dadaku berubah buat selama-lamanya."
+		},
+		"13": {
+			"text": "Ingat apa yang saya pernah cakap dekat jalan Melaka sebelum mid-term dulu? Billboard komersial orang lupa dalam tiga hari. Gambar-gambar macam yang awak tangkap — orang simpan sepanjang hayat."
+		},
+		"14": {
+			"prompt": "Farah menunduk memandang tangannya sendiri yang bertaut, membiarkan kau melihat sisi dirinya yang jujur tanpa sebarang tapisan buat pertama kali.",
+			"choices": {
+				"confess_real_farah": "Letakkan tangan kau perlahan di atas tangannya. \"Awak tak perlu berlakon sentiasa ceria depan saya, Farah. Saya jatuh hati pada diri awak yang sebenar — gurauan, keraguan, petang yang sunyi, semuanya.\"",
+				"affirm_her_vision": "\"Gambar-gambar awak dah ubah cara saya tengok seluruh kampus ni — dan berada di sisi awak adalah bahagian terbaik setiap hari saya di sini. Saya jatuh hati pada awak, Farah.\"",
+				"suggest_playing_safe": "\"Mungkin pengkritik tu ada sudut praktikal juga — awak boleh buat iklan komersial untuk cari makan dan teruskan 'Melaka After Five' masa hujung minggu saja.\""
+			}
+		},
+		"15": {
+			"text": "Nafasnya tertahan perlahan sebaik jari-jariku menyentuh lembut tangannya. Setitis air mata jatuh sunyi di pipinya — kali ini bukan kerana terluka, tetapi rasa lega yang tiba-tiba melimpah."
+		},
+		"16": {
+			"text": "...Kejap, {player_name} — janganlah buat pengakuan macam tu tanpa amaran dua saat! Hati saya belum sempat fokus lagi! ...Saya pun dah jatuh hati dekat awak, tahu tak. Sejak awak berhenti buat muka menyampah setiap kali saya halakan kamera ke arah awak."
+		},
+		"18": {
+			"text": "Mata Farah bersinar dalam senja keemasan. Dia mengesot seinci lebih rapat di atas tangga kayu lalu menyandarkan kepalanya lembut ke bahuku, menautkan jari-jarinya erat dengan jariku."
+		},
+		"19": {
+			"text": "Awak betul-betul percaya dengan apa yang saya nak rakam — dan awak suka saya walaupun bila saya senyap dan serabut macam ni? ...Saya suka sangat dekat awak, {player_name}. Lebih banyak daripada apa yang mana-mana gambar mampu muatkan dalam satu shot."
+		},
+		"21": {
+			"text": "...Betullah tu. Praktikal. Sebiji macam apa yang mak ayah saya cakap. Agaknya saya cuma berharap ada sekurang-kurangnya seorang yang tak terus kecilkan impian saya jadi hobi hujung minggu saja."
+		},
+		"22": {
+			"text": "Kejap — saya salah susun ayat tadi, Farah. Saya langsung tak anggap karya awak sekadar hobi. Maafkan saya — saya terlalu ambil berat tentang awak sampai tak patut bunyi macam pengkritik tadi."
+		},
+		"23": {
+			"text": "Dia meneliti wajahku untuk beberapa saat yang panjang, melihat rasa bersalah yang jujur di mataku, lalu melepaskan keluhan perlahan sebelum tetap meletakkan tangannya ringan di atas tanganku."
+		},
+		"24": {
+			"text": "...Okey. Maaf diterima — cuma jangan sekali-kali suruh saya mengalah dengan 'Melaka After Five' lagi, boleh? Sebab sokongan awak sekarang terlalu bermakna untuk saya."
+		},
+		"25": {
+			"text": "Tatkala bintang-bintang pertama muncul di atas pepohon kampus yang gelap, Farah mencapai kamera retronya semula — kali ini bukan untuk menyorok di sebaliknya, cuma menyangkutnya selesa di sisi sambil menggenggam tanganku sepanjang perjalanan pulang menyusuri laluan kayu bertanglung."
+		}
+	}
+}

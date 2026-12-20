@@ -1,0 +1,110 @@
+{
+	"id": "demo_dialogue",
+	"title": "Phase 3 Tech Demo — Dormitory Arrival",
+	"route": "prologue",
+	"next_chapter": "",
+	"entries": [
+		{
+			"type": "line",
+			"bg": "dorm_corridor_afternoon",
+			"bgm": "main_menu",
+			"characters": { "clear": true },
+			"speaker": "narrator",
+			"text": "The afternoon humidity of Melaka clings to the third-floor corridor of Universiti Seri Angkasa's student dormitory as a ceiling fan spins lazily overhead."
+		},
+		{
+			"type": "line",
+			"sfx": "button_click",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral", "anim": "slide_in" }
+			},
+			"speaker": "aiman",
+			"text": "Room 304... Second year, new university, and a suitcase that feels like it's packed with bricks. Hopefully my roommate is the quiet type."
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_afternoon",
+			"transition": "fade",
+			"speaker": "narrator",
+			"text": "The moment the wooden door swings open, the unmistakable sound of frantic mechanical keyboard tapping echoes across the room."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "surprised" },
+				"right": { "id": "daniel", "expression": "happy", "anim": "slide_in" }
+			},
+			"speaker": "daniel",
+			"text": "Yo! You must be {player_name}—the Computer Science transfer student! Welcome to Room 304, officially the second-best dorm room in Block B!"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" },
+				"right": { "id": "daniel", "expression": "smile" }
+			},
+			"speaker": "aiman",
+			"text": "Second-best? What happened to first place?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "serious" }
+			},
+			"speaker": "daniel",
+			"text": "Room 302 has direct line-of-sight to the corridor Wi-Fi router. Here, you have to tilt your laptop fifteen degrees toward the window whenever it rains."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" },
+				"right": { "id": "daniel", "expression": "happy" }
+			},
+			"speaker": "aiman",
+			"text": "Great. A Computer Science dorm where the Wi-Fi depends on Malaysian weather forecasts. Truly living in the future."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "daniel", "expression": "smile" }
+			},
+			"speaker": "daniel",
+			"text": "Relax, bro—I'm Daniel. Once you drop your bags, I'll take you down to the cafeteria before the makcik runs out of ayam goreng berempah. Trust me, that's more urgent than orientation."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smile" },
+				"right": { "id": "daniel", "expression": "happy" }
+			},
+			"speaker": "aiman",
+			"text": "Alright, you've convinced me. Give me five minutes to unpack before you drag me across campus."
+		},
+		{
+			"type": "line",
+			"sfx": "button_hover",
+			"characters": {
+				"right": { "exit": "slide_out" }
+			},
+			"speaker": "narrator",
+			"text": "Daniel grabs his lanyard with a grin and heads out into the corridor to wait, leaving the afternoon sunlight streaming across the desk."
+		},
+		{
+			"type": "line",
+			"bgm": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "neutral" }
+			},
+			"speaker": "aiman",
+			"text": "A loud roommate, temperamental Wi-Fi, and fried chicken on a strict deadline... Looks like this semester is going to be livelier than I planned."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "exit": "fade_out" }
+			},
+			"speaker": "narrator",
+			"text": "End of Phase 3 Dialogue Engine Technical Demonstration. Returning to the Main Menu."
+		}
+	]
+}

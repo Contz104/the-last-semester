@@ -1,0 +1,78 @@
+{
+	"title": "Bab 2 — Di Antara Helaian",
+	"entries": {
+		"0": {
+			"overline": "LALUAN SOFIA — INSAN YANG TIADA SIAPA BENAR-BENAR KENALI",
+			"title": "Bab 2 — Di Antara Helaian",
+			"subtitle": "Rak Bermandikan Cahaya, Teh Kamomil & Jilidan Kulit"
+		},
+		"1": {
+			"text": "Tingkat dua Perpustakaan Pusat hening, cuma disulam dengungan halus penyaman udara dan desiran helaian buku diselak. Cahaya matahari menembusi pepohon palma di luar cermin tinggi, menyinari meja kayu oak tempat aku dan Sofia duduk bersebelahan."
+		},
+		"2": {
+			"text": "Awak betul-betul bawa novel fizikal, bukannya baca fail PDF di laptop. Saya agak kagum juga, {player_name}."
+		},
+		"3": {
+			"text": "Jangan beritahu Daniel — pada dia, apa saja yang tak ada dark mode dengan penanda sintaks semuanya teknologi zaman purba. Lagipun, membaca di depan awak buat petang ni rasa bergerak perlahan dengan cara yang menenangkan."
+		},
+		"4": {
+			"text": "Itulah rahsia buku yang baik. Selebihnya dalam semester ni meluncur laju tak sempat tarik nafas — tarikh akhir, jangkaan orang, segala kebisingan — sedangkan kertas setia menunggu sampai awak sendiri bersedia menyelak helaian seterusnya."
+		},
+		"5": {
+			"text": "Apabila jam menginjak pukul empat, kami melangkah keluar menuju sebuah kafe kecil berdinding kayu yang tenang di luar kampus. Sofia memesan seteko kecil teh kamomil panas sementara aku memilih kopi hitam ais, lalu dia meletakkan jurnal kulit coklatnya yang sudah biasa kulihat itu dengan cermat di sisi piring cawan."
+		},
+		"6": {
+			"prompt": "Sofia mengeluarkan sebuah lagi novel lusuh dari begnya lalu meletakkannya di sebelah cawan kopi kau.",
+			"choices": {
+				"trade_margins_optional": "[Adegan Pilihan] Luangkan sejam lagi tanpa tergesa-gesa, membandingkan petikan kegemaran dan bertukar catatan pensel di dalam kafe.",
+				"ask_about_journal": "Langkau sesi membaca tambahan dan terus tanya tentang jurnal kulit coklat yang selalu dibawanya ke mana-mana."
+			}
+		},
+		"7": {
+			"text": "Cahaya petang keemasan condong menyinari dinding bata kafe ketika kami saling menghulurkan dua naskhah novel yang sudah lali diselak melintasi meja kayu — membandingkan ayat yang sama-sama membuat kami terhenti, dan berbual mengapa watak yang paling pendiam sering menyimpan sesal yang paling dalam."
+		},
+		"8": {
+			"text": "Tengok catatan tepi yang awak tulis ni — 'Orang jarang melupakan kebaikan, mereka cuma terlupa mengucapkan terima kasih sebelum terlambat.' Jujurnya, {player_name}, untuk seseorang yang selalu berselindung di balik sindiran kering budak Sains Komputer, awak memerhati jauh lebih banyak daripada yang awak akui."
+		},
+		"9": {
+			"text": "Hanya pemerhati yang kenal pemerhati lain, Sofia. Berbual dengan awak tak pernah rasa macam bual kosong — semuanya rasa jujur."
+		},
+		"10": {
+			"text": "...Dah terlalu lama saya tak lalui petang setenang dan seringkas ini."
+		},
+		"11": {
+			"text": "Ketika suasana kafe semakin lengang menjelang senja, Sofia membuka penutup pen dakwatnya yang ramping lalu menulis tiga baris kemas di dalam jurnal kulit coklatnya — kemudian terhenti di pertengahan ayat, hujung jarinya berehat lembut di atas kertas krim yang terbuka."
+		},
+		"12": {
+			"text": "Awak mesti tertanya-tanya kenapa saya bawa jurnal kulit yang berat ni ke mana-mana sedangkan orang lain semua guna nota di telefon. Hakikatnya... kata-kata yang terucap mudah hilang dibawa angin, atau disalah erti. Kertas tak pernah menyampuk, tak pernah menyuruh awak tersenyum sopan, dan tak pernah cuba menyunting apa yang awak rasa."
+		},
+		"13": {
+			"text": "Barista kafe memanggil satu pesanan dari kaunter, dan Sofia menoleh seketika untuk melambai meminta tambahan air panas — membiarkan jurnal yang terbuka itu terletak tepat di antara kami di atas meja kayu."
+		},
+		"14": {
+			"prompt": "Helaian tulisan tangannya yang kemas terbuka luas hanya beberapa inci dari cawan kopi kau.",
+			"choices": {
+				"look_away_respectfully": "Alihkan pandangan ke cawan kopi dan jendela luar — hormati helaian peribadinya sepenuhnya.",
+				"peek_playfully": "Condongkan sedikit badan dengan senyuman mengusik untuk mengintai apa yang ditulisnya tentang pertemuan petang ini."
+			}
+		},
+		"15": {
+			"text": "Apabila Sofia berpaling semula, dia terus perasan aku langsung tidak menunduk ke arah mejanya. Seri lembut yang tulus melembutkan renungan mata gelapnya ketika dia menutup kulit jurnal itu perlahan-lahan lalu menyarungkan semula tali getahnya."
+		},
+		"16": {
+			"text": "Terima kasih, {player_name}. Awak tak tahu betapa jarangnya dapat duduk berdepan seseorang yang tak cuba mengumpil pintu yang tak sengaja dibiarkan terbuka. Mungkin suatu hari nanti... saya sendiri yang akan bacakan satu halaman untuk awak."
+		},
+		"18": {
+			"text": "Belum sempat aku menangkap lebih daripada sekadar satu tarikh di penjuru atas halaman, tangan Sofia pantas menutup kulit coklat itu dengan gerakan yang mengejutkan — riak wajahnya serta-merta dingin dan kembali berjaga-jaga."
+		},
+		"19": {
+			"text": "Tolong jangan buat macam tu, {player_name}. Walaupun sekadar bergurau. Jurnal ni satu-satunya ruang dalam hidup saya yang benar-benar milik saya seorang."
+		},
+		"20": {
+			"text": "Saya minta maaf, Sofia. Saya tak fikir panjang tadi — saya takkan langgar batas tu lagi."
+		},
+		"21": {
+			"text": "Kami berjalan pulang merentasi gerbang utama universiti ketika senja ungu mula melabuhkan tirainya di langit Melaka. Melihat Sofia mendakap jurnal kulitnya dengan tenang ke dada, aku mula mengerti betapa cermatnya dia menjaga setiap baris kejujuran — dan betapa berertinya jika suatu hari nanti aku menjadi insan yang cukup dipercayainya untuk melafazkan semua itu dengan suara."
+		}
+	}
+}

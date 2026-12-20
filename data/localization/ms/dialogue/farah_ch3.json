@@ -1,0 +1,87 @@
+{
+	"title": "Bab 3 — Seribu Perkara Kecil",
+	"entries": {
+		"0": {
+			"overline": "LALUAN FARAH — KENANGAN YANG KEKAL",
+			"title": "Bab 3 — Seribu Perkara Kecil",
+			"subtitle": "Mira, Makanan Jalanan Melaka & Gurauan Di Sebalik Gelisah"
+		},
+		"1": {
+			"text": "Petang Jumaat di dalam studio suntingan Mass Comm berbau kertas foto yang baru dicetak bercampur bau kopi espresso dari mesin di luar koridor. Mira tekun menomborkan kad label pameran sementara Farah mundar-mandir membandingkan tona warna."
+		},
+		"2": {
+			"text": "Farah, kau dah ubah tona gambar gerai kuih tu empat kali dalam dua puluh minit. Lepas mouse tu sekarang sebelum kau tak sengaja tukar daun pisang jadi oren neon."
+		},
+		"3": {
+			"text": "Eh! Colour grading tu seni suci tau, Mira! {player_name}, cuba cakap kat dia cahaya senja ni nampak jauh lagi padu dekat tona +3!"
+		},
+		"4": {
+			"text": "Saya mohon kekebalan diplomatik. Cuma Mira memang nampak macam lagi satu klik je lagi nak cabut plug monitor awak tu."
+		},
+		"5": {
+			"text": "Tengok? Akhirnya ada sekutu yang waras! Dengar sini, kita dah ada lapan belas shot yang kuat — jom keluar dari bilik gelap ni sebelum mata kita jadi hitam putih sampai bila-bila. Lagipun Farah kan dah janji nak belanja kita berdua food hunting dekat Melaka."
+		},
+		"6": {
+			"prompt": "Farah menghayun tali kameranya penuh teruja di atas jaket denim kuning sawi yang dipakainya.",
+			"choices": {
+				"join_melaka_food_hunt": "[Babak Pilihan] Terus ke bandar Melaka bersama Farah dan Mira — pekena coconut shake, kuih keria gula melaka, sambil tangkap gambar jalanan spontan.",
+				"grab_campus_snacks": "Lepak dekat medan selera kampus je dan tolong Mira susun kapsyen pameran sambil minum air sejuk."
+			}
+		},
+		"7": {
+			"text": "Tiga puluh minit kemudian, kami dah menyusuri lorong warisan Melaka yang meriah di bawah matahari petang — penuh tangan dengan beg kertas berisi kuih keria gula melaka yang masih panas, coconut shake sejuk, dan sate ayam bakar."
+		},
+		"8": {
+			"text": "Peraturan utama food hunting: kamera makan DULU, manusia makan kemudian! Angkat kuih keria tu kena cahaya matahari sikit, {player_name} — YES, tengok sira gula melaka tu berkilat!!"
+		},
+		"9": {
+			"text": "Farah, kalau coconut shake aku cair sementara kau ambil lagi tujuh sudut, aku tarik balik hak kau pilih lagu dalam kereta sebulan."
+		},
+		"10": {
+			"text": "Kejap — jangan panik, Farah, ada gula melaka melekat betul-betul dekat hujung hidung awak."
+		},
+		"11": {
+			"text": "APA?! Dan korang berdua tak bagi tahu pun sebelum pakcik kuih tu senyum dekat saya tadi?! Haha — okey, fine, yang tu memang dikira kajian lapangan Melaka yang paling asli!"
+		},
+		"12": {
+			"text": "Kami singgah di sebuah meja plastik warna-warni di medan selera terbuka Melaka tatkala lampu hiasan mula berkelip menyala di bawah bumbung besi tinggi. Di celah gelak ketawa dan lidi sate, Farah sempat menangkap potret pakcik gerai menggoreng char kuey teow dalam api kuali yang marak — berborak mesra dengan orang yang baru dikenalinya seolah-olah dia dah duduk di bandar ini sepuluh tahun."
+		},
+		"13": {
+			"text": "Sekembalinya ke Pusat Aktiviti Pelajar ketika senja mulai berlabuh, Farah melangkah jauh sedikit ke arah pintu kaca untuk menjawab panggilan daripada ayahnya di Kuala Lumpur. Aku langsung tak berniat mencuri dengar — tapi nada suaranya yang tiba-tiba mendatar jelas kedengaran di ruang legar yang lengang."
+		},
+		"14": {
+			"text": "...Ya, Ayah, Farah dah muat turun borang internship PR korporat tu. Tak, pameran dokumentari ni tak kacau result exam Farah — Farah janji akan mohon dekat firma agensi tu sebelum tarikh tutup. Okey... sayang Ayah juga. Assalamualaikum."
+		},
+		"15": {
+			"text": "Sebaik dia tekan butang tamat panggilan, senyuman lebar yang menyilaukan terus terukir semula di wajahnya — terlalu pantas, macam tirai pentas yang turun tepat ikut isyarat."
+		},
+		"16": {
+			"text": "Okey, geng!! Siapa berani lawan, saya boleh edit dua belas fail RAW sebelum Daniel habis satu match ranked?! Kejap saya ambil bateri ganti dekat loker studio — lima minit lagi saya balik!"
+		},
+		"17": {
+			"text": "Farah melangkah laju keluar dari ruang santai, tak beri walau sesaat pun untuk suasana jadi sunyi. Mira menghela nafas perlahan, meletakkan timbunan label pameran lalu merenung pintu yang masih terhayun."
+		},
+		"18": {
+			"text": "Awak perasan tak cepat betul dia buat lawak sebaik saja letak telefon? Dari tahun pertama lagi dia macam tu. Setiap kali suasana sunyi jadi terlalu berat — atau bila mak ayah dia ungkit pasal 'kerja korporat yang terjamin' berbanding fotografi dokumentari — Farah terus naikkan keceriaan dia sampai tahap maksima supaya tak ada siapa tanya dia okey ke tak."
+		},
+		"19": {
+			"prompt": "Mira pandang kau dengan tenang, jelas mempercayai kau dengan rahsia sahabat baiknya itu.",
+			"choices": {
+				"ask_mira_how_to_help": "\"Saya perasan juga. Bila dia bergurau nak tutup rasa tertekan macam tu, macam mana saya boleh betul-betul ada untuk dia tanpa buat dia rasa terkepung, Mira?\"",
+				"keep_vibe_upbeat": "\"Mungkin kekalkan suasana seronok tu cara dia pulihkan tenaga. Saya layan je lawak dia dan pastikan sesi fotografi kami kekal santai tanpa tekanan.\""
+			}
+		},
+		"20": {
+			"text": "Jujurnya? Jangan terus ketawa secara automatik bila lawak dia mula kedengaran tergesa-gesa. Duduk saja diam-diam sebelah dia sampai dia sedar dia tak perlu hiburkan awak semata-mata nak buat awak terus ada di situ. Dia jauh lebih berani daripada yang dia sangka — dia cuma perlukan seseorang yang sudi dengar versi Farah yang senyap juga."
+		},
+		"21": {
+			"text": "Terima kasih, Mira. Saya akan ingat pesan awak tu."
+		},
+		"23": {
+			"text": "Kekalkan suasana ceria memang membantu — cuma jangan biar dia terus menyorok di sebalik senyuman sampai bila-bila, {player_name}. Orang yang paling ceria pun ada masanya penat nak jaga mood semua orang di sekeliling dia."
+		},
+		"24": {
+			"text": "Beberapa minit kemudian, Farah muncul semula sambil melambai-lambai dua biji bateri ganti dan menyanyikan korus lagu pop yang rancak — tapi sekarang, di sebalik keceriaan yang bersinar itu, aku dah boleh dengar getaran halus yang begitu bersungguh-sungguh dia sembunyikan di luar lensa."
+		}
+	}
+}

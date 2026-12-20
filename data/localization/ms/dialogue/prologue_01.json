@@ -1,0 +1,109 @@
+{
+	"title": "Prolog — Permulaan Baharu",
+	"entries": {
+		"0": {
+			"overline": "PROLOG — PERMULAAN BAHARU",
+			"title": "THE LAST SEMESTER",
+			"subtitle": "Universiti Seri Angkasa  ·  Melaka, Malaysia"
+		},
+		"1": {
+			"text": "Matahari pagi di Melaka dah cukup terik—jalan kaki lima minit je pun rasa macam baru lepas buat kardio."
+		},
+		"2": {
+			"text": "Di belakangku, bas kampus perlahan-lahan bergerak semula ke jalan besar. Yang tinggal cuma bau asap ekzos nipis dan pokok bunga kertas di tepi pagar yang bergoyang ditiup angin."
+		},
+		"3": {
+			"text": "Universiti Seri Angkasa—sebuah kampus swasta moden di pinggir Melaka, redup dengan pokok hujan-hujan, langit luas terbentang, dan anak tangga yang agak melampau banyaknya untuk pukul sembilan pagi."
+		},
+		"4": {
+			"text": "Okey, {player_name}. Tahun kedua, transfer kredit dah lepas, buka buku baru."
+		},
+		"5": {
+			"text": "Aku betulkan tali beg galas ke bahu sebelah lagi, lalu genggam erat pemegang beg roda yang rasanya jauh lebih ringan masa kat rumah dulu."
+		},
+		"6": {
+			"text": "Pelan aku senang je. Pergi kelas, habiskan degree Sains Komputer tanpa jatuhkan CGPA, elak drama tak perlu, dan grad dengan aman."
+		},
+		"7": {
+			"text": "Sambil mendongak melihat gerbang kaca yang memantulkan silau pagi, rasa macam janji tu senang je nak ditepati."
+		},
+		"8": {
+			"text": "Sepuluh minit kemudian, aku sampai di Blok B asrama pelajar. Deretan motosikal tersusun rapat di bawah garaj beratap zink, sementara beberapa pelajar yang bangun awal bergegas ke laluan utama."
+		},
+		"9": {
+			"text": "Tingkat tiga, tak ada lif, dua puluh kilo baju dengan buku teks. Siapa yang bagi aku Bilik 304 ni memang ada dendam peribadi agaknya."
+		},
+		"10": {
+			"text": "Aku tolak perlahan pintu kayu Bilik 304. Kipas siling dah berpusing laju, dan cahaya matahari pagi Melaka menyusup masuk melalui tingkap nako."
+		},
+		"11": {
+			"text": "Sebelah kiri bilik masih kosong. Sebelah kanan pula dah nampak macam lama berpenghuni—lengkap dengan PC berspeaker dua, keyboard mekanikal, dan kabel charger yang berselirat atas meja."
+		},
+		"12": {
+			"text": "Wah—sampai pun akhirnya! Kau lah budak transfer tu, kan? {player_name}, betul tak?"
+		},
+		"13": {
+			"text": "Belum sempat aku letak beg roda, seorang lelaki berhoodie hijau zaitun terus pusingkan kerusi dari meja gamingnya, dengan headphone masih tersangkut longgar di leher."
+		},
+		"14": {
+			"text": "Aku Daniel! Sains Komputer, Tahun 2, satu batch dengan kau. Selamat datang ke Bilik 304—bilik paling strategik kat seluruh Blok B ni!"
+		},
+		"15": {
+			"text": "Strategik macam mana tu? Dekat dengan tangga ke?"
+		},
+		"16": {
+			"text": "Lagi padu, bro. Empat minit je ke kafeteria kalau jalan laju, dan enam minit ke mamak luar pagar pukul dua pagi. Oh, lagi satu pesan awal—Wi-Fi koridor turun satu bar setiap kali hujan, jadi sengetkan sikit meja kau menghala ke pintu."
+		},
+		"17": {
+			"text": "Eh, kenapa kau tenung aku macam tu? Jangan cakap aku dapat roommate jenis watak utama anime yang pendiam dan misteri pula."
+		},
+		"18": {
+			"prompt": "Macam mana kau nak balas Daniel?",
+			"choices": {
+				"sarcastic": "\"Kalau aku watak utama pendiam, maknanya kau watak lawak sampingan ke?\"",
+				"honest": "\"Aku baru angkut dua puluh kilo naik tiga tingkat tangga. Bagi otak aku masa seminit dulu.\"",
+				"polite": "\"Salam kenal, Daniel. Selagi bunyi keyboard kau tak lawan bunyi kipas siling, kita boleh ngam.\""
+			}
+		},
+		"19": {
+			"text": "Hahaha! Eh, watak lawak selalu hidup sampai episod akhir tau, bro. Okey, aku dah suka kau—pedas juga mulut kau ni."
+		},
+		"21": {
+			"text": "Betul juga tu, tangga Blok B ni patut kira jam kredit kokurikulum je. Nah, letak je beg kau sebelah almari kiri tu—aku dah simpan rak yang kunci dia elok untuk kau."
+		},
+		"23": {
+			"text": "Err... pasal tu. Ni brown switch, bukan blue switch, okey? Kira senyap macam kat library lah! Sikit-sikit je bunyinya."
+		},
+		"24": {
+			"text": "Walaupun suara dia agak kecoh, Daniel sebenarnya senang masuk. Tak sampai sepuluh minit dia dah siap terangkan jadual dobi, extension plug mana yang jangan sesekali cabut, dan pensyarah mana yang betul-betul ambil kedatangan."
+		},
+		"25": {
+			"text": "Oh ya, orientasi budak transfer esok pagi baru mula, jadi hari ni kira free lah. Nak aku bawa pusing kampus sekarang sebelum matahari petang jadi terik melampau? Ke kau nak sepuluh minit dulu nak kemas barang dengan baring kejap?"
+		},
+		"26": {
+			"prompt": "Apa kau nak buat dulu?",
+			"choices": {
+				"explore_now": "Keluar pusing kampus dengan Daniel sekarang sementara suasana masih meriah.",
+				"rest_first": "Keluarkan laptop dan tarik nafas sekejap beberapa minit dulu."
+			}
+		},
+		"27": {
+			"text": "Jom keluar sekarang je lah. Kalau aku dah baring atas katil tu, alamatnya sampai malam tak bangun."
+		},
+		"28": {
+			"text": "Ha, baru jiwa budak CS! Ambil kad matriks kau—hentian pertama, blok akademik utama dan kafeteria keramat kita."
+		},
+		"30": {
+			"text": "Bagi aku sepuluh minit nak susun meja dengan basuh muka. Kalau tak, muka aku nampak macam baru jalan kaki dari KL."
+		},
+		"31": {
+			"text": "Ambil masa kau, bro. Aku siapkan satu daily quest kejap sementara kau kemas—lepas tu kita serbu kafeteria sebelum ayam goreng berempah habis."
+		},
+		"32": {
+			"text": "Sepuluh minit kemudian, lepas laptop tersusun kemas atas meja dan muka dah dibasuh dengan air sejuk, barulah aku rasa macam manusia balik."
+		},
+		"33": {
+			"text": "Daniel capai kuncinya sambil tersengih, lalu melangkah keluar dahulu membawa aku meredah kampus yang terang disimbah cahaya matahari."
+		}
+	}
+}

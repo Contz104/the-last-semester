@@ -1,0 +1,315 @@
+{
+	"id": "aisyah_ch5",
+	"title": "Chapter 5 — The Truth",
+	"route": "aisyah",
+	"next_chapter": "aisyah_ch6",
+	"entries": [
+		{
+			"type": "title_card",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "none",
+			"characters": { "clear": true },
+			"overline": "AISYAH ROUTE — THE MEANING OF TIME",
+			"title": "Chapter 5 — The Truth",
+			"subtitle": "Rain on the Glass & What She Carried Alone",
+			"duration": 2.8
+		},
+		{
+			"type": "line",
+			"bg": "library_rain",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.6,
+			"ambient": "rain",
+			"ambient_fade": 1.6,
+			"transition": "fade",
+			"autosave": true,
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "neutral", "anim": "fade_in" },
+				"right": { "id": "aisyah", "expression": "tired", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "The truth arrives on an ordinary Wednesday afternoon—the kind where heavy grey rain turns the library windows into blurred watercolours and the air-conditioning feels slightly too cold against damp sleeves."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "We had been reviewing notes together for barely forty minutes before I noticed Aisyah reading the same paragraph three times in a row, her fingers pressed lightly against her temple."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" }
+			},
+			"speaker": "aiman",
+			"text": "Aisyah? Your lips look pale. Let's pack up—we don't need to finish this chapter today."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "worried" }
+			},
+			"speaker": "aisyah",
+			"text": "I'm alright, really—just a little lightheaded. Maybe I skipped lunch too long..."
+		},
+		{
+			"type": "line",
+			"bg": "faculty_medicine",
+			"transition": "fade",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "aisyah", "expression": "tired" }
+			},
+			"speaker": "narrator",
+			"text": "Yet halfway along the covered walkway outside the Faculty of Medicine, her step catches sharply. She reaches for the chrome handrail, steadying herself as her breath comes short and shallow—not dramatic, not loud, just terrifyingly quiet."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Easy—hold onto my arm. Sit right here on the bench. Should I call the campus clinic? Or your sister?"
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "sad" }
+			},
+			"speaker": "aisyah",
+			"text": "No—no clinic, please. Just... give me two minutes to sit quietly and take my afternoon tablet. I have water in my bag."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "My hands stay steady only because hers are shaking slightly as she unscrews the bottle cap. I sit beside her without speaking, watching rain sheet down across the courtyard herbs until the faint colour slowly returns to her cheeks and her breathing settles."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "serious" }
+			},
+			"speaker": "aisyah",
+			"text": "...{player_name}. Can we go somewhere quiet and warm? The little café near town is almost empty on rainy weekdays. I promised I'd tell you when I was ready. I think... I think if I keep hiding this from you now, it stops being fair to either of us."
+		},
+		{
+			"type": "line",
+			"bg": "local_cafe",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.8,
+			"ambient": "rain",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "serious", "anim": "fade_in" },
+				"right": { "id": "aisyah", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Twenty minutes later, we sit in the quietest booth at the back of the shophouse café. Two untouched mugs of warm ginger tea steam softly between us while rain drums against the timber shutters outside."
+		},
+		{
+			"type": "line",
+			"cg": "cg_aisyah_05_truth",
+			"speaker": "narrator",
+			"text": "Aisyah wraps both hands around her ceramic mug—not to drink, simply to draw warmth into her fingertips. For a long moment she stares at the pale swirl of steam before lifting her eyes to mine."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "When I was nine, I kept running out of breath during school assembly in Muar. At first everyone thought it was mild asthma. Then a specialist in Melaka ran an echocardiogram and referred my parents to the National Heart Institute in Kuala Lumpur."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "What I have is a rare, progressive congenital heart condition—restrictive cardiomyopathy—and over the last few years it's led to secondary pulmonary hypertension. In plain words, the walls of my heart have grown stiff, and the pressure in the vessels to my lungs keeps climbing."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "The words land softly, carefully chosen—the voice of a medical student who has read every textbook chapter about her own body twice over. My chest tightens so sharply I forget to breathe."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Wait... the trips into town with the brown folder. Those weren't family errands. Those were cardiology follow-ups."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Yes. Hospital Melaka every month, and specialist reviews up at IJN in KL whenever my numbers shift. The medication helps manage fluid and eases the strain so I can still attend lectures, bake, walk around campus on good days..."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "But it doesn't cure it, {player_name}. Because the pulmonary pressure has risen so high, the doctors told my family last year that even a transplant carries too many complications to be a safe option right now. All we can do is manage it carefully and take each month as it comes."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "Rain taps steadily on the windowpanes. Outside, ordinary cars splash down Melaka street—people buying groceries, rushing home from work, assuming tomorrow is guaranteed. Inside this booth, the air feels impossibly fragile."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "Aisyah... how long have you known it was getting worse?"
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Since before this semester started. My parents wanted me to defer my degree and stay home in Muar full-time. I begged them to let me finish at least this year at Universiti Seri Angkasa."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "Maybe that sounds selfish to someone healthy. I know I may never finish housemanship. I know I may never have that little clinic with rosemary pots by the window. But I didn't want my last memories of being twenty-one to be four beige bedroom walls and people whispering outside my door."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "That's why I didn't tell anyone here—not even Mira or Farah. The moment people know you're sick, you stop being Aisyah who bakes pandan cookies and laughs at terrible coding jokes. You become 'poor Aisyah.' And I was terrified... I was so terrified that if I told you, I would watch that look appear in your eyes too."
+		},
+		{
+			"type": "line",
+			"cg": "none",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" },
+				"right": { "id": "aisyah", "expression": "crying" }
+			},
+			"speaker": "narrator",
+			"text": "A single quiet tear slips past her lashes and drops onto the wooden table beside her mug. She wipes it quickly with the back of her wrist, trying to summon her usual reassuring smile—and for once, her smile trembles."
+		},
+		{
+			"type": "line",
+			"speaker": "aisyah",
+			"text": "If you need to step back, {player_name}... I would understand. Really. Asking someone to care about a future this uncertain isn't fair."
+		},
+		{
+			"type": "choice",
+			"choice_id": "aisyah_ch5_response",
+			"prompt": "Aisyah waits in the quiet rain, bracing herself for you to pull away.",
+			"choices": [
+				{
+					"id": "stay_as_partner",
+					"text": "Reach across the table and hold both of her hands gently. \"I'm not stepping back. You're still Aisyah to me—not a diagnosis, not a patient. Let me stay beside you.\"",
+					"affection": { "aisyah": 4 },
+					"set_flags": { "aisyah_truth_steady": true },
+					"jump_label": "ch5_resp_steady"
+				},
+				{
+					"id": "honest_grief_and_stay",
+					"text": "\"I won't lie to you—I'm terrified, and it makes me furious that this is happening to you. But I'd rather have whatever real time we get together than walk away.\"",
+					"affection": { "aisyah": 3 },
+					"set_flags": { "aisyah_truth_raw": true },
+					"jump_label": "ch5_resp_raw"
+				}
+			]
+		},
+		{
+			"label": "ch5_resp_steady",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "serious" },
+				"right": { "id": "aisyah", "expression": "crying" }
+			},
+			"speaker": "narrator",
+			"text": "I reach across the table and enclose her cold fingers gently between my palms. I don't offer hollow promises about miracle cures—she knows medicine far better than I do, and empty optimism would only insult her courage."
+		},
+		{
+			"type": "line",
+			"speaker": "aiman",
+			"text": "I can't fix what the doctors can't fix, Aisyah. I wish I could—more than anything I've ever wished in my life. What I can do is stop letting you carry it alone, and still treat you like the exact girl who teased me over three grains of flour."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "sad" }
+			},
+			"speaker": "aisyah",
+			"text": "...Thank you for not lying to me and saying everything will magically be fine. You have no idea how exhausting it is pretending to believe people when they say that."
+		},
+		{
+			"type": "jump",
+			"target": "ch5_after_truth"
+		},
+		{
+			"label": "ch5_resp_raw",
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "sad" },
+				"right": { "id": "aisyah", "expression": "surprised" }
+			},
+			"speaker": "narrator",
+			"text": "My voice cracks slightly on the last sentence, my knuckles tight against the tabletop. I have spent twenty-one years keeping my emotions locked neatly behind dry sarcasm, and right now none of that armour works at all."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "sad" }
+			},
+			"speaker": "aisyah",
+			"text": "Oh, {player_name}... thank you for being angry with me instead of pitying me. Somehow, hearing you say it's unfair makes me feel less crazy for hating it too."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "She reaches across the table herself this time, resting her cool fingertips over my clenched hand until my grip slowly loosens."
+		},
+		{
+			"label": "ch5_after_truth",
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "smiling" }
+			},
+			"speaker": "aisyah",
+			"text": "You know... when I started keeping that little 'Small Good Things' notebook, it was because my doctor in KL once told me not to spend all my good days mourning the ones I might miss. Today—sitting here with you, finally not having to hide—it still belongs in that book."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"left": { "id": "aiman", "expression": "smiling" }
+			},
+			"speaker": "aiman",
+			"text": "Then let's drink this ginger tea before it goes cold. And whenever you're having a slow day—just tell me straight, okay? No excuses about errands."
+		},
+		{
+			"type": "line",
+			"characters": {
+				"right": { "id": "aisyah", "expression": "happy" }
+			},
+			"speaker": "aisyah",
+			"text": "Deal. No more made-up errands. Just honesty."
+		},
+		{
+			"type": "line",
+			"bg": "dorm_room_304_night",
+			"bgm": "emotional_piano",
+			"bgm_fade": 1.6,
+			"ambient": "rain",
+			"transition": "fade",
+			"characters": {
+				"clear": true,
+				"left": { "id": "aiman", "expression": "sad", "anim": "fade_in" }
+			},
+			"speaker": "narrator",
+			"text": "Later that night, after walking Aisyah carefully back to her hostel entrance once the rain eased to a drizzle, I return to Room 304. Daniel is already asleep on the opposite bunk, his breathing slow and even beneath the spinning ceiling fan."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "I sit alone at my desk with only the small yellow sticky note on my lamp glowing softly in the dim light. 'Don't forget to drink water while coding! :)'"
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "My laptop sits open in front of me. Against my better judgment, I type 'restrictive cardiomyopathy pulmonary hypertension prognosis' into a browser tab—read three stark lines of clinical text—and close the lid slowly with a quiet click."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "There is no hidden patch. No clever algorithm I can debug overnight to rewrite the outcome. Every time Aisyah smiled through an afternoon lecture, baked cookies for the dorm, or knelt beside the courtyard herbs, she was doing it knowing how thin the glass beneath her feet already was."
+		},
+		{
+			"type": "line",
+			"speaker": "narrator",
+			"text": "For a long time, I sit in the dark listening to the Melaka rain, letting the grief wash through without waking anyone. When dawn finally begins to pale the curtains, only one thought remains clear: I cannot add years to Aisyah's life. All I can do is make sure none of the days she still has feel small, lonely, or wasted."
+		}
+	]
+}
